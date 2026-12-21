@@ -1,0 +1,13401 @@
+[
+ {
+  "id": "nasa-burstcube-title",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 18,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7896,
+  "gt_chars": 488,
+  "text_editable": 0.9939,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "BurstCube",
+    1.0
+   ],
+   [
+    "Mission Systems",
+    1.0
+   ],
+   [
+    "How to Train Your CubeSat",
+    1.0
+   ],
+   [
+    "Sean Semper, PhD*",
+    1.0
+   ],
+   [
+    "Katherine Fowee Gasaway, PhD",
+    1.0
+   ],
+   [
+    "Robert Moss",
+    1.0
+   ],
+   [
+    "Avionics, Navigation & Communications Electronics Branch",
+    1.0
+   ],
+   [
+    "NASA Goddard Space Flight Center",
+    1.0
+   ],
+   [
+    "*sean.r.semper@nasa.gov",
+    1.0
+   ],
+   [
+    "Artificial Intelligence (AI) Usage Disclosure",
+    0.927
+   ],
+   [
+    "This presentation was created with assistance from",
+    1.0
+   ],
+   [
+    "MS Copilot Version 2.20260815.50.0 for text editing",
+    1.0
+   ],
+   [
+    "and revisions (slides 1 – 5). The content has been",
+    1.0
+   ],
+   [
+    "reviewed and edited by Sean Semper.",
+    1.0
+   ],
+   [
+    "Achieving cost-effective missions requires",
+    1.0
+   ],
+   [
+    "simplifying systems and preserving “test-as-you-fly”",
+    1.0
+   ],
+   [
+    "SSC26-FT-43",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "G",
+   "4",
+   "WY",
+   "WY"
+  ]
+ },
+ {
+  "id": "nasa-ames-artemis2-photo",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 9,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.873,
+  "gt_chars": 173,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "First Crewed Flight Test to the Moon",
+    1.0
+   ],
+   [
+    "Since Apollo",
+    1.0
+   ],
+   [
+    "• Proximity Operations Demonstration in",
+    1.0
+   ],
+   [
+    "high-Earth orbit",
+    1.0
+   ],
+   [
+    "• Four days outbound transit, free return",
+    1.0
+   ],
+   [
+    "trajectory",
+    1.0
+   ],
+   [
+    "• Lunar flyby 4,000 nmi lunar farside altitude",
+    1.0
+   ],
+   [
+    "25",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-prognostics-process-diagram",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 25,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8689,
+  "gt_chars": 252,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "PROGNOSTICS PROCESS",
+    1.0
+   ],
+   [
+    "prog_algs",
+    1.0
+   ],
+   [
+    "State Estimate",
+    1.0
+   ],
+   [
+    "with",
+    1.0
+   ],
+   [
+    "Uncertainty",
+    1.0
+   ],
+   [
+    "(UncertainData)",
+    1.0
+   ],
+   [
+    "Sensor Data",
+    1.0
+   ],
+   [
+    "StateEstimator",
+    1.0
+   ],
+   [
+    "Future Load",
+    1.0
+   ],
+   [
+    "Estimation",
+    1.0
+   ],
+   [
+    "Event Occurrence",
+    1.0
+   ],
+   [
+    "(UncertainData)",
+    1.0
+   ],
+   [
+    "Predictor",
+    1.0
+   ],
+   [
+    "Analysis",
+    1.0
+   ],
+   [
+    "Predicted Future",
+    1.0
+   ],
+   [
+    "States (Prediction)",
+    1.0
+   ],
+   [
+    "prog_models",
+    1.0
+   ],
+   [
+    "Model",
+    1.0
+   ],
+   [
+    "Configuration",
+    1.0
+   ],
+   [
+    "PrognosticsModel",
+    1.0
+   ],
+   [
+    "Analysis",
+    1.0
+   ],
+   [
+    "Results",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-fortran-generics-code",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 32,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8018,
+  "gt_chars": 460,
+  "text_editable": 0.9935,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "National Aeronautics and",
+    1.0
+   ],
+   [
+    "Space Administration",
+    1.0
+   ],
+   [
+    "F202y Simple example: swap template",
+    1.0
+   ],
+   [
+    "TEMPLATE SWAP_TMPL(T)",
+    1.0
+   ],
+   [
+    "TYPE :: T; END TYPE",
+    1.0
+   ],
+   [
+    "PUBLIC :: swap",
+    1.0
+   ],
+   [
+    "INTERFACE :: swap ! Enable overloads",
+    1.0
+   ],
+   [
+    "PROCEDURE :: swap_t",
+    1.0
+   ],
+   [
+    "END INTERFACE",
+    1.0
+   ],
+   [
+    "CONTAINS",
+    1.0
+   ],
+   [
+    "SUBROUTINE swap_t(x, y)",
+    1.0
+   ],
+   [
+    "TYPE(T), INTENT(INOUT) :: x, y",
+    1.0
+   ],
+   [
+    "TYPE(T) :: tmp",
+    1.0
+   ],
+   [
+    "tmp = x",
+    1.0
+   ],
+   [
+    "x = y",
+    1.0
+   ],
+   [
+    "y = tmp",
+    1.0
+   ],
+   [
+    "END SUBROUTINE swap_t",
+    1.0
+   ],
+   [
+    "END TEMPLATE",
+    1.0
+   ],
+   [
+    "Global Modeling and Assimilation Office",
+    1.0
+   ],
+   [
+    "gmao.gsfc.nasa.gov",
+    1.0
+   ],
+   [
+    "INSTANTIATE SWAP_TMPL(REAL)",
+    1.0
+   ],
+   [
+    "INSTANTIATE SWAP_TMPL(MyType)",
+    1.0
+   ],
+   [
+    "REAL :: x, y",
+    1.0
+   ],
+   [
+    "TYPE(MyType) :: t1, t2",
+    1.0
+   ],
+   [
+    "x = 5; y = 3",
+    1.0
+   ],
+   [
+    "call swap(x,y)",
+    1.0
+   ],
+   [
+    "…",
+    0.0
+   ],
+   [
+    "call swap(t1, t2)",
+    1.0
+   ],
+   [
+    "NCAR",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-aist-venn-diagram",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 28,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8342,
+  "gt_chars": 459,
+  "text_editable": 0.9913,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "AI for NASA Applications",
+    0.952
+   ],
+   [
+    "(Ref. 2018 1st NASA AI Workshop Introduction)",
+    0.974
+   ],
+   [
+    "Hardware and",
+    1.0
+   ],
+   [
+    "Software",
+    1.0
+   ],
+   [
+    "Infrastructure",
+    1.0
+   ],
+   [
+    "• AI Expertise",
+    0.909
+   ],
+   [
+    "• Conceptual Software &",
+    1.0
+   ],
+   [
+    "Algorithm Development",
+    1.0
+   ],
+   [
+    "• At the Edge/Onboard",
+    1.0
+   ],
+   [
+    "Implementations",
+    1.0
+   ],
+   [
+    "AI Algorithm",
+    0.909
+   ],
+   [
+    "Development and",
+    1.0
+   ],
+   [
+    "Onboard",
+    1.0
+   ],
+   [
+    "Implementations",
+    1.0
+   ],
+   [
+    "• HW and SW Infrastructure , including",
+    1.0
+   ],
+   [
+    "GPUs, Tools, etc.",
+    1.0
+   ],
+   [
+    "• Novel HW investigation, e.g., Quantum",
+    1.0
+   ],
+   [
+    "and Neuromorphic Computing",
+    1.0
+   ],
+   [
+    "• Fast Access to Large Amounts of Data",
+    1.0
+   ],
+   [
+    "Science",
+    1.0
+   ],
+   [
+    "Applications",
+    1.0
+   ],
+   [
+    "and Big Data",
+    1.0
+   ],
+   [
+    "Analytics",
+    1.0
+   ],
+   [
+    "• Science Applications and",
+    1.0
+   ],
+   [
+    "Data Analytics",
+    1.0
+   ],
+   [
+    "• Algorithm Relevance and",
+    1.0
+   ],
+   [
+    "Validation",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-artemis2-science-orgchart",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 62,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8198,
+  "gt_chars": 875,
+  "text_editable": 0.9989,
+  "text_baked": 0.0046,
+  "ghost_text": 0.0046,
+  "lines": [
+   [
+    "Artemis II Lunar Science Team",
+    0.96
+   ],
+   [
+    "Lunar Science Lead: Kelsey Young",
+    1.0
+   ],
+   [
+    "Deputy Lunar Science Lead: Noah Petro",
+    1.0
+   ],
+   [
+    "Data/Software Lead: Matthew Miller",
+    1.0
+   ],
+   [
+    "Science Coordinator: Kiarre Dumes",
+    1.0
+   ],
+   [
+    "Project Management Support: Nastassja Koellein-DeWaele",
+    1.0
+   ],
+   [
+    "Science Officers",
+    1.0
+   ],
+   [
+    "• Kelsey Young",
+    1.0
+   ],
+   [
+    "• Angela Garcia",
+    1.0
+   ],
+   [
+    "• Trevor Graff",
+    1.0
+   ],
+   [
+    "Data/",
+    1.0
+   ],
+   [
+    "Software Team",
+    1.0
+   ],
+   [
+    "• Data Archiving",
+    1.0
+   ],
+   [
+    "Lead: David",
+    1.0
+   ],
+   [
+    "Hollibaugh-",
+    1.0
+   ],
+   [
+    "Baker",
+    1.0
+   ],
+   [
+    "• Others TBD",
+    1.0
+   ],
+   [
+    "Visualization Lead:",
+    1.0
+   ],
+   [
+    "Ernie Wright",
+    1.0
+   ],
+   [
+    "Science SMEs",
+    1.0
+   ],
+   [
+    "• AIST (Cindy Evans, Ryan",
+    1.0
+   ],
+   [
+    "Ewing, Juliane Gross,",
+    1.0
+   ],
+   [
+    "Andy Needham, Barbara",
+    1.0
+   ],
+   [
+    "Cohen)",
+    1.0
+   ],
+   [
+    "• Ariel Deutsch, Marie",
+    1.0
+   ],
+   [
+    "Henderson, Jacob",
+    1.0
+   ],
+   [
+    "Richardson, Jen",
+    1.0
+   ],
+   [
+    "Heldmann, Maria Banks,",
+    1.0
+   ],
+   [
+    "Tony Colaprete",
+    1.0
+   ],
+   [
+    "Additional Support",
+    1.0
+   ],
+   [
+    "• Amber Turner",
+    1.0
+   ],
+   [
+    "• Cherie Achilles",
+    1.0
+   ],
+   [
+    "• Alexandra Constantinou",
+    1.0
+   ],
+   [
+    "• Jose Hurtado",
+    1.0
+   ],
+   [
+    "• Ben Feist",
+    1.0
+   ],
+   [
+    "• Marco Lozano, Michael",
+    1.0
+   ],
+   [
+    "McLehany",
+    1.0
+   ],
+   [
+    "CLO Team",
+    1.0
+   ],
+   [
+    "• Sara Schmidt,",
+    1.0
+   ],
+   [
+    "Wilfredo Garcia",
+    1.0
+   ],
+   [
+    "Lopez, Alex Stoken,",
+    1.0
+   ],
+   [
+    "Cody Boyer, Dave",
+    1.0
+   ],
+   [
+    "Charney, Matthew",
+    1.0
+   ],
+   [
+    "Miller",
+    1.0
+   ],
+   [
+    "Image Analysis Team",
+    1.0
+   ],
+   [
+    "• Erica Miles, Dan",
+    1.0
+   ],
+   [
+    "Smith, Kevin",
+    1.0
+   ],
+   [
+    "Beaulieu, Others",
+    1.0
+   ],
+   [
+    "Headquarters Reps:",
+    1.0
+   ],
+   [
+    "Sarah Noble, Debra",
+    1.0
+   ],
+   [
+    "Needham, Amanda",
+    1.0
+   ],
+   [
+    "Nahm, Ryan Watkins,",
+    1.0
+   ],
+   [
+    "Kennda Lynch",
+    1.0
+   ],
+   [
+    "Mini simulation",
+    1.0
+   ],
+   [
+    "with Artemis II",
+    1.0
+   ],
+   [
+    "Lunar Science Team,",
+    1.0
+   ],
+   [
+    "April 8 th , 2025",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "=",
+   ">",
+   "N",
+   "gn",
+   "™~",
+   "«",
+   "&",
+   "ot",
+   "&",
+   "af"
+  ]
+ },
+ {
+  "id": "nasa-msr-ees-workflow",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 13,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8974,
+  "gt_chars": 181,
+  "text_editable": 0.9834,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Legacy Step Method Workflow [Analytical]",
+    1.0
+   ],
+   [
+    "Prerun",
+    1.0
+   ],
+   [
+    "Single Run Frame",
+    1.0
+   ],
+   [
+    "Phosphor",
+    1.0
+   ],
+   [
+    "Intensity",
+    1.0
+   ],
+   [
+    "Images",
+    1.0
+   ],
+   [
+    "Converted to Temperature",
+    1.0
+   ],
+   [
+    "Δ𝑡",
+    0.0
+   ],
+   [
+    "Obtain C H assuming:",
+    0.941
+   ],
+   [
+    "Semi-infinite model",
+    1.0
+   ],
+   [
+    "Constant material properties",
+    1.0
+   ],
+   [
+    "C H is a step function",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "epa-sensors-monitor-types",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 31,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7956,
+  "gt_chars": 689,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Consider the monitor type used for",
+    1.0
+   ],
+   [
+    "comparison",
+    1.0
+   ],
+   [
+    "The Federal Reference Method",
+    1.0
+   ],
+   [
+    "(FRM) is the gold standard for",
+    1.0
+   ],
+   [
+    "accuracy, but samples are",
+    1.0
+   ],
+   [
+    "integrated over 24-hours and",
+    1.0
+   ],
+   [
+    "there is a lag-time due to",
+    1.0
+   ],
+   [
+    "laboratory analysis.",
+    1.0
+   ],
+   [
+    "25",
+    1.0
+   ],
+   [
+    "The Federal Equivalent Methods",
+    1.0
+   ],
+   [
+    "(FEMs) provide automated data at",
+    1.0
+   ],
+   [
+    "higher time resolution (generally",
+    1.0
+   ],
+   [
+    "every hour). They are used across",
+    1.0
+   ],
+   [
+    "the official air monitoring",
+    1.0
+   ],
+   [
+    "network and were designated by",
+    1.0
+   ],
+   [
+    "comparison to FRMs under typical",
+    1.0
+   ],
+   [
+    "conditions (not smoke).",
+    1.0
+   ],
+   [
+    "Temporary monitors also provide",
+    1.0
+   ],
+   [
+    "hourly data, were tested for",
+    1.0
+   ],
+   [
+    "performance under high",
+    1.0
+   ],
+   [
+    "concentrations, and are used",
+    1.0
+   ],
+   [
+    "extensively by government",
+    1.0
+   ],
+   [
+    "organizations for supplemental",
+    1.0
+   ],
+   [
+    "monitoring during wildland fire",
+    1.0
+   ],
+   [
+    "smoke events.",
+    1.0
+   ],
+   [
+    "Higher time resolution comparisons provided by collocation with FEMs or temporary",
+    1.0
+   ],
+   [
+    "monitors are recommended for smoke evaluations.",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "| FAN"
+  ]
+ },
+ {
+  "id": "nasa-asrs-principles",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 23,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7619,
+  "gt_chars": 553,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "ASRS Principles",
+    1.0
+   ],
+   [
+    "1. VOLUNTARY",
+    1.0
+   ],
+   [
+    "When aviation personnel voluntarily submit reports",
+    1.0
+   ],
+   [
+    "the resulting data are more detailed and descriptive",
+    1.0
+   ],
+   [
+    "2. CONFIDENTIAL",
+    1.0
+   ],
+   [
+    "Protection of identity is provided by regulations and",
+    1.0
+   ],
+   [
+    "by NASA ‘s de-identification of persons, companies,",
+    1.0
+   ],
+   [
+    "and other identifying information",
+    1.0
+   ],
+   [
+    "3. NON-PUNITIVE",
+    1.0
+   ],
+   [
+    "FAA will not use, nor will NASA provide, any",
+    1.0
+   ],
+   [
+    "qualifying report submitted to ASRS (or information",
+    1.0
+   ],
+   [
+    "derived therein) for use in disciplinary or other",
+    1.0
+   ],
+   [
+    "adverse action. (14 CFR 91.25 & AC 00-46F)",
+    1.0
+   ],
+   [
+    "Reporting Incentives",
+    1.0
+   ],
+   [
+    "VOLUNTARY",
+    1.0
+   ],
+   [
+    "CONFIDENTIAL",
+    1.0
+   ],
+   [
+    "NON-PUNITIVE",
+    1.0
+   ],
+   [
+    "4. INDEPENDENT",
+    1.0
+   ],
+   [
+    "NASA serves as the independent third-party;",
+    1.0
+   ],
+   [
+    "separate from employer and regulator",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-msr-pac-science-bullets",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 25,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8429,
+  "gt_chars": 652,
+  "text_editable": 0.9877,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Science Highlights",
+    1.0
+   ],
+   [
+    "• Mars Architecture Strategy Working Group (MASWG) report Nov. 2020. Proposed",
+    1.0
+   ],
+   [
+    "program for the scientific exploration of Mars that could be conducted in parallel with, and",
+    1.0
+   ],
+   [
+    "subsequent to, Mars Sample Return.",
+    1.0
+   ],
+   [
+    "https://mepag.jpl.nasa.gov/reports/MASWG%20NASA%20Final%20Report%202020.pdf",
+    1.0
+   ],
+   [
+    "• Caching strategy workshop, 21 January 2021",
+    1.0
+   ],
+   [
+    "Ø Workshop attendance: 255 participants",
+    0.971
+   ],
+   [
+    "Ø Caching Strategy Steering Committee integrated workshop inputs",
+    0.982
+   ],
+   [
+    "Ø Report being finalized and agreed-to guidelines will be posted",
+    0.981
+   ],
+   [
+    "• NASA/ESA MSR Science Planning Group-2 been meeting regularly. Report in Spring",
+    1.0
+   ],
+   [
+    "2021",
+    1.0
+   ],
+   [
+    "• Mars missions",
+    1.0
+   ],
+   [
+    "Ø UAE Hope",
+    0.875
+   ],
+   [
+    "Ø Tianwen-1",
+    0.889
+   ],
+   [
+    "Ø Perseverance",
+    0.923
+   ],
+   [
+    "MOI",
+    1.0
+   ],
+   [
+    "MOI",
+    1.0
+   ],
+   [
+    "EDL",
+    1.0
+   ],
+   [
+    "Feb 9",
+    1.0
+   ],
+   [
+    "Feb 10",
+    1.0
+   ],
+   [
+    "Feb 18",
+    1.0
+   ],
+   [
+    "• Deputy Program Scientists",
+    1.0
+   ],
+   [
+    "Ø Becky McCauley Rench – Curiosity",
+    0.964
+   ],
+   [
+    "Ø Lindsay Hays – MSR",
+    0.933
+   ],
+   [
+    "6",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "scan-vonbraun-1969-funding-chart",
+  "category": "scanned",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 44,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.9129,
+  "gt_chars": 198,
+  "text_editable": 0.9242,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "LONG RANGE PLAN FUNDING",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "9",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ],
+   [
+    "7",
+    1.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ],
+   [
+    "4",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ],
+   [
+    "2",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "DOLLARS IN BILLIONS",
+    0.118
+   ],
+   [
+    "PLANETARY",
+    1.0
+   ],
+   [
+    "SPACE",
+    1.0
+   ],
+   [
+    "SHUTTLE",
+    1.0
+   ],
+   [
+    "LUNAR",
+    1.0
+   ],
+   [
+    "EARTH ORBIT",
+    1.0
+   ],
+   [
+    "AERONAUTICS",
+    1.0
+   ],
+   [
+    "SPACE TECHNOLOGY",
+    1.0
+   ],
+   [
+    "INSTITUTIONAL BASE",
+    1.0
+   ],
+   [
+    "69",
+    1.0
+   ],
+   [
+    "70",
+    1.0
+   ],
+   [
+    "71",
+    1.0
+   ],
+   [
+    "72",
+    1.0
+   ],
+   [
+    "73",
+    1.0
+   ],
+   [
+    "74",
+    1.0
+   ],
+   [
+    "75",
+    1.0
+   ],
+   [
+    "76",
+    1.0
+   ],
+   [
+    "77",
+    1.0
+   ],
+   [
+    "78",
+    1.0
+   ],
+   [
+    "79",
+    1.0
+   ],
+   [
+    "80",
+    1.0
+   ],
+   [
+    "81",
+    1.0
+   ],
+   [
+    "82",
+    1.0
+   ],
+   [
+    "83",
+    1.0
+   ],
+   [
+    "84",
+    1.0
+   ],
+   [
+    "85",
+    1.0
+   ],
+   [
+    "86",
+    1.0
+   ],
+   [
+    "87",
+    1.0
+   ],
+   [
+    "88",
+    1.0
+   ],
+   [
+    "89",
+    1.0
+   ],
+   [
+    "90",
+    1.0
+   ],
+   [
+    "CALENDAR YEARS",
+    1.0
+   ],
+   [
+    "MSFC-69-PD-SA 197",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "scan-vonbraun-1969-milestones",
+  "category": "scanned",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 47,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8911,
+  "gt_chars": 336,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "MAJOR SCHEDULE MILESTONES",
+    1.0
+   ],
+   [
+    "1982 MANNED MARS LANDING",
+    1.0
+   ],
+   [
+    "69",
+    1.0
+   ],
+   [
+    "70",
+    1.0
+   ],
+   [
+    "71",
+    1.0
+   ],
+   [
+    "72",
+    1.0
+   ],
+   [
+    "73",
+    1.0
+   ],
+   [
+    "74",
+    1.0
+   ],
+   [
+    "75",
+    1.0
+   ],
+   [
+    "76",
+    1.0
+   ],
+   [
+    "77",
+    1.0
+   ],
+   [
+    "78",
+    1.0
+   ],
+   [
+    "79",
+    1.0
+   ],
+   [
+    "80",
+    1.0
+   ],
+   [
+    "81",
+    1.0
+   ],
+   [
+    "82",
+    1.0
+   ],
+   [
+    "83",
+    1.0
+   ],
+   [
+    "84",
+    1.0
+   ],
+   [
+    "NERVA ENGINE",
+    1.0
+   ],
+   [
+    "STAGE",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "1st FLIGHT",
+    1.0
+   ],
+   [
+    "NUCLEAR SHUTTLE",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "1st FLIGHT",
+    1.0
+   ],
+   [
+    "SPACE SHUTTLE",
+    1.0
+   ],
+   [
+    "SPACE",
+    1.0
+   ],
+   [
+    "PLANETARY",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "STATION",
+    1.0
+   ],
+   [
+    "PROTOTYPE",
+    1.0
+   ],
+   [
+    "MISSION MODULE",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "1st FLIGHT",
+    1.0
+   ],
+   [
+    "MARS EXCURSION MODULE",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "1st FLIGHT",
+    1.0
+   ],
+   [
+    "SAMPLE RETURN PROBE",
+    1.0
+   ],
+   [
+    "MISSION",
+    1.0
+   ],
+   [
+    "DEPARTURE",
+    1.0
+   ],
+   [
+    "* FIRST DECISION THAT IS",
+    1.0
+   ],
+   [
+    "MARS PECULIAR",
+    1.0
+   ],
+   [
+    "MSFC-69-PD-SA 181",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "scan-csti-1988-budget-table",
+  "category": "scanned",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 52,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8569,
+  "gt_chars": 360,
+  "text_editable": 0.9944,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "CSTI PROGRAM BUDGET",
+    1.0
+   ],
+   [
+    "OAST",
+    1.0
+   ],
+   [
+    "CSTI",
+    1.0
+   ],
+   [
+    "PLANNED",
+    1.0
+   ],
+   [
+    "ELEMENTS",
+    1.0
+   ],
+   [
+    "FY 88",
+    1.0
+   ],
+   [
+    "FY89",
+    1.0
+   ],
+   [
+    "FY 90-94",
+    1.0
+   ],
+   [
+    "ROBOTICS",
+    1.0
+   ],
+   [
+    "13.0",
+    1.0
+   ],
+   [
+    "13.8",
+    1.0
+   ],
+   [
+    "80",
+    1.0
+   ],
+   [
+    "AUTONOMOUS SYSTEMS",
+    1.0
+   ],
+   [
+    "12.1",
+    1.0
+   ],
+   [
+    "12.1",
+    1.0
+   ],
+   [
+    "70",
+    1.0
+   ],
+   [
+    "EARTH-TO-ORBIT",
+    1.0
+   ],
+   [
+    "15.8",
+    1.0
+   ],
+   [
+    "29.1",
+    1.0
+   ],
+   [
+    "160",
+    1.0
+   ],
+   [
+    "BOOSTER TECHNOLOGY",
+    1.0
+   ],
+   [
+    "8.0",
+    1.0
+   ],
+   [
+    "9.0",
+    1.0
+   ],
+   [
+    "20",
+    1.0
+   ],
+   [
+    "AEROASSIST FLIGHT EXP.",
+    1.0
+   ],
+   [
+    "15.0",
+    1.0
+   ],
+   [
+    "13.3",
+    1.0
+   ],
+   [
+    "150",
+    1.0
+   ],
+   [
+    "SCIENCE SENSOR TECHNOLOGY",
+    1.0
+   ],
+   [
+    "7.8",
+    1.0
+   ],
+   [
+    "7.8",
+    1.0
+   ],
+   [
+    "40",
+    1.0
+   ],
+   [
+    "DATA: HIGH RATE/CAPACITY",
+    1.0
+   ],
+   [
+    "8.7",
+    1.0
+   ],
+   [
+    "8.1",
+    1.0
+   ],
+   [
+    "30",
+    1.0
+   ],
+   [
+    "CONTROL OF FLEX. STRUCTURES",
+    1.0
+   ],
+   [
+    "17.1",
+    1.0
+   ],
+   [
+    "15.7",
+    1.0
+   ],
+   [
+    "100",
+    1.0
+   ],
+   [
+    "PRECISION SEG. REFLECTORS",
+    1.0
+   ],
+   [
+    "4.9",
+    1.0
+   ],
+   [
+    "4.9",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "HIGH CAPACITY POWER",
+    1.0
+   ],
+   [
+    "12.8",
+    1.0
+   ],
+   [
+    "11.1",
+    1.0
+   ],
+   [
+    "40",
+    1.0
+   ],
+   [
+    "PROGRAM TOTALS",
+    1.0
+   ],
+   [
+    "115.2",
+    1.0
+   ],
+   [
+    "121.8",
+    1.0
+   ],
+   [
+    "700",
+    1.0
+   ],
+   [
+    "49",
+    0.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "scan-ames-unstructured-viewgraph",
+  "category": "scanned",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 24,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8304,
+  "gt_chars": 548,
+  "text_editable": 0.9982,
+  "text_baked": 0.0073,
+  "ghost_text": 0.0073,
+  "lines": [
+   [
+    "AMES RESEARCH CENTER",
+    1.0
+   ],
+   [
+    "HYBRID PRISMATIC/CARTESIAN GRID GENERATION /SOLVER",
+    1.0
+   ],
+   [
+    "MELTON, PANDYA & STEGER",
+    1.0
+   ],
+   [
+    "OBJECTIVE",
+    1.0
+   ],
+   [
+    "Explore hybrid prismatic/Cartesian grid/solver technology",
+    1.0
+   ],
+   [
+    "TECHNICAL APPROACH",
+    1.0
+   ],
+   [
+    "Combine prismatic near-body grid with outer Cartesian grid",
+    1.0
+   ],
+   [
+    "using a hybrid Chimera technique",
+    1.0
+   ],
+   [
+    "Solve Euler equations via modified Jameson finite-volume solver",
+    1.0
+   ],
+   [
+    "STATUS",
+    1.0
+   ],
+   [
+    "Demonstrated Euler solutions about ellipsoid and ONERA M6 wing",
+    1.0
+   ],
+   [
+    "FUTURE DIRECTIONS",
+    1.0
+   ],
+   [
+    "Continued development of prismatic and Cartesian grid",
+    1.0
+   ],
+   [
+    "generation/solver technology before further hybrid work pursued",
+    1.0
+   ],
+   [
+    "Semi-implicit prismatic Navier-Stokes solver",
+    1.0
+   ],
+   [
+    "Improved Cartesian grid adaptation",
+    0.968
+   ],
+   [
+    "25",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "fat",
+   "mae",
+   "ye",
+   "a",
+   "“>",
+   "‘4",
+   "it",
+   "it",
+   "4",
+   "@",
+   "=A",
+   "=="
+  ]
+ },
+ {
+  "id": "scan-ssotf-1987-rotated-diagram",
+  "category": "scanned",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 65,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.6722,
+  "gt_chars": 388,
+  "text_editable": 0.951,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "OPERATIONS FUNCTIONS ARCHITECTURE",
+    1.0
+   ],
+   [
+    "OPS",
+    1.0
+   ],
+   [
+    "MANAGEMENT",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "11",
+    1.0
+   ],
+   [
+    "7",
+    1.0
+   ],
+   [
+    "12",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "11",
+    1.0
+   ],
+   [
+    "12",
+    1.0
+   ],
+   [
+    "FLT. OPS",
+    1.0
+   ],
+   [
+    "PLANNING",
+    1.0
+   ],
+   [
+    "&",
+    0.0
+   ],
+   [
+    "INTEGRATION",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "4",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "11",
+    1.0
+   ],
+   [
+    "12",
+    1.0
+   ],
+   [
+    "CND OPS",
+    1.0
+   ],
+   [
+    "PLANNING",
+    1.0
+   ],
+   [
+    "&",
+    0.0
+   ],
+   [
+    "INTEGRATION",
+    1.0
+   ],
+   [
+    "ENG.",
+    1.0
+   ],
+   [
+    "ANALYS.",
+    1.0
+   ],
+   [
+    "SUPPORT",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "PLATFORM",
+    0.0
+   ],
+   [
+    "ESC",
+    1.0
+   ],
+   [
+    "2",
+    1.0
+   ],
+   [
+    "LAB",
+    1.0
+   ],
+   [
+    "ESC",
+    1.0
+   ],
+   [
+    "2",
+    1.0
+   ],
+   [
+    "SSSC",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "ATT.",
+    1.0
+   ],
+   [
+    "PYLD",
+    1.0
+   ],
+   [
+    "ESC",
+    1.0
+   ],
+   [
+    "2",
+    1.0
+   ],
+   [
+    "TRAINING",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ],
+   [
+    "LOGISTICS",
+    1.0
+   ],
+   [
+    "9",
+    1.0
+   ],
+   [
+    "LAUNCH",
+    1.0
+   ],
+   [
+    "SUPPORT",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ],
+   [
+    "1 OPS SUPPORT",
+    0.909
+   ],
+   [
+    "2 SUPPORT CENTERS",
+    0.933
+   ],
+   [
+    "3 TRAINING",
+    0.889
+   ],
+   [
+    "4 OPS PLANNING",
+    0.917
+   ],
+   [
+    "5 INFO. SYSTEMS",
+    0.923
+   ],
+   [
+    "6 SUSTAIN ENG.",
+    0.917
+   ],
+   [
+    "7 PRODUCT ASSURANCE",
+    0.941
+   ],
+   [
+    "8 LAUNCH SUPPORT",
+    0.929
+   ],
+   [
+    "9 LOGISTICS",
+    0.9
+   ],
+   [
+    "10 USER PLANNING",
+    1.0
+   ],
+   [
+    "11 MANAGE, IMS",
+    1.0
+   ],
+   [
+    "12 INTERNATIONAL INTEG.",
+    1.0
+   ],
+   [
+    "PRIMARY",
+    1.0
+   ],
+   [
+    "SECONDARY",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "| jo"
+  ]
+ },
+ {
+  "id": "scan-naca-x4-typed-table",
+  "category": "scanned",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 61,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8747,
+  "gt_chars": 734,
+  "text_editable": 0.9973,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "8",
+    1.0
+   ],
+   [
+    "NACA RM A50A04",
+    1.0
+   ],
+   [
+    "TABLE I.- PHYSICAL CHARACTERISTICS OF X-4 AIRPLANE",
+    1.0
+   ],
+   [
+    "Engines (two)",
+    1.0
+   ],
+   [
+    "Westinghouse J-30-WE-7-9",
+    1.0
+   ],
+   [
+    "Rating (each) static thrust at sea level, pounds",
+    1.0
+   ],
+   [
+    "1600",
+    1.0
+   ],
+   [
+    "Airplane weight, pounds",
+    1.0
+   ],
+   [
+    "Maximum (238 gal fuel)",
+    1.0
+   ],
+   [
+    "7786",
+    1.0
+   ],
+   [
+    "Minimum (10 gal fuel trapped)",
+    1.0
+   ],
+   [
+    "6406",
+    1.0
+   ],
+   [
+    "Wing loading, pounds per square foot",
+    1.0
+   ],
+   [
+    "Maximum",
+    1.0
+   ],
+   [
+    "38.9",
+    1.0
+   ],
+   [
+    "Minimum",
+    1.0
+   ],
+   [
+    "32.0",
+    1.0
+   ],
+   [
+    "Center-of-gravity travel (flight 10), percent M.A.C.",
+    0.978
+   ],
+   [
+    "Gear down, full load",
+    1.0
+   ],
+   [
+    "19.35",
+    1.0
+   ],
+   [
+    "Gear down, empty",
+    1.0
+   ],
+   [
+    "16.65",
+    1.0
+   ],
+   [
+    "Gear up, full load",
+    1.0
+   ],
+   [
+    "19.05",
+    1.0
+   ],
+   [
+    "Gear up, empty",
+    1.0
+   ],
+   [
+    "16.25",
+    1.0
+   ],
+   [
+    "Height, over-all, feet",
+    1.0
+   ],
+   [
+    "14.83",
+    1.0
+   ],
+   [
+    "Length, over-all, feet",
+    1.0
+   ],
+   [
+    "23.25",
+    1.0
+   ],
+   [
+    "Wing",
+    1.0
+   ],
+   [
+    "Area, square feet",
+    1.0
+   ],
+   [
+    "200",
+    1.0
+   ],
+   [
+    "Span, feet",
+    1.0
+   ],
+   [
+    "26.83",
+    1.0
+   ],
+   [
+    "Airfoil section",
+    0.929
+   ],
+   [
+    "0010-64",
+    1.0
+   ],
+   [
+    "Mean aerodynamic chord, feet",
+    1.0
+   ],
+   [
+    "7.81",
+    1.0
+   ],
+   [
+    "Aspect ratio",
+    1.0
+   ],
+   [
+    "3.6",
+    1.0
+   ],
+   [
+    "Root chord, feet",
+    1.0
+   ],
+   [
+    "10.25",
+    1.0
+   ],
+   [
+    "Tip chord, feet",
+    1.0
+   ],
+   [
+    "4.67",
+    1.0
+   ],
+   [
+    "Taper ratio",
+    1.0
+   ],
+   [
+    "2.2:1",
+    1.0
+   ],
+   [
+    "Sweepback (leading edge), degrees",
+    1.0
+   ],
+   [
+    "41.57",
+    1.0
+   ],
+   [
+    "Dihedral (chord plane), degrees",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "Wing flaps (split)",
+    1.0
+   ],
+   [
+    "Area, square feet",
+    1.0
+   ],
+   [
+    "16.7",
+    1.0
+   ],
+   [
+    "Span, feet",
+    1.0
+   ],
+   [
+    "8.92",
+    1.0
+   ],
+   [
+    "Chord, percent wing chord",
+    1.0
+   ],
+   [
+    "25",
+    1.0
+   ],
+   [
+    "Travel, degrees",
+    1.0
+   ],
+   [
+    "30",
+    1.0
+   ],
+   [
+    "NACA",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   ".",
+   ".",
+   "‘",
+   ".",
+   "°",
+   "°",
+   ".",
+   ".",
+   "~",
+   ".",
+   "°",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   "«",
+   ".",
+   "°",
+   ".",
+   ".",
+   "e",
+   ".",
+   ".",
+   ".",
+   "e",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   "*",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   "“",
+   ".",
+   ".",
+   ".",
+   "e"
+  ]
+ },
+ {
+  "id": "cdc-vitalsigns-sepsis",
+  "category": "infographic",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 32,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7936,
+  "gt_chars": 1233,
+  "text_editable": 0.9984,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Prevent sepsis and improve early recognition.",
+    1.0
+   ],
+   [
+    "Improve health conditions.",
+    1.0
+   ],
+   [
+    "George is a 72-year-old man with diabetes. During",
+    1.0
+   ],
+   [
+    "his check-up, George’s healthcare provider takes the",
+    0.978
+   ],
+   [
+    "opportunity to strengthen his chronic disease care",
+    1.0
+   ],
+   [
+    "(glucose control and skin care), provide recommended",
+    1.0
+   ],
+   [
+    "vaccines, and share information about symptoms that",
+    1.0
+   ],
+   [
+    "indicate an infection is worsening or sepsis is developing.",
+    1.0
+   ],
+   [
+    "Educate patients and their families.",
+    1.0
+   ],
+   [
+    "One month later, George has a cut on his foot that might",
+    1.0
+   ],
+   [
+    "be infected. He calls his healthcare provider, who tells him",
+    1.0
+   ],
+   [
+    "how to take care of the cut and signs of infection. Two days",
+    1.0
+   ],
+   [
+    "later, his foot is worse and he becomes short of breath, has",
+    1.0
+   ],
+   [
+    "clammy skin, and is more tired than usual. He recognizes",
+    1.0
+   ],
+   [
+    "symptoms are worsening and it could be sepsis. He seeks",
+    1.0
+   ],
+   [
+    "medical attention immediately.",
+    1.0
+   ],
+   [
+    "Sepsis?",
+    1.0
+   ],
+   [
+    "Think sepsis. Act fast.",
+    1.0
+   ],
+   [
+    "At the hospital, a healthcare provider recognizes the signs",
+    1.0
+   ],
+   [
+    "and symptoms of sepsis. She immediately orders tests to",
+    1.0
+   ],
+   [
+    "determine the source of infection and starts appropriate",
+    1.0
+   ],
+   [
+    "treatment, including antibiotics. She documents the dose,",
+    1.0
+   ],
+   [
+    "duration, and purpose of antibiotics.",
+    1.0
+   ],
+   [
+    "Reassess patient management.",
+    1.0
+   ],
+   [
+    "Healthcare providers closely monitor George’s progress",
+    0.98
+   ],
+   [
+    "and adjust therapy as needed. When George improves,",
+    1.0
+   ],
+   [
+    "his providers transfer him to a rehabilitation facility to",
+    1.0
+   ],
+   [
+    "continue his recovery. The hospital care team discusses",
+    1.0
+   ],
+   [
+    "his treatment plan with the team at the new facility.",
+    1.0
+   ],
+   [
+    "SOURCE: CDC Vital Signs, August 2016.",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "cdc-vitalsigns-heart",
+  "category": "infographic",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 56,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8063,
+  "gt_chars": 1531,
+  "text_editable": 0.9987,
+  "text_baked": 0.0046,
+  "ghost_text": 0.0046,
+  "lines": [
+   [
+    "Preventable Deaths",
+    1.0
+   ],
+   [
+    "from Heart Disease & Stroke",
+    1.0
+   ],
+   [
+    "Improving health habits can",
+    1.0
+   ],
+   [
+    "save more lives",
+    1.0
+   ],
+   [
+    "Many deaths from heart disease",
+    1.0
+   ],
+   [
+    "and stroke can be prevented",
+    1.0
+   ],
+   [
+    "The ABCS of heart health",
+    1.0
+   ],
+   [
+    "■ Aspirin when appropriate",
+    1.0
+   ],
+   [
+    "■ Blood pressure control",
+    1.0
+   ],
+   [
+    "1 IN 3",
+    1.0
+   ],
+   [
+    "■ Cholesterol management",
+    1.0
+   ],
+   [
+    "■ Smoking cessation",
+    1.0
+   ],
+   [
+    "Nearly 1 in 3 deaths in the US each year is caused",
+    1.0
+   ],
+   [
+    "by heart disease and stroke.",
+    1.0
+   ],
+   [
+    "Communities can create healthier living spaces",
+    1.0
+   ],
+   [
+    "200,000",
+    1.0
+   ],
+   [
+    "■ Create tobacco-free areas.",
+    1.0
+   ],
+   [
+    "At least 200,000 deaths from heart disease",
+    1.0
+   ],
+   [
+    "and stroke each year are preventable.",
+    1.0
+   ],
+   [
+    "■ Promote smoking quitlines.",
+    1.0
+   ],
+   [
+    "■ Make safe walking areas.",
+    1.0
+   ],
+   [
+    "■ Improve access to healthy food.",
+    1.0
+   ],
+   [
+    "Individuals can take steps to reduce their risk",
+    1.0
+   ],
+   [
+    "■ Talk with your health care provider about the ABCS",
+    1.0
+   ],
+   [
+    "of heart health.",
+    1.0
+   ],
+   [
+    "Your chances of dying from heart disease",
+    1.0
+   ],
+   [
+    "and stroke are related to many things",
+    1.0
+   ],
+   [
+    "■ Get help to stop smoking. If you don’t smoke, don’t start.",
+    0.958
+   ],
+   [
+    "■ Try going for a brisk 10-minute walk, 3 times a day,",
+    1.0
+   ],
+   [
+    "5 days a week.",
+    1.0
+   ],
+   [
+    "■ Eat a heart-healthy diet with more fruits and vegetables",
+    1.0
+   ],
+   [
+    "Age",
+    1.0
+   ],
+   [
+    "and less sodium and trans fat.",
+    1.0
+   ],
+   [
+    "6 in 10: More than half of preventable heart disease and",
+    1.0
+   ],
+   [
+    "stroke deaths happen to people under age 65.",
+    1.0
+   ],
+   [
+    "■ Know the signs and symptoms of heart attack and",
+    1.0
+   ],
+   [
+    "stroke, and get help as needed.",
+    1.0
+   ],
+   [
+    "While the number of preventable deaths has declined in",
+    1.0
+   ],
+   [
+    "people ages 65–74, it has remained virtually unchanged in",
+    1.0
+   ],
+   [
+    "people under 65.",
+    1.0
+   ],
+   [
+    "Race/ethnicity",
+    1.0
+   ],
+   [
+    "2x: Blacks are nearly twice as likely as whites",
+    1.0
+   ],
+   [
+    "to die early from heart disease and stroke.",
+    1.0
+   ],
+   [
+    "Sex",
+    1.0
+   ],
+   [
+    "Men have a higher risk of death across all",
+    1.0
+   ],
+   [
+    "races and ethnic groups. Black men are",
+    1.0
+   ],
+   [
+    "most at risk.",
+    1.0
+   ],
+   [
+    "Location",
+    1.0
+   ],
+   [
+    "Risk of preventable death from heart disease and stroke",
+    1.0
+   ],
+   [
+    "varies by county, even within the same state.",
+    1.0
+   ],
+   [
+    "Counties in southern states have the greatest risk overall.",
+    1.0
+   ],
+   [
+    "www.cdc.gov/vitalsigns",
+    1.0
+   ],
+   [
+    "National Center for Chronic Disease Prevention and Health Promotion",
+    1.0
+   ],
+   [
+    "Division for Heart Disease and Stroke Prevention",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "TT",
+   "TT",
+   "J?",
+   "Qe",
+   "OND"
+  ]
+ },
+ {
+  "id": "census-century-of-serving",
+  "category": "infographic",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 64,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8131,
+  "gt_chars": 1314,
+  "text_editable": 0.997,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "A Century",
+    1.0
+   ],
+   [
+    "of Serving",
+    1.0
+   ],
+   [
+    "Size of the U.S. Armed Forces and",
+    1.0
+   ],
+   [
+    "Number of Veterans Since 1915",
+    1.0
+   ],
+   [
+    "A Century of Serving",
+    1.0
+   ],
+   [
+    "(Numbers in millions)",
+    1.0
+   ],
+   [
+    "U.S. Armed Forces",
+    1.0
+   ],
+   [
+    "World War II",
+    1.0
+   ],
+   [
+    "12.1 million men in",
+    1.0
+   ],
+   [
+    "arms, 1945",
+    1.0
+   ],
+   [
+    "Surge in American troops in Vietnam",
+    1.0
+   ],
+   [
+    "3.5 million men in arms, 1968",
+    1.0
+   ],
+   [
+    "World War I",
+    1.0
+   ],
+   [
+    "2.9 million men in",
+    1.0
+   ],
+   [
+    "arms, 1918",
+    1.0
+   ],
+   [
+    "Korean War",
+    1.0
+   ],
+   [
+    "3.6 million men in",
+    1.0
+   ],
+   [
+    "arms, 1952",
+    1.0
+   ],
+   [
+    "All-Volunteer Force",
+    1.0
+   ],
+   [
+    "Draft ends. U.S. moves to an",
+    1.0
+   ],
+   [
+    "all-volunteer force, 1973",
+    1.0
+   ],
+   [
+    "15",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "1915",
+    1.0
+   ],
+   [
+    "1920",
+    1.0
+   ],
+   [
+    "1925",
+    1.0
+   ],
+   [
+    "1930",
+    1.0
+   ],
+   [
+    "1935",
+    1.0
+   ],
+   [
+    "1940",
+    1.0
+   ],
+   [
+    "1945",
+    1.0
+   ],
+   [
+    "1950",
+    1.0
+   ],
+   [
+    "1955",
+    1.0
+   ],
+   [
+    "1960",
+    1.0
+   ],
+   [
+    "1965",
+    1.0
+   ],
+   [
+    "1970",
+    1.0
+   ],
+   [
+    "1975",
+    1.0
+   ],
+   [
+    "1980",
+    1.0
+   ],
+   [
+    "1985",
+    1.0
+   ],
+   [
+    "1990",
+    1.0
+   ],
+   [
+    "1995",
+    1.0
+   ],
+   [
+    "2000",
+    1.0
+   ],
+   [
+    "2005",
+    1.0
+   ],
+   [
+    "2010",
+    1.0
+   ],
+   [
+    "2015",
+    1.0
+   ],
+   [
+    "2020",
+    1.0
+   ],
+   [
+    "2025",
+    1.0
+   ],
+   [
+    "Those Who Served",
+    1.0
+   ],
+   [
+    "(Numbers in millions)",
+    1.0
+   ],
+   [
+    "U.S. veterans",
+    1.0
+   ],
+   [
+    "Percentage of the male population age 18+",
+    1.0
+   ],
+   [
+    "Percentage of the female population age 18+",
+    1.0
+   ],
+   [
+    "15%",
+    1.0
+   ],
+   [
+    "37%",
+    1.0
+   ],
+   [
+    "1%¹",
+    1.0
+   ],
+   [
+    "37%",
+    1.0
+   ],
+   [
+    "1%",
+    1.0
+   ],
+   [
+    "25%",
+    1.0
+   ],
+   [
+    "1%",
+    1.0
+   ],
+   [
+    "11%",
+    1.0
+   ],
+   [
+    "30",
+    1.0
+   ],
+   [
+    "25",
+    1.0
+   ],
+   [
+    "20",
+    1.0
+   ],
+   [
+    "15",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "1915",
+    1.0
+   ],
+   [
+    "1920",
+    1.0
+   ],
+   [
+    "1925",
+    1.0
+   ],
+   [
+    "1930",
+    1.0
+   ],
+   [
+    "1935",
+    1.0
+   ],
+   [
+    "1940",
+    1.0
+   ],
+   [
+    "1945",
+    1.0
+   ],
+   [
+    "1950",
+    1.0
+   ],
+   [
+    "1955",
+    1.0
+   ],
+   [
+    "1960",
+    1.0
+   ],
+   [
+    "1966",
+    1.0
+   ],
+   [
+    "1970",
+    1.0
+   ],
+   [
+    "1975",
+    1.0
+   ],
+   [
+    "1980",
+    1.0
+   ],
+   [
+    "1985",
+    1.0
+   ],
+   [
+    "1990",
+    1.0
+   ],
+   [
+    "1995",
+    1.0
+   ],
+   [
+    "2000",
+    1.0
+   ],
+   [
+    "2005",
+    1.0
+   ],
+   [
+    "2010",
+    1.0
+   ],
+   [
+    "2015",
+    1.0
+   ],
+   [
+    "2017",
+    1.0
+   ],
+   [
+    "2021",
+    1.0
+   ],
+   [
+    "2025",
+    1.0
+   ],
+   [
+    "World War I",
+    1.0
+   ],
+   [
+    "World War II",
+    1.0
+   ],
+   [
+    "Korean War",
+    1.0
+   ],
+   [
+    "Vietnam War",
+    1.0
+   ],
+   [
+    "Global War on Terror",
+    1.0
+   ],
+   [
+    "¹ The 1980 Census was the first to ask veteran status of both men and women.",
+    0.984
+   ],
+   [
+    "Note: The U.S. Census Bureau has reviewed this data product to ensure appropriate access, use, and disclosure avoidance",
+    1.0
+   ],
+   [
+    "protection of the confidential source data used to produce this product (Disclosure Review Board [DRB] approval number:",
+    1.0
+   ],
+   [
+    "CBDRB-FY27-SEHSD003-008). For more information on the ACS, visit <www.census.gov/acs>.",
+    0.96
+   ],
+   [
+    "U.S. Department of Commerce",
+    1.0
+   ],
+   [
+    "Economics and Statistics Administration",
+    1.0
+   ],
+   [
+    "U.S. CENSUS BUREAU",
+    1.0
+   ],
+   [
+    "census.gov",
+    1.0
+   ],
+   [
+    "Source: U.S. Census Bureau, Statistical Abstracts of the United States,",
+    1.0
+   ],
+   [
+    "2005 to 2025 American Community Survey (ACS) 1-year estimates, and",
+    1.0
+   ],
+   [
+    "U.S. Department of Veterans Affairs.",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "census-housing-costs-2025",
+  "category": "infographic",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 257,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.6774,
+  "gt_chars": 4207,
+  "text_editable": 0.9967,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Housing Costs: 2025",
+    1.0
+   ],
+   [
+    "American Community Survey",
+    1.0
+   ],
+   [
+    "By Jacob Fabina",
+    1.0
+   ],
+   [
+    "September 2026",
+    1.0
+   ],
+   [
+    "$2,163 was the median selected monthly owner",
+    0.842
+   ],
+   [
+    "costs for homes owned with a mortgage in 2025,",
+    1.0
+   ],
+   [
+    "an increase of 3.5 percent from the real median of",
+    1.0
+   ],
+   [
+    "$2,090 in 2024.",
+    1.0
+   ],
+   [
+    "This was not significantly different than the 3.8 percent",
+    1.0
+   ],
+   [
+    "increase between 2023 ($2,013) and 2024 in real median",
+    1.0
+   ],
+   [
+    "monthly owner costs. The real median mortgage payment",
+    1.0
+   ],
+   [
+    "increased 2.4 percent from $1,562 in 2024 to $1,598 in 2025,",
+    1.0
+   ],
+   [
+    "while annual median property insurance payments increased",
+    1.0
+   ],
+   [
+    "from $1,600 to $1,738.",
+    1.0
+   ],
+   [
+    "2.0% was the real increase in median gross rent,",
+    1.0
+   ],
+   [
+    "which includes the monthly cost of utilities and fuel,",
+    1.0
+   ],
+   [
+    "between 2024 and 2025.",
+    1.0
+   ],
+   [
+    "Median gross rent reached $1,557 in 2025. Excluding the",
+    1.0
+   ],
+   [
+    "monthly cost of utilities and fuel, growth in median contract rent",
+    1.0
+   ],
+   [
+    "outpaced inflation, with a real increase of 2.1 percent in 2025 to",
+    1.0
+   ],
+   [
+    "$1,371.",
+    1.0
+   ],
+   [
+    "21.9% was the median percentage of household",
+    1.0
+   ],
+   [
+    "income spent on selected monthly owner costs for",
+    1.0
+   ],
+   [
+    "owners with a mortgage in 2025.",
+    1.0
+   ],
+   [
+    "This measure of the cost burden on homeowners increased",
+    1.0
+   ],
+   [
+    "from 21.4 percent in 2024. For renters, the median percent of",
+    1.0
+   ],
+   [
+    "household income spent on gross rent remained at 30.9 percent",
+    1.0
+   ],
+   [
+    "in 2025 despite the gross rent increase.",
+    0.971
+   ],
+   [
+    "The share of renters not paying rent declined in seven states,",
+    1.0
+   ],
+   [
+    "including five in the South. However, the share not paying rent",
+    1.0
+   ],
+   [
+    "doubled in the District of Columbia in 2025. These rentals are",
+    0.981
+   ],
+   [
+    "generally provided free by friends or relatives or in exchange for",
+    1.0
+   ],
+   [
+    "services such as resident manager.",
+    1.0
+   ],
+   [
+    "The percent of households cost burdened, defined as those",
+    1.0
+   ],
+   [
+    "paying more than 30 percent of their household income on",
+    1.0
+   ],
+   [
+    "housing costs, was higher for renters than owners across",
+    1.0
+   ],
+   [
+    "Growth in Share of Renters Not Paying Rent for Selected",
+    1.0
+   ],
+   [
+    "States: 2024–2025",
+    1.0
+   ],
+   [
+    "States",
+    1.0
+   ],
+   [
+    "Share of renters",
+    1.0
+   ],
+   [
+    "not paying rent in",
+    1.0
+   ],
+   [
+    "2025",
+    1.0
+   ],
+   [
+    "Share of renters",
+    1.0
+   ],
+   [
+    "not paying rent in",
+    1.0
+   ],
+   [
+    "2024",
+    1.0
+   ],
+   [
+    "Change in share of",
+    1.0
+   ],
+   [
+    "renters not paying",
+    1.0
+   ],
+   [
+    "rent, 2024–2025",
+    1.0
+   ],
+   [
+    "Level",
+    1.0
+   ],
+   [
+    "Margin of",
+    1.0
+   ],
+   [
+    "error (±)²",
+    1.0
+   ],
+   [
+    "Level",
+    1.0
+   ],
+   [
+    "Margin of",
+    1.0
+   ],
+   [
+    "error (±)²",
+    1.0
+   ],
+   [
+    "Change¹",
+    0.857
+   ],
+   [
+    "Margin of",
+    1.0
+   ],
+   [
+    "error (±)²",
+    1.0
+   ],
+   [
+    "District of Columbia",
+    1.0
+   ],
+   [
+    "3.4",
+    1.0
+   ],
+   [
+    "1.1",
+    1.0
+   ],
+   [
+    "1.6",
+    1.0
+   ],
+   [
+    "0.6",
+    1.0
+   ],
+   [
+    "1.8",
+    1.0
+   ],
+   [
+    "1.3",
+    1.0
+   ],
+   [
+    "Massachusetts",
+    1.0
+   ],
+   [
+    "3.0",
+    1.0
+   ],
+   [
+    "0.4",
+    1.0
+   ],
+   [
+    "3.6",
+    1.0
+   ],
+   [
+    "0.3",
+    1.0
+   ],
+   [
+    "–0.6",
+    1.0
+   ],
+   [
+    "0.5",
+    1.0
+   ],
+   [
+    "Michigan",
+    1.0
+   ],
+   [
+    "5.1",
+    1.0
+   ],
+   [
+    "0.4",
+    1.0
+   ],
+   [
+    "5.7",
+    1.0
+   ],
+   [
+    "0.4",
+    1.0
+   ],
+   [
+    "–0.6",
+    1.0
+   ],
+   [
+    "0.6",
+    1.0
+   ],
+   [
+    "North Carolina",
+    1.0
+   ],
+   [
+    "5.1",
+    1.0
+   ],
+   [
+    "0.4",
+    1.0
+   ],
+   [
+    "5.7",
+    1.0
+   ],
+   [
+    "0.4",
+    1.0
+   ],
+   [
+    "–0.6",
+    1.0
+   ],
+   [
+    "0.5",
+    1.0
+   ],
+   [
+    "Georgia",
+    1.0
+   ],
+   [
+    "5.0",
+    1.0
+   ],
+   [
+    "0.3",
+    1.0
+   ],
+   [
+    "5.8",
+    1.0
+   ],
+   [
+    "0.4",
+    1.0
+   ],
+   [
+    "–0.8",
+    1.0
+   ],
+   [
+    "0.5",
+    1.0
+   ],
+   [
+    "South Carolina",
+    1.0
+   ],
+   [
+    "7.1",
+    1.0
+   ],
+   [
+    "0.6",
+    1.0
+   ],
+   [
+    "8.1",
+    1.0
+   ],
+   [
+    "0.7",
+    1.0
+   ],
+   [
+    "–1.0",
+    1.0
+   ],
+   [
+    "0.9",
+    1.0
+   ],
+   [
+    "Alabama",
+    1.0
+   ],
+   [
+    "9.3",
+    1.0
+   ],
+   [
+    "0.8",
+    1.0
+   ],
+   [
+    "10.7",
+    1.0
+   ],
+   [
+    "0.8",
+    1.0
+   ],
+   [
+    "–1.4",
+    1.0
+   ],
+   [
+    "1.1",
+    1.0
+   ],
+   [
+    "South Dakota",
+    1.0
+   ],
+   [
+    "5.3",
+    1.0
+   ],
+   [
+    "1.1",
+    1.0
+   ],
+   [
+    "7.5",
+    1.0
+   ],
+   [
+    "1.3",
+    1.0
+   ],
+   [
+    "–2.2",
+    1.0
+   ],
+   [
+    "1.7",
+    1.0
+   ],
+   [
+    "¹ Percentage point change estimates for these selected states were statisti-",
+    1.0
+   ],
+   [
+    "cally significant at the 90 percent confidence level.",
+    1.0
+   ],
+   [
+    "² A margin of error is a measure of an estimate’s variability. The larger",
+    0.983
+   ],
+   [
+    "the margin of error in relation to the size of the estimate, the less reliable the",
+    1.0
+   ],
+   [
+    "estimate.",
+    1.0
+   ],
+   [
+    "Note: Estimates adjusted for inflation.",
+    1.0
+   ],
+   [
+    "household income brackets, except for those earning less than",
+    1.0
+   ],
+   [
+    "$10,000, where the percent burdened did not differ. For those",
+    1.0
+   ],
+   [
+    "earning between $35,000 and $49,999 per year, the share of",
+    1.0
+   ],
+   [
+    "renters burdened was 72.1 percent, compared to 41.7 percent of",
+    1.0
+   ],
+   [
+    "owners.",
+    1.0
+   ],
+   [
+    "As of 2025, many states among those with the highest",
+    0.977
+   ],
+   [
+    "selected monthly owner cost burden for homes owned with a",
+    1.0
+   ],
+   [
+    "mortgage were in the Northeast and West. In the South, Florida",
+    1.0
+   ],
+   [
+    "homeowners spent 25.1 percent of their household income",
+    1.0
+   ],
+   [
+    "on owner costs and renters spent 35.5 percent of household",
+    1.0
+   ],
+   [
+    "income on gross rent.",
+    1.0
+   ],
+   [
+    "Percent of Homeowners and Renters Cost",
+    1.0
+   ],
+   [
+    "Burdened by Income Bracket: 2025",
+    1.0
+   ],
+   [
+    "(In percent)",
+    1.0
+   ],
+   [
+    "Owners burdened",
+    1.0
+   ],
+   [
+    "Renters burdened",
+    1.0
+   ],
+   [
+    "98",
+    1.0
+   ],
+   [
+    "98",
+    1.0
+   ],
+   [
+    "78",
+    1.0
+   ],
+   [
+    "84",
+    1.0
+   ],
+   [
+    "56",
+    1.0
+   ],
+   [
+    "86",
+    1.0
+   ],
+   [
+    "42",
+    1.0
+   ],
+   [
+    "72",
+    1.0
+   ],
+   [
+    "31",
+    1.0
+   ],
+   [
+    "49",
+    1.0
+   ],
+   [
+    "21",
+    1.0
+   ],
+   [
+    "26",
+    1.0
+   ],
+   [
+    "7",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ],
+   [
+    "Less than",
+    1.0
+   ],
+   [
+    "$10,000",
+    1.0
+   ],
+   [
+    "$10,000–",
+    1.0
+   ],
+   [
+    "$19,999",
+    1.0
+   ],
+   [
+    "$20,000–",
+    1.0
+   ],
+   [
+    "$34,999",
+    1.0
+   ],
+   [
+    "$35,000–",
+    1.0
+   ],
+   [
+    "$49,999",
+    1.0
+   ],
+   [
+    "$50,000–",
+    1.0
+   ],
+   [
+    "$74,999",
+    1.0
+   ],
+   [
+    "$75,000–",
+    1.0
+   ],
+   [
+    "$99,999",
+    1.0
+   ],
+   [
+    "$100,000",
+    1.0
+   ],
+   [
+    "or more",
+    1.0
+   ],
+   [
+    "Note: Estimates adjusted for inflation.",
+    1.0
+   ],
+   [
+    "Source: 2025 American Community Survey 1-year estimates.",
+    1.0
+   ],
+   [
+    "Real Median Gross Rent Over Time: 2021–2025",
+    0.944
+   ],
+   [
+    "(In 2025 dollars)",
+    1.0
+   ],
+   [
+    "1,560",
+    1.0
+   ],
+   [
+    "1,540",
+    1.0
+   ],
+   [
+    "1,520",
+    1.0
+   ],
+   [
+    "1,500",
+    1.0
+   ],
+   [
+    "1,480",
+    1.0
+   ],
+   [
+    "1,460",
+    1.0
+   ],
+   [
+    "1,440",
+    1.0
+   ],
+   [
+    "1,420",
+    1.0
+   ],
+   [
+    "1,400",
+    1.0
+   ],
+   [
+    "2021",
+    1.0
+   ],
+   [
+    "2022",
+    1.0
+   ],
+   [
+    "2023",
+    1.0
+   ],
+   [
+    "2024",
+    1.0
+   ],
+   [
+    "2025",
+    1.0
+   ],
+   [
+    "Note: Estimates adjusted for inflation.",
+    1.0
+   ],
+   [
+    "Source: 2021–2025 American Community Survey 1-year estimates.",
+    1.0
+   ],
+   [
+    "Median Costs as Percentage of Household Income for",
+    1.0
+   ],
+   [
+    "Selected States: 2025",
+    1.0
+   ],
+   [
+    "States",
+    1.0
+   ],
+   [
+    "Median monthly selected",
+    1.0
+   ],
+   [
+    "owner costs as percentage",
+    1.0
+   ],
+   [
+    "of income for households",
+    1.0
+   ],
+   [
+    "with a mortgage in 2025",
+    1.0
+   ],
+   [
+    "Median gross rent as",
+    1.0
+   ],
+   [
+    "percentage of income in",
+    1.0
+   ],
+   [
+    "2025",
+    1.0
+   ],
+   [
+    "Level",
+    1.0
+   ],
+   [
+    "Margin of",
+    1.0
+   ],
+   [
+    "error (±)¹",
+    1.0
+   ],
+   [
+    "Level",
+    1.0
+   ],
+   [
+    "Margin of",
+    1.0
+   ],
+   [
+    "error (±)¹",
+    1.0
+   ],
+   [
+    "California",
+    1.0
+   ],
+   [
+    "25.3",
+    1.0
+   ],
+   [
+    "0.2",
+    1.0
+   ],
+   [
+    "32.9",
+    1.0
+   ],
+   [
+    "0.3",
+    1.0
+   ],
+   [
+    "Florida",
+    1.0
+   ],
+   [
+    "25.1",
+    1.0
+   ],
+   [
+    "0.3",
+    1.0
+   ],
+   [
+    "35.5",
+    1.0
+   ],
+   [
+    "0.5",
+    1.0
+   ],
+   [
+    "Hawaii",
+    1.0
+   ],
+   [
+    "24.9",
+    1.0
+   ],
+   [
+    "0.8",
+    1.0
+   ],
+   [
+    "32.8",
+    1.0
+   ],
+   [
+    "1.2",
+    1.0
+   ],
+   [
+    "Colorado",
+    1.0
+   ],
+   [
+    "23.4",
+    1.0
+   ],
+   [
+    "0.3",
+    1.0
+   ],
+   [
+    "30.9",
+    1.0
+   ],
+   [
+    "0.7",
+    1.0
+   ],
+   [
+    "Washington",
+    1.0
+   ],
+   [
+    "23.4",
+    1.0
+   ],
+   [
+    "0.3",
+    1.0
+   ],
+   [
+    "30.3",
+    1.0
+   ],
+   [
+    "0.6",
+    1.0
+   ],
+   [
+    "New Jersey",
+    1.0
+   ],
+   [
+    "23.3",
+    1.0
+   ],
+   [
+    "0.3",
+    1.0
+   ],
+   [
+    "31.6",
+    1.0
+   ],
+   [
+    "0.7",
+    1.0
+   ],
+   [
+    "Rhode Island",
+    1.0
+   ],
+   [
+    "23.2",
+    1.0
+   ],
+   [
+    "0.8",
+    1.0
+   ],
+   [
+    "29.8",
+    1.0
+   ],
+   [
+    "1.4",
+    1.0
+   ],
+   [
+    "New York",
+    1.0
+   ],
+   [
+    "23.0",
+    1.0
+   ],
+   [
+    "0.2",
+    1.0
+   ],
+   [
+    "31.2",
+    1.0
+   ],
+   [
+    "0.4",
+    1.0
+   ],
+   [
+    "Oregon",
+    1.0
+   ],
+   [
+    "23.0",
+    1.0
+   ],
+   [
+    "0.4",
+    1.0
+   ],
+   [
+    "31.6",
+    1.0
+   ],
+   [
+    "0.8",
+    1.0
+   ],
+   [
+    "Wyoming",
+    1.0
+   ],
+   [
+    "22.9",
+    1.0
+   ],
+   [
+    "1.1",
+    1.0
+   ],
+   [
+    "25.5",
+    1.0
+   ],
+   [
+    "2.0",
+    1.0
+   ],
+   [
+    "¹ A margin of error is a measure of an estimate’s variability. The larger",
+    0.983
+   ],
+   [
+    "the margin of error in relation to the size of the estimate, the less reliable the",
+    1.0
+   ],
+   [
+    "estimate.",
+    1.0
+   ],
+   [
+    "The U.S. Census Bureau has reviewed this data product to ensure appropriate access, use, and disclosure avoidance protection of the confidential source data used to produce this product (Data Management System",
+    1.0
+   ],
+   [
+    "(DMS) number: P-7533841; Disclosure Review Board (DRB) approval number: CBDRB-FY27-SEHSD003-001).",
+    1.0
+   ],
+   [
+    "U.S. Department of Commerce",
+    1.0
+   ],
+   [
+    "U.S. CENSUS BUREAU",
+    1.0
+   ],
+   [
+    "census.gov",
+    1.0
+   ],
+   [
+    "Note: For more information on the American Community Survey,",
+    1.0
+   ],
+   [
+    "refer to <www.census.gov/programs-surveys/acs/>.",
+    1.0
+   ],
+   [
+    "Source: 2021–2025 American Community Survey 1-year estimates.",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nws-extreme-heat-planning-timeline",
+  "category": "infographic",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 40,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.671,
+  "gt_chars": 611,
+  "text_editable": 1.0,
+  "text_baked": 0.0033,
+  "ghost_text": 0.0033,
+  "lines": [
+   [
+    "Extreme Heat Planning Timeline",
+    1.0
+   ],
+   [
+    "Pre-Season",
+    1.0
+   ],
+   [
+    "Start planning before hot",
+    1.0
+   ],
+   [
+    "weather arrives.",
+    1.0
+   ],
+   [
+    "Build an emergency kit",
+    1.0
+   ],
+   [
+    "Make a plan for",
+    1.0
+   ],
+   [
+    "power outages",
+    1.0
+   ],
+   [
+    "Become trained in first aid",
+    1.0
+   ],
+   [
+    "for heat-related emergencies",
+    1.0
+   ],
+   [
+    "Check that your A/C and",
+    1.0
+   ],
+   [
+    "fans are in working order",
+    1.0
+   ],
+   [
+    "A Few Days Out",
+    1.0
+   ],
+   [
+    "If the forecast calls for extreme",
+    1.0
+   ],
+   [
+    "heat, be ready.",
+    1.0
+   ],
+   [
+    "Gather food, water,",
+    1.0
+   ],
+   [
+    "and medication",
+    1.0
+   ],
+   [
+    "Make a list of friends",
+    1.0
+   ],
+   [
+    "and family to check on",
+    1.0
+   ],
+   [
+    "& help them prepare",
+    1.0
+   ],
+   [
+    "Know your local cooling",
+    1.0
+   ],
+   [
+    "shelters or other",
+    1.0
+   ],
+   [
+    "cool locations",
+    1.0
+   ],
+   [
+    "Reschedule outdoor events",
+    1.0
+   ],
+   [
+    "During and After",
+    1.0
+   ],
+   [
+    "Remain vigilant and",
+    1.0
+   ],
+   [
+    "stay informed.",
+    1.0
+   ],
+   [
+    "Stay in air conditioning",
+    1.0
+   ],
+   [
+    "and out of the sun",
+    1.0
+   ],
+   [
+    "if possible",
+    1.0
+   ],
+   [
+    "Check on friends, family,",
+    1.0
+   ],
+   [
+    "neighbors, and pets",
+    1.0
+   ],
+   [
+    "Drink plenty of water",
+    1.0
+   ],
+   [
+    "Take breaks and use a",
+    1.0
+   ],
+   [
+    "buddy system if",
+    1.0
+   ],
+   [
+    "working outdoors",
+    1.0
+   ],
+   [
+    "weather.gov",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "ni"
+  ]
+ },
+ {
+  "id": "usgs-doi-infographic",
+  "category": "infographic",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 38,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7952,
+  "gt_chars": 938,
+  "text_editable": 0.9904,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Digital Object Identifiers",
+    1.0
+   ],
+   [
+    "for USGS Data and Software",
+    1.0
+   ],
+   [
+    "Digital Object Identifiers (DOIs) are unique, persistent",
+    0.98
+   ],
+   [
+    "identifiers assigned to a specific work, like a data release.",
+    1.0
+   ],
+   [
+    "A DOI name is an alphanumeric",
+    0.958
+   ],
+   [
+    "character string divided into",
+    1.0
+   ],
+   [
+    "two parts: 10.5066/F7DB8141",
+    1.0
+   ],
+   [
+    "a prefix and a suffix, separated by a slash.",
+    1.0
+   ],
+   [
+    "10.5066 /",
+    1.0
+   ],
+   [
+    "is the prefix for USGS data and software DOIs.",
+    1.0
+   ],
+   [
+    "Navigate users to your data",
+    1.0
+   ],
+   [
+    "A DOI directs to a URL where an object, or information",
+    1.0
+   ],
+   [
+    "about an object is found online.",
+    1.0
+   ],
+   [
+    "N",
+    1.0
+   ],
+   [
+    "DOI",
+    1.0
+   ],
+   [
+    "W",
+    1.0
+   ],
+   [
+    "E",
+    1.0
+   ],
+   [
+    "URL",
+    1.0
+   ],
+   [
+    "S",
+    1.0
+   ],
+   [
+    "https://doi.org/10.5066/F7DB8141",
+    1.0
+   ],
+   [
+    "will redirect users to",
+    1.0
+   ],
+   [
+    "https://code.usgs.gov/usgs/fortpymdwizard",
+    1.0
+   ],
+   [
+    "When a DOI is clicked by a user,",
+    0.96
+   ],
+   [
+    "it is redirected to the URL that was assigned to the DOI.",
+    1.0
+   ],
+   [
+    "DOIs aren't magic",
+    0.933
+   ],
+   [
+    "DOIs stay constant, but the location of the object can change.",
+    0.981
+   ],
+   [
+    "If the URL for an object changes, the metadata for the DOI must be updated",
+    0.983
+   ],
+   [
+    "in the DOI Tool* so the DOI will continue to redirect users to the object.",
+    0.967
+   ],
+   [
+    "2%",
+    1.0
+   ],
+   [
+    "of USGS data/software",
+    1.0
+   ],
+   [
+    "DOIs (as of 2021) are",
+    1.0
+   ],
+   [
+    "assigned to broken URLs",
+    1.0
+   ],
+   [
+    "*Contact GS_Data_Management@usgs.gov if you have questions or need help updating your DOI!",
+    0.987
+   ],
+   [
+    "U.S. Department of Interior",
+    1.0
+   ],
+   [
+    "U.S. Geological Survey",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "epa-sensors-thresholds-table",
+  "category": "table",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 42,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7652,
+  "gt_chars": 783,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Regulatory smoke exposure thresholds",
+    1.0
+   ],
+   [
+    "State",
+    1.0
+   ],
+   [
+    "Threshold Value",
+    1.0
+   ],
+   [
+    "(or PM 2.5 concentration)",
+    1.0
+   ],
+   [
+    "Action",
+    1.0
+   ],
+   [
+    "CA",
+    1.0
+   ],
+   [
+    "AQI ≥ 150 (150.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use",
+    1.0
+   ],
+   [
+    "AQI ≥ 500 (500.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "AQI ≥ 101 (35.5 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Develop training and communication program",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use",
+    1.0
+   ],
+   [
+    "AQI ≥ 201 (150.5 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "AQI ≥ 501 (500.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "• Implement respiratory protection program",
+    1.0
+   ],
+   [
+    "20.5 µg/m 3",
+    1.0
+   ],
+   [
+    "• Develop information and hazard communication plan",
+    1.0
+   ],
+   [
+    "• Encourage use of exposure controls",
+    1.0
+   ],
+   [
+    "55.5 µg/m 3",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use at no cost",
+    1.0
+   ],
+   [
+    "OR",
+    1.0
+   ],
+   [
+    "WA",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "Engineering controls",
+    1.0
+   ],
+   [
+    "• work in buildings or",
+    1.0
+   ],
+   [
+    "vehicles with filtered",
+    1.0
+   ],
+   [
+    "air",
+    1.0
+   ],
+   [
+    "Administrative controls",
+    1.0
+   ],
+   [
+    "• relocate work",
+    1.0
+   ],
+   [
+    "• change schedule or",
+    1.0
+   ],
+   [
+    "intensity",
+    1.0
+   ],
+   [
+    "• increase breaks",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-ejdsi-feature-priority-table",
+  "category": "table",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 55,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7923,
+  "gt_chars": 638,
+  "text_editable": 0.9796,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "1",
+    1.0
+   ],
+   [
+    "Identified Gap",
+    1.0
+   ],
+   [
+    "Between Users &",
+    1.0
+   ],
+   [
+    "NASA Data",
+    1.0
+   ],
+   [
+    "2",
+    1.0
+   ],
+   [
+    "Leveraged NASA",
+    1.0
+   ],
+   [
+    "Data Services",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ],
+   [
+    "Feature & Data",
+    1.0
+   ],
+   [
+    "Prioritization",
+    1.0
+   ],
+   [
+    "4",
+    1.0
+   ],
+   [
+    "Data Workflow",
+    1.0
+   ],
+   [
+    "Process",
+    1.0
+   ],
+   [
+    "Feature",
+    1.0
+   ],
+   [
+    "Priority",
+    1.0
+   ],
+   [
+    "Feature",
+    1.0
+   ],
+   [
+    "Priority",
+    1.0
+   ],
+   [
+    "Change background on hover",
+    1.0
+   ],
+   [
+    "P1 ✅",
+    0.667
+   ],
+   [
+    "Filter by geographic area",
+    1.0
+   ],
+   [
+    "P2 🕑",
+    0.667
+   ],
+   [
+    "Help Tutorial",
+    1.0
+   ],
+   [
+    "P1 ✅",
+    0.667
+   ],
+   [
+    "Add or remove columns (compare mode)",
+    1.0
+   ],
+   [
+    "P2 ✅",
+    0.667
+   ],
+   [
+    "Filter by indicator",
+    1.0
+   ],
+   [
+    "P1 ✅",
+    0.667
+   ],
+   [
+    "Download dataset",
+    1.0
+   ],
+   [
+    "P2",
+    1.0
+   ],
+   [
+    "Filter by intended use",
+    1.0
+   ],
+   [
+    "P1 ✅",
+    0.667
+   ],
+   [
+    "Sort by newest first or alphabetical",
+    1.0
+   ],
+   [
+    "P3",
+    1.0
+   ],
+   [
+    "View by list",
+    1.0
+   ],
+   [
+    "P1 ✅",
+    0.667
+   ],
+   [
+    "View dataset visualization",
+    1.0
+   ],
+   [
+    "P3",
+    1.0
+   ],
+   [
+    "View by columns (table mode)",
+    1.0
+   ],
+   [
+    "P1 ✅",
+    0.667
+   ],
+   [
+    "View dataset images",
+    1.0
+   ],
+   [
+    "P3",
+    1.0
+   ],
+   [
+    "View dataset overview",
+    1.0
+   ],
+   [
+    "P1 ✅",
+    0.667
+   ],
+   [
+    "Share dataset",
+    1.0
+   ],
+   [
+    "P1 ✅",
+    0.667
+   ],
+   [
+    "Explore related source to a data set",
+    1.0
+   ],
+   [
+    "P3",
+    1.0
+   ],
+   [
+    "View tool tips for metadata categories",
+    1.0
+   ],
+   [
+    "P1 ✅",
+    0.667
+   ],
+   [
+    "View related variables as an attribute",
+    1.0
+   ],
+   [
+    "P3",
+    1.0
+   ],
+   [
+    "Explore source in SDE",
+    1.0
+   ],
+   [
+    "P1: must-have, P2: good-to-have, P3: nice-to-have",
+    1.0
+   ],
+   [
+    "✅: Complete, 🕑: In progress",
+    0.955
+   ],
+   [
+    "P3 ✅",
+    0.667
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-burstcube-lessons-table-dark",
+  "category": "table",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 47,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8118,
+  "gt_chars": 1004,
+  "text_editable": 0.992,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "BurstCube Lessons Learned",
+    1.0
+   ],
+   [
+    "Top 3 Lessons Learned",
+    1.0
+   ],
+   [
+    "What Happened?",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "2",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ],
+   [
+    "What did we learn from it?",
+    1.0
+   ],
+   [
+    "Proposed Mitigation Strategies",
+    1.0
+   ],
+   [
+    "Recommended Actions",
+    1.0
+   ],
+   [
+    "Scalability is not true…",
+    1.0
+   ],
+   [
+    "“Mission complexity doesn’t scale",
+    0.933
+   ],
+   [
+    "with size. Even though the budget is",
+    1.0
+   ],
+   [
+    "small, the complexity is still there.",
+    1.0
+   ],
+   [
+    "It’s a space mission.”",
+    0.895
+   ],
+   [
+    "Reduced complexity everywhere!",
+    1.0
+   ],
+   [
+    "e.g. simpler components, less",
+    1.0
+   ],
+   [
+    "components, find the minimal",
+    1.0
+   ],
+   [
+    "set/solution for the problem",
+    1.0
+   ],
+   [
+    "(including software)",
+    1.0
+   ],
+   [
+    "“Test as you fly” objective,",
+    0.917
+   ],
+   [
+    "missed the mark",
+    1.0
+   ],
+   [
+    "When other issues arise and take",
+    1.0
+   ],
+   [
+    "away schedule margin continue to",
+    1.0
+   ],
+   [
+    "“Test as you fly” with an",
+    0.95
+   ],
+   [
+    "incompressible test list",
+    1.0
+   ],
+   [
+    "Test everything in as close to a flight",
+    1.0
+   ],
+   [
+    "configuration as possible. This",
+    1.0
+   ],
+   [
+    "includes operations end-to-end",
+    1.0
+   ],
+   [
+    "testing (data, flight",
+    1.0
+   ],
+   [
+    "hardware/software, etc.)",
+    1.0
+   ],
+   [
+    "Create an incompressible test list",
+    1.0
+   ],
+   [
+    "and stick to it, implement day-in-the-",
+    1.0
+   ],
+   [
+    "testing campaigns, and verify and",
+    1.0
+   ],
+   [
+    "validate the mission system early and",
+    1.0
+   ],
+   [
+    "often",
+    1.0
+   ],
+   [
+    "Mentoring at all levels of the",
+    1.0
+   ],
+   [
+    "project was not implemented",
+    1.0
+   ],
+   [
+    "Early career team members are not",
+    1.0
+   ],
+   [
+    "the only ones that should have",
+    1.0
+   ],
+   [
+    "mentors. Mentoring allows us to",
+    1.0
+   ],
+   [
+    "learn from our previous mistakes",
+    1.0
+   ],
+   [
+    "Create a mentoring plan (even if it’s",
+    0.968
+   ],
+   [
+    "at the project level) and do not",
+    1.0
+   ],
+   [
+    "divert from it",
+    1.0
+   ],
+   [
+    "SSC26-FT-43",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "eia-mer-ldv-miles-table",
+  "category": "table",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 91,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8974,
+  "gt_chars": 1556,
+  "text_editable": 0.9942,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Table 1.9 Light-Duty Vehicle Average Miles Traveled by Technology Type",
+    1.0
+   ],
+   [
+    "(Miles per Vehiclea)",
+    1.0
+   ],
+   [
+    "Internal Combustion Engine Vehicles",
+    1.0
+   ],
+   [
+    "Motor Gasoline",
+    1.0
+   ],
+   [
+    "Vehiclesb",
+    1.0
+   ],
+   [
+    "I",
+    1.0
+   ],
+   [
+    "Diesel",
+    1.0
+   ],
+   [
+    "Vehicles",
+    1.0
+   ],
+   [
+    "I",
+    1.0
+   ],
+   [
+    "Electric Vehicles",
+    1.0
+   ],
+   [
+    "Hybrid Electric",
+    1.0
+   ],
+   [
+    "VehiclesC",
+    0.889
+   ],
+   [
+    "Battery Electric",
+    1.0
+   ],
+   [
+    "Vehiclesd",
+    1.0
+   ],
+   [
+    "I",
+    1.0
+   ],
+   [
+    "Plug-in Hybrid Electric",
+    1.0
+   ],
+   [
+    "Vehiclese",
+    1.0
+   ],
+   [
+    "2016",
+    1.0
+   ],
+   [
+    "9,946",
+    1.0
+   ],
+   [
+    "10,647",
+    1.0
+   ],
+   [
+    "12,161",
+    1.0
+   ],
+   [
+    "6,782",
+    1.0
+   ],
+   [
+    "9,555",
+    1.0
+   ],
+   [
+    "2017",
+    1.0
+   ],
+   [
+    "E10,070",
+    1.0
+   ],
+   [
+    "E10,220",
+    1.0
+   ],
+   [
+    "E12,031",
+    1.0
+   ],
+   [
+    "E6,055",
+    1.0
+   ],
+   [
+    "ES,188",
+    0.833
+   ],
+   [
+    "2018",
+    1.0
+   ],
+   [
+    "10,217",
+    1.0
+   ],
+   [
+    "10,494",
+    1.0
+   ],
+   [
+    "12,013",
+    1.0
+   ],
+   [
+    "5,594",
+    1.0
+   ],
+   [
+    "9,134",
+    1.0
+   ],
+   [
+    "2019",
+    1.0
+   ],
+   [
+    "9,883",
+    1.0
+   ],
+   [
+    "9,789",
+    1.0
+   ],
+   [
+    "11,486",
+    1.0
+   ],
+   [
+    "6,028",
+    1.0
+   ],
+   [
+    "8,842",
+    1.0
+   ],
+   [
+    "2020",
+    1.0
+   ],
+   [
+    "10,135",
+    1.0
+   ],
+   [
+    "10,136",
+    1.0
+   ],
+   [
+    "11,526",
+    1.0
+   ],
+   [
+    "6,682",
+    1.0
+   ],
+   [
+    "9,335",
+    1.0
+   ],
+   [
+    "2021",
+    1.0
+   ],
+   [
+    "9,892",
+    1.0
+   ],
+   [
+    "10,264",
+    1.0
+   ],
+   [
+    "10,753",
+    1.0
+   ],
+   [
+    "6,570",
+    1.0
+   ],
+   [
+    "8,673",
+    1.0
+   ],
+   [
+    "2022",
+    1.0
+   ],
+   [
+    "20231",
+    0.8
+   ],
+   [
+    "12,492",
+    1.0
+   ],
+   [
+    "13,909",
+    1.0
+   ],
+   [
+    "14,938",
+    1.0
+   ],
+   [
+    "13,070",
+    1.0
+   ],
+   [
+    "12,682",
+    1.0
+   ],
+   [
+    "2024",
+    1.0
+   ],
+   [
+    "12,451",
+    1.0
+   ],
+   [
+    "13,905",
+    1.0
+   ],
+   [
+    "14,469",
+    1.0
+   ],
+   [
+    "12,839",
+    1.0
+   ],
+   [
+    "11,368",
+    1.0
+   ],
+   [
+    "a See Note 2, \"Light-Duty Vehicle Average Annual Miles Traveled by",
+    1.0
+   ],
+   [
+    "Technology Type,\" at end of section.",
+    1.0
+   ],
+   [
+    "b Does not include hybrid electric vehicles.",
+    1.0
+   ],
+   [
+    "c See \"Hybrid Electric Vehicle (HEV)\" in Glossary.",
+    0.977
+   ],
+   [
+    "d See \"Battery Electric Vehicle (BEV)\" in Glossary.",
+    1.0
+   ],
+   [
+    "e See \"Plug-in Hybrid Electric Vehicle (PHEV)\" in Glossary.",
+    1.0
+   ],
+   [
+    "f Through 2022, data are EIA estimates based on S&P Global Mobility",
+    0.964
+   ],
+   [
+    "Odometer data and Vehicles in Operation data. Beginning in 2023, data are EIA",
+    0.985
+   ],
+   [
+    "estimates based on S&P Global Mobility Vehicle Miles Traveled data and Vehicles",
+    1.0
+   ],
+   [
+    "in Operation data.",
+    1.0
+   ],
+   [
+    "22",
+    1.0
+   ],
+   [
+    "E=Estimate.",
+    1.0
+   ],
+   [
+    "Note: • Data are for on-road vehicles less than or equal to 8,500 pounds",
+    1.0
+   ],
+   [
+    "(includes passenger cars and light trucks).",
+    1.0
+   ],
+   [
+    "• Data are derived from vehicle",
+    1.0
+   ],
+   [
+    "odometer reading data. • Geographic coverage is the 50 states and the District of",
+    1.0
+   ],
+   [
+    "Columbia.",
+    1.0
+   ],
+   [
+    "Web Page: See http://www.eia.gov/totalenergy/data/monthly/#summary (Excel",
+    1.0
+   ],
+   [
+    "and CSV files) for all available annual data beginning in 2016.",
+    1.0
+   ],
+   [
+    "Source: • 2016-2022: Calculated by EIA using S&P Global Mobility Odometer",
+    0.984
+   ],
+   [
+    "data and Vehicles in Operation data. • 2023 forward: Calculated by EIA using",
+    0.984
+   ],
+   [
+    "S&P Global Vehicle Miles Traveled data and Vehicles in Operations data.",
+    1.0
+   ],
+   [
+    "U. S. Energy Information Administration / Monthly Energy Review November 2026",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nchs-db510-data-table",
+  "category": "table",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 102,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8342,
+  "gt_chars": 2572,
+  "text_editable": 0.9977,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "NCHS Data Brief ■ No. 510 ■ October 2024",
+    1.0
+   ],
+   [
+    "Data table for Figure 2. Percentage of emergency department visits made by adults age 65 and",
+    1.0
+   ],
+   [
+    "older with and without Alzheimer disease who arrived by ambulance, by age group:",
+    1.0
+   ],
+   [
+    "United States, 2020–2022",
+    1.0
+   ],
+   [
+    "Age group (years)",
+    1.0
+   ],
+   [
+    "Percent",
+    1.0
+   ],
+   [
+    "Standard error",
+    1.0
+   ],
+   [
+    "95% confidence interval",
+    1.0
+   ],
+   [
+    "Total",
+    1.0
+   ],
+   [
+    "With Alzheimer disease",
+    1.0
+   ],
+   [
+    "Without Alzheimer disease",
+    1.0
+   ],
+   [
+    "61.0",
+    1.0
+   ],
+   [
+    "34.9",
+    1.0
+   ],
+   [
+    "2.8",
+    1.0
+   ],
+   [
+    "1.1",
+    1.0
+   ],
+   [
+    "55.2–66.6",
+    1.0
+   ],
+   [
+    "32.8–37.0",
+    1.0
+   ],
+   [
+    "65–74",
+    1.0
+   ],
+   [
+    "With Alzheimer disease",
+    1.0
+   ],
+   [
+    "Without Alzheimer disease",
+    1.0
+   ],
+   [
+    "52.2",
+    1.0
+   ],
+   [
+    "28.8",
+    1.0
+   ],
+   [
+    "6.4",
+    1.0
+   ],
+   [
+    "1.2",
+    1.0
+   ],
+   [
+    "38.8–65.4",
+    1.0
+   ],
+   [
+    "26.4–31.3",
+    1.0
+   ],
+   [
+    "75–84",
+    1.0
+   ],
+   [
+    "With Alzheimer disease",
+    1.0
+   ],
+   [
+    "Without Alzheimer disease",
+    1.0
+   ],
+   [
+    "56.0",
+    1.0
+   ],
+   [
+    "36.9",
+    1.0
+   ],
+   [
+    "4.5",
+    1.0
+   ],
+   [
+    "1.4",
+    1.0
+   ],
+   [
+    "46.8–65.0",
+    1.0
+   ],
+   [
+    "34.2–39.6",
+    1.0
+   ],
+   [
+    "85 and older",
+    1.0
+   ],
+   [
+    "With Alzheimer disease",
+    1.0
+   ],
+   [
+    "Without Alzheimer disease",
+    1.0
+   ],
+   [
+    "69.4",
+    1.0
+   ],
+   [
+    "49.2",
+    1.0
+   ],
+   [
+    "4.3",
+    1.0
+   ],
+   [
+    "2.2",
+    1.0
+   ],
+   [
+    "60.0–77.7",
+    1.0
+   ],
+   [
+    "44.7–53.7",
+    1.0
+   ],
+   [
+    "NOTES: Percentages are based on a sample of 602 emergency department (ED) visits made by adults age 65 and older with Alzheimer disease, representing an",
+    1.0
+   ],
+   [
+    "annual average of approximately 1.99 million ED visits, and a sample of 8,582 ED visits made by adults age 65 and older without Alzheimer disease, representing",
+    1.0
+   ],
+   [
+    "an annual average of approximately 26.96 million ED visits. Data on arrival by ambulance were missing for 3.8% of ED visits made by adults age 65 and older with",
+    1.0
+   ],
+   [
+    "Alzheimer disease and 1.1% of ED visits made by adults age 65 and older without Alzheimer disease; records with missing data were excluded from the analysis.",
+    1.0
+   ],
+   [
+    "To be counted as an ED visit by a patient with Alzheimer disease, the “Alzheimer’s disease/Dementia” checkbox on the survey instrument had to be marked.",
+    0.977
+   ],
+   [
+    "SOURCE: National Center for Health Statistics, National Hospital Ambulatory Medical Care Survey, 2020–2022.",
+    1.0
+   ],
+   [
+    "Data table for Figure 3. Percentage of emergency department visits made by adults age 65 and",
+    1.0
+   ],
+   [
+    "older with and without Alzheimer disease who live in a nursing home, by age group:",
+    1.0
+   ],
+   [
+    "United States, 2020–2022",
+    1.0
+   ],
+   [
+    "Age group (years)",
+    1.0
+   ],
+   [
+    "Percent",
+    1.0
+   ],
+   [
+    "Standard error",
+    1.0
+   ],
+   [
+    "95% confidence interval",
+    1.0
+   ],
+   [
+    "Total",
+    1.0
+   ],
+   [
+    "With Alzheimer disease",
+    1.0
+   ],
+   [
+    "Without Alzheimer disease",
+    1.0
+   ],
+   [
+    "29.6",
+    1.0
+   ],
+   [
+    "5.9",
+    1.0
+   ],
+   [
+    "3.0",
+    1.0
+   ],
+   [
+    "0.4",
+    1.0
+   ],
+   [
+    "23.7–36.0",
+    1.0
+   ],
+   [
+    "5.1–6.8",
+    1.0
+   ],
+   [
+    "65–74",
+    1.0
+   ],
+   [
+    "With Alzheimer disease",
+    1.0
+   ],
+   [
+    "Without Alzheimer disease",
+    1.0
+   ],
+   [
+    "22.3",
+    1.0
+   ],
+   [
+    "2.9",
+    1.0
+   ],
+   [
+    "4.2",
+    1.0
+   ],
+   [
+    "0.4",
+    1.0
+   ],
+   [
+    "14.3–32.1",
+    1.0
+   ],
+   [
+    "2.2–3.7",
+    1.0
+   ],
+   [
+    "75–84",
+    1.0
+   ],
+   [
+    "With Alzheimer disease",
+    1.0
+   ],
+   [
+    "Without Alzheimer disease",
+    1.0
+   ],
+   [
+    "25.1",
+    1.0
+   ],
+   [
+    "6.0",
+    1.0
+   ],
+   [
+    "4.6",
+    1.0
+   ],
+   [
+    "0.7",
+    1.0
+   ],
+   [
+    "16.4–35.4",
+    1.0
+   ],
+   [
+    "4.7–7.5",
+    1.0
+   ],
+   [
+    "85 and older",
+    1.0
+   ],
+   [
+    "With Alzheimer disease",
+    1.0
+   ],
+   [
+    "Without Alzheimer disease",
+    1.0
+   ],
+   [
+    "36.9",
+    1.0
+   ],
+   [
+    "15.0",
+    1.0
+   ],
+   [
+    "5.1",
+    1.0
+   ],
+   [
+    "1.5",
+    1.0
+   ],
+   [
+    "26.8–40.8",
+    1.0
+   ],
+   [
+    "12.1–18.3",
+    1.0
+   ],
+   [
+    "NOTES: Percentages are based on a sample of 602 emergency department (ED) visits made by adults age 65 and older with Alzheimer disease, representing an",
+    1.0
+   ],
+   [
+    "annual average of approximately 1.99 million ED visits, and a sample of 8,582 ED visits made by adults age 65 and older without Alzheimer disease, representing",
+    1.0
+   ],
+   [
+    "an annual average of approximately 26.96 million ED visits. Data on residence were missing for 2.1% of ED visits by adults age 65 and older with Alzheimer",
+    1.0
+   ],
+   [
+    "disease and 2.9% of ED visits by adults 65 and older without Alzheimer disease; records with missing data were excluded from the analysis. To be counted as an",
+    1.0
+   ],
+   [
+    "ED visit by a patient with Alzheimer disease, the “Alzheimer’s disease/Dementia” checkbox on the survey instrument had to be marked.",
+    0.973
+   ],
+   [
+    "SOURCE: National Center for Health Statistics, National Hospital Ambulatory Medical Care Survey, 2020–2022.",
+    1.0
+   ],
+   [
+    "■ 8 ■",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "arxiv-2612-28351-table",
+  "category": "table",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 231,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7544,
+  "gt_chars": 2036,
+  "text_editable": 0.9902,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "ZH-BPE",
+    1.0
+   ],
+   [
+    "ZH-LexDP",
+    1.0
+   ],
+   [
+    "Condition",
+    1.0
+   ],
+   [
+    "Task",
+    1.0
+   ],
+   [
+    "Items Difference",
+    1.0
+   ],
+   [
+    "Original scores",
+    1.0
+   ],
+   [
+    "PIQA",
+    1.0
+   ],
+   [
+    "HellaSwag",
+    1.0
+   ],
+   [
+    "RACE-Middle",
+    1.0
+   ],
+   [
+    "ARC-Easy",
+    1.0
+   ],
+   [
+    "DREAM",
+    1.0
+   ],
+   [
+    "Global PIQA",
+    1.0
+   ],
+   [
+    "C3 Dialogue",
+    1.0
+   ],
+   [
+    "Belebele",
+    1.0
+   ],
+   [
+    "1,838",
+    1.0
+   ],
+   [
+    "10,042",
+    1.0
+   ],
+   [
+    "1,436",
+    1.0
+   ],
+   [
+    "2,376",
+    1.0
+   ],
+   [
+    "2,041",
+    1.0
+   ],
+   [
+    "100",
+    1.0
+   ],
+   [
+    "1,890",
+    1.0
+   ],
+   [
+    "900",
+    1.0
+   ],
+   [
+    "−0.11",
+    0.8
+   ],
+   [
+    "+2.13",
+    1.0
+   ],
+   [
+    "+0.56",
+    1.0
+   ],
+   [
+    "−1.81",
+    0.8
+   ],
+   [
+    "+2.89",
+    1.0
+   ],
+   [
+    "+6.00",
+    1.0
+   ],
+   [
+    "+0.85",
+    1.0
+   ],
+   [
+    "−1.11",
+    0.8
+   ],
+   [
+    "[−2.45, 2.18]",
+    0.917
+   ],
+   [
+    "[1.35, 2.89]",
+    1.0
+   ],
+   [
+    "[−1.99, 3.09]",
+    1.0
+   ],
+   [
+    "[−4.04, 0.42]",
+    1.0
+   ],
+   [
+    "[0.57, 5.17]",
+    1.0
+   ],
+   [
+    "[−7.00, 18.00]",
+    1.0
+   ],
+   [
+    "[−1.54, 3.23]",
+    1.0
+   ],
+   [
+    "[−4.26, 2.18]",
+    1.0
+   ],
+   [
+    "All eight (micro) 20,623",
+    1.0
+   ],
+   [
+    "+1.20",
+    1.0
+   ],
+   [
+    "[0.58, 1.84]",
+    1.0
+   ],
+   [
+    "PIQA",
+    1.0
+   ],
+   [
+    "HellaSwag",
+    1.0
+   ],
+   [
+    "RACE-Middle",
+    1.0
+   ],
+   [
+    "ARC-Easy",
+    1.0
+   ],
+   [
+    "DREAM",
+    1.0
+   ],
+   [
+    "Global PIQA",
+    1.0
+   ],
+   [
+    "C3 Dialogue",
+    1.0
+   ],
+   [
+    "Belebele",
+    1.0
+   ],
+   [
+    "+3.37",
+    1.0
+   ],
+   [
+    "[0.76, 6.04]",
+    1.0
+   ],
+   [
+    "+3.39",
+    1.0
+   ],
+   [
+    "[2.27, 4.49]",
+    1.0
+   ],
+   [
+    "−1.67",
+    0.8
+   ],
+   [
+    "[−4.57, 1.27]",
+    1.0
+   ],
+   [
+    "+1.09",
+    1.0
+   ],
+   [
+    "[−1.35, 3.54]",
+    1.0
+   ],
+   [
+    "+6.08",
+    1.0
+   ],
+   [
+    "[3.59, 8.54]",
+    1.0
+   ],
+   [
+    "+4.00 [−9.00, 17.00]",
+    1.0
+   ],
+   [
+    "−2.65 [−5.29, −0.05]",
+    0.944
+   ],
+   [
+    "−0.78",
+    0.8
+   ],
+   [
+    "[−4.39, 2.93]",
+    1.0
+   ],
+   [
+    "+2.01 [−0.65, 4.73]",
+    1.0
+   ],
+   [
+    "+3.98",
+    1.0
+   ],
+   [
+    "[2.88, 5.08]",
+    1.0
+   ],
+   [
+    "0.00 [−3.03, 3.15]",
+    1.0
+   ],
+   [
+    "+1.35 [−1.14, 3.83]",
+    1.0
+   ],
+   [
+    "+6.71",
+    1.0
+   ],
+   [
+    "[4.21, 9.15]",
+    1.0
+   ],
+   [
+    "+8.00 [−5.00, 21.00]",
+    1.0
+   ],
+   [
+    "−1.38 [−3.99, 1.26]",
+    0.941
+   ],
+   [
+    "+0.44 [−3.14, 4.07]",
+    1.0
+   ],
+   [
+    "+2.30",
+    1.0
+   ],
+   [
+    "[1.50, 3.10]",
+    1.0
+   ],
+   [
+    "+2.87",
+    1.0
+   ],
+   [
+    "1,139",
+    1.0
+   ],
+   [
+    "2,383",
+    1.0
+   ],
+   [
+    "561",
+    1.0
+   ],
+   [
+    "1,568",
+    1.0
+   ],
+   [
+    "795",
+    1.0
+   ],
+   [
+    "78",
+    1.0
+   ],
+   [
+    "1,252",
+    1.0
+   ],
+   [
+    "415",
+    1.0
+   ],
+   [
+    "+0.88",
+    1.0
+   ],
+   [
+    "+2.60",
+    1.0
+   ],
+   [
+    "+1.25",
+    1.0
+   ],
+   [
+    "−0.26",
+    0.8
+   ],
+   [
+    "−0.25",
+    0.8
+   ],
+   [
+    "+5.13",
+    1.0
+   ],
+   [
+    "+3.59",
+    1.0
+   ],
+   [
+    "−1.20",
+    0.8
+   ],
+   [
+    "[−2.02, 3.83]",
+    1.0
+   ],
+   [
+    "[1.05, 4.22]",
+    1.0
+   ],
+   [
+    "[−2.99, 5.38]",
+    1.0
+   ],
+   [
+    "[−2.99, 2.52]",
+    1.0
+   ],
+   [
+    "[−3.87, 3.44]",
+    1.0
+   ],
+   [
+    "[−9.09, 19.05]",
+    1.0
+   ],
+   [
+    "[0.64, 6.65]",
+    1.0
+   ],
+   [
+    "[−6.14, 3.79]",
+    1.0
+   ],
+   [
+    "8,191",
+    1.0
+   ],
+   [
+    "+1.43",
+    1.0
+   ],
+   [
+    "[0.37, 2.53]",
+    1.0
+   ],
+   [
+    "1,821",
+    1.0
+   ],
+   [
+    "9,803",
+    1.0
+   ],
+   [
+    "1,239",
+    1.0
+   ],
+   [
+    "2,352",
+    1.0
+   ],
+   [
+    "1,919",
+    1.0
+   ],
+   [
+    "100",
+    1.0
+   ],
+   [
+    "1,810",
+    1.0
+   ],
+   [
+    "900",
+    1.0
+   ],
+   [
+    "0.00",
+    1.0
+   ],
+   [
+    "+2.11",
+    1.0
+   ],
+   [
+    "+1.37",
+    1.0
+   ],
+   [
+    "−1.91",
+    0.8
+   ],
+   [
+    "+3.18",
+    1.0
+   ],
+   [
+    "+6.00",
+    1.0
+   ],
+   [
+    "+0.99",
+    1.0
+   ],
+   [
+    "−1.11",
+    0.8
+   ],
+   [
+    "[−2.35, 2.30]",
+    1.0
+   ],
+   [
+    "[1.32, 2.89]",
+    1.0
+   ],
+   [
+    "[−1.38, 4.12]",
+    1.0
+   ],
+   [
+    "[−4.16, 0.34]",
+    1.0
+   ],
+   [
+    "[0.78, 5.52]",
+    1.0
+   ],
+   [
+    "[−7.00, 18.00]",
+    1.0
+   ],
+   [
+    "[−1.45, 3.47]",
+    1.0
+   ],
+   [
+    "[−4.26, 2.18]",
+    1.0
+   ],
+   [
+    "All eight (micro) 19,944",
+    1.0
+   ],
+   [
+    "+1.27",
+    1.0
+   ],
+   [
+    "[0.63, 1.92]",
+    1.0
+   ],
+   [
+    "Per character",
+    1.0
+   ],
+   [
+    "1,838",
+    1.0
+   ],
+   [
+    "10,042",
+    1.0
+   ],
+   [
+    "1,436",
+    1.0
+   ],
+   [
+    "2,376",
+    1.0
+   ],
+   [
+    "2,041",
+    1.0
+   ],
+   [
+    "100",
+    1.0
+   ],
+   [
+    "1,890",
+    1.0
+   ],
+   [
+    "900",
+    1.0
+   ],
+   [
+    "All eight (micro) 20,623",
+    1.0
+   ],
+   [
+    "Stable boundary PIQA",
+    1.0
+   ],
+   [
+    "HellaSwag",
+    1.0
+   ],
+   [
+    "RACE-Middle",
+    1.0
+   ],
+   [
+    "ARC-Easy",
+    1.0
+   ],
+   [
+    "DREAM",
+    1.0
+   ],
+   [
+    "Global PIQA",
+    1.0
+   ],
+   [
+    "C3 Dialogue",
+    1.0
+   ],
+   [
+    "Belebele",
+    1.0
+   ],
+   [
+    "All eight (micro)",
+    1.0
+   ],
+   [
+    "Unflagged items PIQA",
+    1.0
+   ],
+   [
+    "HellaSwag",
+    1.0
+   ],
+   [
+    "RACE-Middle",
+    1.0
+   ],
+   [
+    "ARC-Easy",
+    1.0
+   ],
+   [
+    "DREAM",
+    1.0
+   ],
+   [
+    "Global PIQA",
+    1.0
+   ],
+   [
+    "C3 Dialogue",
+    1.0
+   ],
+   [
+    "Belebele",
+    1.0
+   ],
+   [
+    "95% CI Difference",
+    0.933
+   ],
+   [
+    "95% CI",
+    1.0
+   ],
+   [
+    "−1.03 [−3.32, 1.25]",
+    0.941
+   ],
+   [
+    "+2.29",
+    1.0
+   ],
+   [
+    "[1.49, 3.07]",
+    1.0
+   ],
+   [
+    "+1.95 [−0.75, 4.68]",
+    0.941
+   ],
+   [
+    "−1.05 [−3.20, 1.09]",
+    0.941
+   ],
+   [
+    "+4.02",
+    1.0
+   ],
+   [
+    "[1.78, 6.34]",
+    1.0
+   ],
+   [
+    "+8.00 [−3.00, 19.00]",
+    1.0
+   ],
+   [
+    "+0.74 [−1.64, 3.20]",
+    1.0
+   ],
+   [
+    "+0.89 [−2.44, 4.27]",
+    1.0
+   ],
+   [
+    "+1.58",
+    1.0
+   ],
+   [
+    "[0.95, 2.24]",
+    1.0
+   ],
+   [
+    "[2.07, 3.66]",
+    1.0
+   ],
+   [
+    "−1.67 [−4.61, 1.23]",
+    0.941
+   ],
+   [
+    "+3.27",
+    1.0
+   ],
+   [
+    "[1.67, 4.93]",
+    1.0
+   ],
+   [
+    "+3.74 [−0.69, 8.09]",
+    1.0
+   ],
+   [
+    "+0.38 [−2.22, 2.98]",
+    1.0
+   ],
+   [
+    "+2.39 [−1.18, 5.94]",
+    1.0
+   ],
+   [
+    "+8.97 [−4.55, 22.50]",
+    1.0
+   ],
+   [
+    "+2.80 [−0.16, 5.78]",
+    1.0
+   ],
+   [
+    "+0.24 [−4.82, 5.20]",
+    1.0
+   ],
+   [
+    "+1.81",
+    1.0
+   ],
+   [
+    "[0.74, 2.91]",
+    1.0
+   ],
+   [
+    "−0.88 [−3.20, 1.42]",
+    0.941
+   ],
+   [
+    "+2.26",
+    1.0
+   ],
+   [
+    "[1.45, 3.06]",
+    1.0
+   ],
+   [
+    "+1.94 [−0.91, 4.84]",
+    1.0
+   ],
+   [
+    "−1.19 [−3.35, 0.98]",
+    0.941
+   ],
+   [
+    "+4.12",
+    1.0
+   ],
+   [
+    "[1.80, 6.49]",
+    1.0
+   ],
+   [
+    "+8.00 [−3.00, 19.00]",
+    1.0
+   ],
+   [
+    "+0.94 [−1.52, 3.47]",
+    1.0
+   ],
+   [
+    "+0.89 [−2.44, 4.27]",
+    1.0
+   ],
+   [
+    "+1.57",
+    1.0
+   ],
+   [
+    "[0.93, 2.23]",
+    1.0
+   ],
+   [
+    "Table 14: Accuracy differences in percentage points between each Chinese model and EN-BPE under the same",
+    1.0
+   ],
+   [
+    "evaluation condition. Positive values favor the Chinese model. Each pooled estimate weights the retained questions",
+    1.0
+   ],
+   [
+    "equally. Intervals use 10,000 paired bootstrap samples.",
+    1.0
+   ],
+   [
+    "15",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "eia-fuel-share-by-region",
+  "category": "chart",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 32,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8505,
+  "gt_chars": 212,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Fuel use by world region, 2016",
+    1.0
+   ],
+   [
+    "share of total",
+    1.0
+   ],
+   [
+    "100%",
+    1.0
+   ],
+   [
+    "90%",
+    1.0
+   ],
+   [
+    "80%",
+    1.0
+   ],
+   [
+    "70%",
+    1.0
+   ],
+   [
+    "60%",
+    1.0
+   ],
+   [
+    "50%",
+    1.0
+   ],
+   [
+    "40%",
+    1.0
+   ],
+   [
+    "30%",
+    1.0
+   ],
+   [
+    "20%",
+    1.0
+   ],
+   [
+    "10%",
+    1.0
+   ],
+   [
+    "0%",
+    1.0
+   ],
+   [
+    "Central",
+    1.0
+   ],
+   [
+    "and South",
+    1.0
+   ],
+   [
+    "America",
+    1.0
+   ],
+   [
+    "Middle",
+    1.0
+   ],
+   [
+    "East",
+    1.0
+   ],
+   [
+    "Africa",
+    1.0
+   ],
+   [
+    "North",
+    1.0
+   ],
+   [
+    "America",
+    1.0
+   ],
+   [
+    "Europe",
+    1.0
+   ],
+   [
+    "Asia and",
+    1.0
+   ],
+   [
+    "Oceania",
+    1.0
+   ],
+   [
+    "Eurasia",
+    1.0
+   ],
+   [
+    "nuclear,",
+    1.0
+   ],
+   [
+    "renewables,",
+    1.0
+   ],
+   [
+    "and other",
+    1.0
+   ],
+   [
+    "natural gas",
+    1.0
+   ],
+   [
+    "coal",
+    1.0
+   ],
+   [
+    "petroleum and",
+    1.0
+   ],
+   [
+    "other liquids",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "eia-electricity-generation-change",
+  "category": "chart",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 28,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7655,
+  "gt_chars": 251,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Annual change in U.S. electricity generation by energy source (2010-20)",
+    1.0
+   ],
+   [
+    "billion kilowatthours",
+    1.0
+   ],
+   [
+    "Forecast",
+    1.0
+   ],
+   [
+    "300",
+    1.0
+   ],
+   [
+    "250",
+    1.0
+   ],
+   [
+    "200",
+    1.0
+   ],
+   [
+    "150",
+    1.0
+   ],
+   [
+    "100",
+    1.0
+   ],
+   [
+    "50",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "2010",
+    1.0
+   ],
+   [
+    "2011",
+    1.0
+   ],
+   [
+    "2012",
+    1.0
+   ],
+   [
+    "2013",
+    1.0
+   ],
+   [
+    "2014",
+    1.0
+   ],
+   [
+    "2015",
+    1.0
+   ],
+   [
+    "2016",
+    1.0
+   ],
+   [
+    "2017",
+    1.0
+   ],
+   [
+    "2018",
+    1.0
+   ],
+   [
+    "2019",
+    1.0
+   ],
+   [
+    "2020",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "-50",
+    1.0
+   ],
+   [
+    "-100",
+    1.0
+   ],
+   [
+    "-150",
+    1.0
+   ],
+   [
+    "-200",
+    1.0
+   ],
+   [
+    "-250",
+    1.0
+   ],
+   [
+    "-300",
+    1.0
+   ],
+   [
+    "Net change in",
+    1.0
+   ],
+   [
+    "total generation",
+    1.0
+   ],
+   [
+    "Renewables",
+    1.0
+   ],
+   [
+    "(non-hydro)",
+    1.0
+   ],
+   [
+    "Natural gas",
+    1.0
+   ],
+   [
+    "Hydropower",
+    1.0
+   ],
+   [
+    "Other",
+    1.0
+   ],
+   [
+    "Nuclear",
+    1.0
+   ],
+   [
+    "Coal",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "census-disability-across-us",
+  "category": "chart",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 71,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8487,
+  "gt_chars": 719,
+  "text_editable": 0.9986,
+  "text_baked": 0.0056,
+  "ghost_text": 0.0056,
+  "lines": [
+   [
+    "Disability Across the U.S.",
+    1.0
+   ],
+   [
+    "Number of People With a Disability by Age, Sex and Type",
+    1.0
+   ],
+   [
+    "Male",
+    1.0
+   ],
+   [
+    "Female",
+    1.0
+   ],
+   [
+    "K = Thousands",
+    1.0
+   ],
+   [
+    "M = Millions",
+    1.0
+   ],
+   [
+    "HEARING difficulty",
+    1.0
+   ],
+   [
+    "172K",
+    1.0
+   ],
+   [
+    "149K",
+    1.0
+   ],
+   [
+    "2.5M",
+    1.0
+   ],
+   [
+    "1.6M",
+    1.0
+   ],
+   [
+    "4.5M",
+    1.0
+   ],
+   [
+    "3.4M",
+    1.0
+   ],
+   [
+    "5–17",
+    1.0
+   ],
+   [
+    "18–64",
+    1.0
+   ],
+   [
+    "65+",
+    1.0
+   ],
+   [
+    "VISION difficulty",
+    1.0
+   ],
+   [
+    "297K",
+    1.0
+   ],
+   [
+    "296K",
+    1.0
+   ],
+   [
+    "2.1M",
+    1.0
+   ],
+   [
+    "2.4M",
+    1.0
+   ],
+   [
+    "1.5M",
+    1.0
+   ],
+   [
+    "2.0M",
+    1.0
+   ],
+   [
+    "5–17",
+    1.0
+   ],
+   [
+    "18–64",
+    1.0
+   ],
+   [
+    "65+",
+    1.0
+   ],
+   [
+    "COGNITIVE difficulty",
+    1.0
+   ],
+   [
+    "1.8M",
+    1.0
+   ],
+   [
+    "1.0M",
+    1.0
+   ],
+   [
+    "5.5M",
+    1.0
+   ],
+   [
+    "5.5M",
+    1.0
+   ],
+   [
+    "2.0M",
+    1.0
+   ],
+   [
+    "2.7M",
+    1.0
+   ],
+   [
+    "5–17",
+    1.0
+   ],
+   [
+    "18–64",
+    1.0
+   ],
+   [
+    "65+",
+    1.0
+   ],
+   [
+    "AMBULATORY difficulty",
+    1.0
+   ],
+   [
+    "189K",
+    1.0
+   ],
+   [
+    "163K",
+    1.0
+   ],
+   [
+    "3.8M",
+    1.0
+   ],
+   [
+    "4.7M",
+    1.0
+   ],
+   [
+    "4.7M",
+    1.0
+   ],
+   [
+    "7.4M",
+    1.0
+   ],
+   [
+    "5–17",
+    1.0
+   ],
+   [
+    "18–64",
+    1.0
+   ],
+   [
+    "65+",
+    1.0
+   ],
+   [
+    "SELF-CARE difficulty",
+    1.0
+   ],
+   [
+    "465K",
+    1.0
+   ],
+   [
+    "261K",
+    1.0
+   ],
+   [
+    "1.7M",
+    1.0
+   ],
+   [
+    "1.7M",
+    1.0
+   ],
+   [
+    "1.7M",
+    1.0
+   ],
+   [
+    "2.5M",
+    1.0
+   ],
+   [
+    "5–17",
+    1.0
+   ],
+   [
+    "18–64",
+    1.0
+   ],
+   [
+    "65+",
+    1.0
+   ],
+   [
+    "INDEPENDENT LIVING difficulty",
+    1.0
+   ],
+   [
+    "*",
+    1.0
+   ],
+   [
+    "3.9M",
+    1.0
+   ],
+   [
+    "4.2M",
+    1.0
+   ],
+   [
+    "2.8M",
+    1.0
+   ],
+   [
+    "4.9M",
+    1.0
+   ],
+   [
+    "5–17",
+    1.0
+   ],
+   [
+    "18–64",
+    1.0
+   ],
+   [
+    "65+",
+    1.0
+   ],
+   [
+    "*Data for the 5–17 age group with an independent living disability are not shown because these estimates are not available for people",
+    1.0
+   ],
+   [
+    "under age 18 in the disability series tables on data.census.gov.",
+    1.0
+   ],
+   [
+    "U.S. Department of Commerce",
+    1.0
+   ],
+   [
+    "U.S. CENSUS BUREAU",
+    1.0
+   ],
+   [
+    "census.gov",
+    1.0
+   ],
+   [
+    "Source: 2024 American Community Survey 1-year estimates,",
+    0.98
+   ],
+   [
+    "<www.census.gov/programs-surveys/acs.html>",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "ee",
+   "=",
+   "Da"
+  ]
+ },
+ {
+  "id": "nchs-db520-bar-chart",
+  "category": "chart",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 35,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8966,
+  "gt_chars": 1000,
+  "text_editable": 0.997,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "NCHS Data Brief ■ No. 520 ■ December 2024",
+    1.0
+   ],
+   [
+    "Receipt of family planning services in the past 12 months was highest",
+    1.0
+   ],
+   [
+    "among White, non-Hispanic (subsequently, White) females.",
+    1.0
+   ],
+   [
+    "In 2022–2023, a higher percentage of White females ages 15–49 received any family",
+    1.0
+   ],
+   [
+    "planning service in the past 12 months (39.7%) compared with Black non-Hispanic",
+    1.0
+   ],
+   [
+    "(subsequently, Black) (34.7%) and Hispanic (32.4%) females (Figure 3, Table 3).",
+    1.0
+   ],
+   [
+    "A higher percentage of White females (27.0%) received a birth control method or",
+    1.0
+   ],
+   [
+    "prescription compared with Black (21.0%) and Hispanic (20.3%) females.",
+    1.0
+   ],
+   [
+    "Figure 3. Percentage of females ages 15‒49 who received any family planning service or a",
+    0.986
+   ],
+   [
+    "birth control method or prescription from a medical care provider in the past 12 months, by",
+    1.0
+   ],
+   [
+    "race and Hispanic origin: United States, 2022‒2023",
+    0.977
+   ],
+   [
+    "Black, non-Hispanic",
+    1.0
+   ],
+   [
+    "Hispanic",
+    1.0
+   ],
+   [
+    "White, non-Hispanic",
+    1.0
+   ],
+   [
+    "50",
+    1.0
+   ],
+   [
+    "1 39.7",
+    1.0
+   ],
+   [
+    "40",
+    1.0
+   ],
+   [
+    "34.7",
+    1.0
+   ],
+   [
+    "32.4",
+    1.0
+   ],
+   [
+    "30",
+    1.0
+   ],
+   [
+    "Percent",
+    1.0
+   ],
+   [
+    "1 27.0",
+    1.0
+   ],
+   [
+    "21.0",
+    1.0
+   ],
+   [
+    "20",
+    1.0
+   ],
+   [
+    "20.3",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "Any family planning service",
+    1.0
+   ],
+   [
+    "Birth control method or prescription",
+    1.0
+   ],
+   [
+    "1 Significantly different from Black non-Hispanic and Hispanic females (p < 0.05).",
+    1.0
+   ],
+   [
+    "NOTE: People of Hispanic origin may be of any race.",
+    1.0
+   ],
+   [
+    "SOURCE: National Center for Health Statistics, National Survey of Family Growth, 2022‒2023.",
+    0.988
+   ],
+   [
+    "■ 3 ■",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-asrs-reporter-pie",
+  "category": "chart",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 33,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.915,
+  "gt_chars": 241,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Reporter Distribution",
+    1.0
+   ],
+   [
+    "January 2023 – December 2023",
+    1.0
+   ],
+   [
+    "UAS,",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "Air Taxi",
+    1.0
+   ],
+   [
+    "Other, Dispatch, Flight Crew,",
+    1.0
+   ],
+   [
+    "2.0%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "2.6%",
+    1.0
+   ],
+   [
+    "Air Traffic",
+    1.0
+   ],
+   [
+    "Control,",
+    1.0
+   ],
+   [
+    "3.2%",
+    1.0
+   ],
+   [
+    "Maintenance,",
+    1.0
+   ],
+   [
+    "3.3%",
+    1.0
+   ],
+   [
+    "Ground,",
+    1.0
+   ],
+   [
+    "6.3%",
+    1.0
+   ],
+   [
+    "Air Carrier",
+    1.0
+   ],
+   [
+    "Flight Crew,",
+    1.0
+   ],
+   [
+    "52.1%",
+    1.0
+   ],
+   [
+    "Flight",
+    1.0
+   ],
+   [
+    "Attendant,",
+    1.0
+   ],
+   [
+    "15.7%",
+    1.0
+   ],
+   [
+    "n = 106,087 Reports",
+    1.0
+   ],
+   [
+    "General",
+    1.0
+   ],
+   [
+    "Aviation",
+    1.0
+   ],
+   [
+    "Flight Crew,",
+    1.0
+   ],
+   [
+    "14.4%",
+    1.0
+   ],
+   [
+    "12",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ja-digital-budget-p2",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 52,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.6077,
+  "gt_chars": 1004,
+  "text_editable": 0.9875,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "令和８年度予算概算要求のポイント",
+    1.0
+   ],
+   [
+    " 生成ＡＩの活用環境の整備や利活用を促進する。",
+    0.913
+   ],
+   [
+    " 政府情報システムについて、年間を通じた一元的なプロジェクト監理を厳格に実施し、重複投資を排除し、効率的で",
+    0.962
+   ],
+   [
+    "利便性の高い情報システムの整備を進め、使い勝手のよい行政サービスを実現する。",
+    1.0
+   ],
+   [
+    " 社会全体のデジタル化を牽引していくため、司令塔となるデジタル庁の体制を強化する。",
+    0.976
+   ],
+   [
+    "⇒",
+    0.0
+   ],
+   [
+    "デジタル化による新しい付加価値を生み出し、社会的課題を解決するため、",
+    1.0
+   ],
+   [
+    "誰一人取り残されないデジタル社会の実現を目指す。",
+    1.0
+   ],
+   [
+    "７年度",
+    1.0
+   ],
+   [
+    "８年度",
+    1.0
+   ],
+   [
+    "（単位：億円）",
+    1.0
+   ],
+   [
+    "対前年度",
+    1.0
+   ],
+   [
+    "費",
+    1.0
+   ],
+   [
+    "179.7",
+    1.0
+   ],
+   [
+    "214.1",
+    1.0
+   ],
+   [
+    "34.4",
+    1.0
+   ],
+   [
+    "デ ジ タ ル 社 会 形 成 の 推 進",
+    1.0
+   ],
+   [
+    "12.4",
+    1.0
+   ],
+   [
+    "19.0",
+    1.0
+   ],
+   [
+    "6.6",
+    1.0
+   ],
+   [
+    "営",
+    1.0
+   ],
+   [
+    "167.3",
+    1.0
+   ],
+   [
+    "195.1",
+    1.0
+   ],
+   [
+    "27.8",
+    1.0
+   ],
+   [
+    "情 報 シ ス テ ム の 整 備 ・ 運 用",
+    1.0
+   ],
+   [
+    "4,572.8",
+    1.0
+   ],
+   [
+    "5,929.6",
+    1.0
+   ],
+   [
+    "1,356.8",
+    1.0
+   ],
+   [
+    "デ",
+    1.0
+   ],
+   [
+    "4,752.5",
+    1.0
+   ],
+   [
+    "6,143.7",
+    1.0
+   ],
+   [
+    "1,391.2",
+    1.0
+   ],
+   [
+    "政",
+    1.0
+   ],
+   [
+    "策",
+    1.0
+   ],
+   [
+    "デ",
+    1.0
+   ],
+   [
+    "ジ",
+    1.0
+   ],
+   [
+    "ジ",
+    1.0
+   ],
+   [
+    "等",
+    1.0
+   ],
+   [
+    "タ",
+    1.0
+   ],
+   [
+    "タ",
+    1.0
+   ],
+   [
+    "ル",
+    1.0
+   ],
+   [
+    "ル",
+    1.0
+   ],
+   [
+    "経",
+    1.0
+   ],
+   [
+    "庁",
+    1.0
+   ],
+   [
+    "庁",
+    1.0
+   ],
+   [
+    "の",
+    1.0
+   ],
+   [
+    "運",
+    1.0
+   ],
+   [
+    "合",
+    1.0
+   ],
+   [
+    "計",
+    1.0
+   ],
+   [
+    "【政策等経費】",
+    1.0
+   ],
+   [
+    "• 社会全体のデジタル化を推進していくため、生成ＡＩの活用環境の整備や利活用を促進する。",
+    0.976
+   ],
+   [
+    "• 生活に密接に関連する準公共・相互連携分野のデジタル化を推進する。",
+    1.0
+   ],
+   [
+    "• 社会全体のデジタル化を牽引していく立場から、デジタル庁に求められる業務に適した体制を強化する。",
+    1.0
+   ],
+   [
+    "【情報システムの整備・運用】",
+    1.0
+   ],
+   [
+    "• 国の情報システムの整備・管理の基本方針等に基づき、重複投資を排除し、効率的で利便性の高い情報システムを整備するため、年間",
+    1.0
+   ],
+   [
+    "を通じた一元的なプロジェクト監理を厳格に実施し、デジタル庁で整備する共通基盤の利活用を前提としたシステムの統合・共通化、情",
+    1.0
+   ],
+   [
+    "報連携を進め、使い勝手のよい行政サービスを実現する。",
+    1.0
+   ],
+   [
+    "• 共通基盤であるマイナポータルの利便性向上、利用拡大のためのオンライン申請機能を充実し、マイナンバーカード機能のスマート",
+    1.0
+   ],
+   [
+    "フォンへの搭載、国家資格等情報連携・活用システムによるオンライン・デジタル化、公共サービスメッシュによる行政が保持するデー",
+    0.984
+   ],
+   [
+    "タ活用・連携のための整備、生成ＡＩの活用環境の整備と利活用の促進等を行う。",
+    0.946
+   ],
+   [
+    "• また、ガバメントソリューションサービスやガバメントクラウド等の各府省庁が共通で利用するシステム・ネットワークの整備、各府",
+    1.0
+   ],
+   [
+    "省庁の政府情報システムの最適化、自治体情報システムの標準化・ガバメントクラウド移行後の運用経費に係る総合的な対策に基づく取",
+    1.0
+   ],
+   [
+    "組等を推進する。",
+    1.0
+   ],
+   [
+    "※このほか、独立行政法人情報処理推進機構との連携を強化し、データ利活用を推進するため、必要な人員体制の費用を拠出。",
+    0.956
+   ],
+   [
+    "2",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ja-digital-budget-p4",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 77,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.6774,
+  "gt_chars": 875,
+  "text_editable": 0.9817,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "AIの活用環境の整備と利活用の促進",
+    1.0
+   ],
+   [
+    " 人口減少による人手不足が深刻化する我が国では、公共サービスを維持するためには、行政機関のAI利活用が不可欠。",
+    0.964
+   ],
+   [
+    " このため、令和８年度概算要求をして、デジタル庁がガバメントAIを構築し、政府等のAI実装を促進する。デジタル庁が構築",
+    0.983
+   ],
+   [
+    "した生成AI利用環境（“源内”）について、引き続き、デジタル庁全職員を対象とした利用実証を行うことで、先進的かつ安",
+    1.0
+   ],
+   [
+    "全・安心なAI活用を推進する。",
+    0.933
+   ],
+   [
+    " 同時に、政府全体の生成AIの利活用とリスク管理を表裏一体で推進する。",
+    0.971
+   ],
+   [
+    "ガバメントAIのイメージ",
+    1.0
+   ],
+   [
+    "ユーザー",
+    1.0
+   ],
+   [
+    "生成AI利用に係る",
+    1.0
+   ],
+   [
+    "リスク管理体制の整備",
+    1.0
+   ],
+   [
+    "デジタル庁内の生成AI利用環境",
+    1.0
+   ],
+   [
+    "（“源内”）のイメージ",
+    1.0
+   ],
+   [
+    "国の行政機関",
+    1.0
+   ],
+   [
+    "地方公共団体",
+    1.0
+   ],
+   [
+    "他省庁へのAIツール提供",
+    1.0
+   ],
+   [
+    "システム開発サポート",
+    1.0
+   ],
+   [
+    "政府によるAI 調達・利用等調査事業費",
+    0.944
+   ],
+   [
+    "Ｒ７年度開始（※）",
+    1.0
+   ],
+   [
+    "（※）R6年度補正予算を全額R7年度に繰り越したもの",
+    1.0
+   ],
+   [
+    "一括計上外",
+    1.0
+   ],
+   [
+    "「行政の進化と革新のための生成AIの調達・",
+    0.952
+   ],
+   [
+    "利活用に係るガイドライン」 （2025年5月） の運用・改定",
+    1.0
+   ],
+   [
+    "生成AIの効果的・安全な導入推進のため、以下に取り組む",
+    1.0
+   ],
+   [
+    " 「先進的AI利活用アドバイザリーボード」を活用した各府",
+    0.964
+   ],
+   [
+    "省庁への助言・ガイドラインの改定に係る検討",
+    1.0
+   ],
+   [
+    " 各府省庁から高リスクの生成AI導入相談を受ける「窓口」",
+    0.964
+   ],
+   [
+    "の運営",
+    1.0
+   ],
+   [
+    " 各府省庁CAIO（AI統括責任者）の取組支援",
+    0.957
+   ],
+   [
+    "デジタル庁の",
+    1.0
+   ],
+   [
+    "生成AI利用環境の縦横展開",
+    1.0
+   ],
+   [
+    "生成AI利活用環境整備および利活用推進事業",
+    1.0
+   ],
+   [
+    "Ｒ８年度開始（R5年度からR7年度にかけて検証を実施）",
+    1.0
+   ],
+   [
+    "一括計上",
+    1.0
+   ],
+   [
+    "生成AI利用環境（“源内”）の運用（2025年5月～）",
+    1.0
+   ],
+   [
+    "→デジタル庁職員による実証利用",
+    1.0
+   ],
+   [
+    "他省庁へのAIツール提供、システム開発サポート",
+    0.957
+   ],
+   [
+    "",
+    0.0
+   ],
+   [
+    "",
+    0.0
+   ],
+   [
+    "",
+    0.0
+   ],
+   [
+    "数万件規模の大量のパブリックコメント提出意見の整理",
+    1.0
+   ],
+   [
+    "支援",
+    1.0
+   ],
+   [
+    "闇バイト事件への対策として、SNS投稿から収集した数万",
+    0.926
+   ],
+   [
+    "件の犯罪実行者募集情報の分析力向上（警察庁と連携）",
+    1.0
+   ],
+   [
+    "旅費等内部管理共通システム（SEABIS）のマニュアル理",
+    1.0
+   ],
+   [
+    "解力向上",
+    1.0
+   ],
+   [
+    "生成AI評価用データセット",
+    1.0
+   ],
+   [
+    "の作成及び公開",
+    1.0
+   ],
+   [
+    "Ｒ８年度開始",
+    1.0
+   ],
+   [
+    "一括計上外",
+    1.0
+   ],
+   [
+    "公平かつ透明にモデル性能を",
+    1.0
+   ],
+   [
+    "比較できる環境の提供",
+    1.0
+   ],
+   [
+    "4",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "上ゴー",
+   "ーー"
+  ]
+ },
+ {
+  "id": "ja-soumu-wp-p13",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 83,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8749,
+  "gt_chars": 521,
+  "text_editable": 0.9904,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "12",
+    1.0
+   ],
+   [
+    "主な産業のGDP（名目）",
+    1.0
+   ],
+   [
+    "",
+    0.0
+   ],
+   [
+    "2024年の情報通信産業の名目GDPは71.7兆円（2020年価格基準による推計）。名目GDPの約11.5％を情報通信産業が占める。",
+    1.0
+   ],
+   [
+    "情報通信産業",
+    1.0
+   ],
+   [
+    "主な産業のGDP（名目）（2024年）",
+    0.947
+   ],
+   [
+    "71.7 兆円",
+    1.0
+   ],
+   [
+    "その他産業（上記以外）",
+    1.0
+   ],
+   [
+    "68.6 兆円",
+    1.0
+   ],
+   [
+    "36.3%",
+    1.0
+   ],
+   [
+    "27.1 兆円",
+    1.0
+   ],
+   [
+    "4.3%",
+    1.0
+   ],
+   [
+    "16.0 兆円",
+    1.0
+   ],
+   [
+    "11.0%",
+    1.0
+   ],
+   [
+    "全産業の",
+    1.0
+   ],
+   [
+    "名目GDP規模",
+    1.0
+   ],
+   [
+    "623.5兆円",
+    1.0
+   ],
+   [
+    "(2024年 ）",
+    1.0
+   ],
+   [
+    "対個人サービス",
+    1.0
+   ],
+   [
+    "輸送機械",
+    1.0
+   ],
+   [
+    "11.5%",
+    1.0
+   ],
+   [
+    "商業",
+    1.0
+   ],
+   [
+    "226.5 兆円",
+    1.0
+   ],
+   [
+    "不動産",
+    1.0
+   ],
+   [
+    "73.0 兆円",
+    1.0
+   ],
+   [
+    "11.7%",
+    1.0
+   ],
+   [
+    "2.6%",
+    1.0
+   ],
+   [
+    "医療・福祉",
+    0.8
+   ],
+   [
+    "44.5 兆円",
+    1.0
+   ],
+   [
+    "対事業所サービス",
+    1.0
+   ],
+   [
+    "建設",
+    1.0
+   ],
+   [
+    "7.1%",
+    1.0
+   ],
+   [
+    "57.4 兆円",
+    1.0
+   ],
+   [
+    "38.8 兆円",
+    1.0
+   ],
+   [
+    "9.2%",
+    1.0
+   ],
+   [
+    "6.2%",
+    1.0
+   ],
+   [
+    "（出典）総務省（2026）「令和7年度 ICTの経済分析に関する調査」",
+    1.0
+   ],
+   [
+    "主な産業のGDP（名目）（推移）",
+    0.938
+   ],
+   [
+    "（兆円） 80",
+    1.0
+   ],
+   [
+    "70",
+    1.0
+   ],
+   [
+    "71.7",
+    1.0
+   ],
+   [
+    "61.7",
+    1.0
+   ],
+   [
+    "情報通信産業",
+    1.0
+   ],
+   [
+    "商業",
+    1.0
+   ],
+   [
+    "60",
+    1.0
+   ],
+   [
+    "不動産",
+    1.0
+   ],
+   [
+    "50",
+    1.0
+   ],
+   [
+    "医療・福祉",
+    0.8
+   ],
+   [
+    "40",
+    1.0
+   ],
+   [
+    "建設",
+    1.0
+   ],
+   [
+    "30",
+    1.0
+   ],
+   [
+    "対事業所サービス",
+    1.0
+   ],
+   [
+    "20",
+    1.0
+   ],
+   [
+    "輸送機械",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "対個人サービス",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "2000",
+    1.0
+   ],
+   [
+    "2001",
+    1.0
+   ],
+   [
+    "2002",
+    1.0
+   ],
+   [
+    "2003",
+    1.0
+   ],
+   [
+    "2004",
+    1.0
+   ],
+   [
+    "2005",
+    1.0
+   ],
+   [
+    "2006",
+    1.0
+   ],
+   [
+    "2007",
+    1.0
+   ],
+   [
+    "2008",
+    1.0
+   ],
+   [
+    "2009",
+    1.0
+   ],
+   [
+    "2010",
+    1.0
+   ],
+   [
+    "2011",
+    1.0
+   ],
+   [
+    "2012",
+    1.0
+   ],
+   [
+    "2013",
+    1.0
+   ],
+   [
+    "2014",
+    1.0
+   ],
+   [
+    "2015",
+    1.0
+   ],
+   [
+    "2016",
+    1.0
+   ],
+   [
+    "2017",
+    1.0
+   ],
+   [
+    "2018",
+    1.0
+   ],
+   [
+    "2019",
+    1.0
+   ],
+   [
+    "2020",
+    1.0
+   ],
+   [
+    "2021",
+    1.0
+   ],
+   [
+    "2022",
+    1.0
+   ],
+   [
+    "2023",
+    1.0
+   ],
+   [
+    "2024",
+    1.0
+   ],
+   [
+    "（年）",
+    1.0
+   ],
+   [
+    "（出典）総務省（2026）「令和7年度 ICTの経済分析に関する調査」",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "<",
+   "ンーム",
+   "=",
+   "ーオーー",
+   "ーーーー",
+   "し"
+  ]
+ },
+ {
+  "id": "ja-soumu-wp-p7",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 115,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7298,
+  "gt_chars": 770,
+  "text_editable": 0.9961,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "個人におけるAI利用 ～AIがもたらす行動様式の変化～",
+    1.0
+   ],
+   [
+    "",
+    0.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "生成AIに対する感覚について、「生成AIはどのような存在か」を尋ねたところ、日本・米国・ドイツでは「機械・道具」と回答する割合が最も高く、",
+    1.0
+   ],
+   [
+    "中国では「秘書・アシスタント」と回答する割合が最も高い。次に高い回答割合としては、日本では「辞書・百科事典」が続く一方で、米国・中国",
+    0.985
+   ],
+   [
+    "では「友人」が、ドイツでは「カウンセラー」が続く。生成AIの利用率が高い3か国では、生成AIを「機械・道具」 「秘書・アシスタント」としてだけ",
+    1.0
+   ],
+   [
+    "でなく、「友人」 「カウンセラー」など感情を共有する相手として捉えている層が相当数存在することがうかがわれる。",
+    1.0
+   ],
+   [
+    "生成AIに対する感覚②（生成AIはどのような存在か）（国別）",
+    0.967
+   ],
+   [
+    "No.",
+    1.0
+   ],
+   [
+    "日本",
+    1.0
+   ],
+   [
+    "米国",
+    1.0
+   ],
+   [
+    "ドイツ",
+    1.0
+   ],
+   [
+    "中国",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "38.3",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "46.0",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "43.3",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "44.7",
+    1.0
+   ],
+   [
+    "2",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "28.9",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "25.3",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "41.0",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "39.9",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "21.4",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "24.5",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "28.8",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "38.1",
+    1.0
+   ],
+   [
+    "4",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "12.9",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "21.5",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "22.8",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "26.9",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "12.9",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "19.6",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "14.3",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "22.1",
+    1.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "10.9",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "16.0",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "14.1",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "21.2",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "10.9",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "11.5",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "12.7",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "20.7",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "10.6",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "12.5",
+    1.0
+   ],
+   [
+    "7",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "6.2",
+    1.0
+   ],
+   [
+    "9",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "5.3",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "4.0",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "9.0",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "11",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "2.8",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "6.6",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "7.2",
+    1.0
+   ],
+   [
+    "9.1",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "19.1",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "16.2",
+    1.0
+   ],
+   [
+    "6.1",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "6.6",
+    1.0
+   ],
+   [
+    "5.8",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "0.0",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ja-meti-shinkijiku-p3",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 43,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.6342,
+  "gt_chars": 902,
+  "text_editable": 0.98,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "（参考）新機軸の今後の方向性の全体像（前回提示）",
+    1.0
+   ],
+   [
+    "マクロ経済環境やAI等のテクノロジーの進展や国際経済秩序の変容といった外部環境変化を踏まえ、新たに検討すべきアジェンダも含めて本",
+    0.984
+   ],
+   [
+    "質的な政策課題を洗い出し、迅速に対応すべき課題については政策的措置を具体化。今期は、以下の4つの重点アジェンダを中心に議論。",
+    1.0
+   ],
+   [
+    "① 好循環の実現のための「マクロ経済のあり方」",
+    0.955
+   ],
+   [
+    "② グローバル競争に打ち勝ち、世界の成長ダイナミクスを日本経済の成長に取り込む「グローバル産業戦略」、成長投資を支える経済・産業",
+    1.0
+   ],
+   [
+    "構造基盤となる「競争力強化」",
+    1.0
+   ],
+   [
+    "③ 地域経済を支える「エッセンシャル・サービス持続性向上策」",
+    1.0
+   ],
+   [
+    "④ 日本の持続的な経済成長のミッシングピースとなる「消費活性化」",
+    1.0
+   ],
+   [
+    "マクロ経済運営のあり方 ・・・重点アジェンダ①",
+    0.955
+   ],
+   [
+    "成長投資による産業構造の高付加価値化によって、持続的な賃上げを実現し、消費活性化による市場成長が次の投資を生む好循環の実現",
+    1.0
+   ],
+   [
+    "マクロ経済運営の進化の方向性を検討（Ex. B/S思考への転換、AIロボティクス・レディなマクロ経済運営のあり方）",
+    1.0
+   ],
+   [
+    "ミッション（社会課題解決）起点のサプライ・ディマンド産業政策",
+    0.967
+   ],
+   [
+    "サプライサイド",
+    1.0
+   ],
+   [
+    "グローバル産業戦略･･･重点アジェンダ②",
+    0.95
+   ],
+   [
+    "競争力強化／賃上げ原資",
+    0.909
+   ],
+   [
+    "「日本の勝ち筋」の具体化",
+    1.0
+   ],
+   [
+    "グローバル産業戦略･･･重点アジェンダ②",
+    0.95
+   ],
+   [
+    "マーケットスケール/グローバルシェアの確保",
+    1.0
+   ],
+   [
+    "エッセンシャル・サービス持続性向上策",
+    1.0
+   ],
+   [
+    "･･･重点アジェンダ③",
+    0.909
+   ],
+   [
+    "グローバル立地競争力",
+    1.0
+   ],
+   [
+    "の強化",
+    1.0
+   ],
+   [
+    "ディマンドサイド",
+    1.0
+   ],
+   [
+    "成長投資喚起／新市場創出",
+    1.0
+   ],
+   [
+    "消費活性化･･･重点アジェンダ④",
+    0.938
+   ],
+   [
+    "持続的な家計の収支構造の確保",
+    1.0
+   ],
+   [
+    "フリー消費経済下でも「有償な消費」を創出",
+    1.0
+   ],
+   [
+    "将来・社会不安",
+    0.857
+   ],
+   [
+    "払拭による消費の",
+    1.0
+   ],
+   [
+    "ディスインセンティブ解消",
+    1.0
+   ],
+   [
+    "政策イノベーション",
+    1.0
+   ],
+   [
+    "Ex. 国内外のマーケットメイク（需要・市場の創出・開拓）等",
+    1.0
+   ],
+   [
+    "競争力強化（社会基盤（OS）改革） ・・・重点アジェンダ②",
+    0.857
+   ],
+   [
+    "Ex. エネルギー、計算資源・データ基盤、イノベ・SU、ファイナンス、人材・雇用、経済法、産業用地、産業・公共インフラ、教育、税・社会保障、国境措置、公的支援機関 等",
+    0.951
+   ],
+   [
+    "未来経済運営のあり方",
+    1.0
+   ],
+   [
+    "新たな国際秩序のあり方",
+    1.0
+   ],
+   [
+    "資本主義の変容",
+    1.0
+   ],
+   [
+    "テクノロジー×未来の経済社会のあり方",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "a"
+  ]
+ },
+ {
+  "id": "ja-meti-shinkijiku-p8",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 116,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7445,
+  "gt_chars": 1149,
+  "text_editable": 0.9896,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "実質GDP成長率の要因分解（国内変遷、海外比較） ※支出アプローチ",
+    1.0
+   ],
+   [
+    "⚫ 日本の実質GDP成長は、かつては家計消費が牽引してきたが、家計消費の陰りとともにGDP成長も低迷。",
+    0.98
+   ],
+   [
+    "2025年は家計消費が増加し、実質GDP成長率が1%を超えたが今後もこの傾向が続くか引き続き注視が必要。",
+    1.0
+   ],
+   [
+    "⚫ 米国・欧州では、家計消費の伸びが実質GDP成長率を牽引する一方、日本は0.1％にとどまる。",
+    0.978
+   ],
+   [
+    "⇒消費・内需の活性化は、「国内投資→賃上げ→消費→市場活性化→次の国内投資」の完成からも重要。",
+    0.979
+   ],
+   [
+    "実質GDP成長率",
+    1.0
+   ],
+   [
+    "(年平均)",
+    1.0
+   ],
+   [
+    "日本の実質GDP成長率の要因分解の変遷",
+    1.0
+   ],
+   [
+    "10%",
+    1.0
+   ],
+   [
+    "2.5%",
+    1.0
+   ],
+   [
+    "1.6%",
+    1.0
+   ],
+   [
+    "2.0%",
+    1.0
+   ],
+   [
+    "1.5%",
+    1.0
+   ],
+   [
+    "民間設備投資",
+    1.0
+   ],
+   [
+    "家計消費",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "1.0%",
+    1.0
+   ],
+   [
+    "5.3%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "2.7%",
+    1.0
+   ],
+   [
+    "1.5%",
+    1.0
+   ],
+   [
+    "1.0%",
+    1.0
+   ],
+   [
+    "投資",
+    1.0
+   ],
+   [
+    "1.2%",
+    1.0
+   ],
+   [
+    "1.1%",
+    1.0
+   ],
+   [
+    "1.0%",
+    1.0
+   ],
+   [
+    "0.8%",
+    1.0
+   ],
+   [
+    "1.6%",
+    1.0
+   ],
+   [
+    "1.1%",
+    1.0
+   ],
+   [
+    "2.2%",
+    1.0
+   ],
+   [
+    "1.4%",
+    1.0
+   ],
+   [
+    "0.9%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "2%",
+    1.0
+   ],
+   [
+    "0%",
+    1.0
+   ],
+   [
+    "1.2%",
+    1.0
+   ],
+   [
+    "2.0%",
+    1.0
+   ],
+   [
+    "1.8%",
+    1.0
+   ],
+   [
+    "4%",
+    1.0
+   ],
+   [
+    "2.3%",
+    1.0
+   ],
+   [
+    "0.4%",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "政府消費・投資",
+    0.857
+   ],
+   [
+    "6%",
+    1.0
+   ],
+   [
+    "（2010-24年の平均成長率）",
+    1.0
+   ],
+   [
+    "2.7%",
+    1.0
+   ],
+   [
+    "1.0%",
+    1.0
+   ],
+   [
+    "8%",
+    1.0
+   ],
+   [
+    "実質GDP成長率の国際比較",
+    1.0
+   ],
+   [
+    "実質GDP成長率",
+    1.0
+   ],
+   [
+    "（年平均）",
+    1.0
+   ],
+   [
+    "3.0%",
+    1.0
+   ],
+   [
+    "0.5%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "0.6%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "0.9%",
+    1.0
+   ],
+   [
+    "0.6%",
+    1.0
+   ],
+   [
+    "1.2%",
+    1.0
+   ],
+   [
+    "0.9%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "0.5%",
+    1.0
+   ],
+   [
+    "0.2%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "-0.2%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "0.7%",
+    1.0
+   ],
+   [
+    "0.8%",
+    1.0
+   ],
+   [
+    "0.0%",
+    1.0
+   ],
+   [
+    "-0.2%",
+    1.0
+   ],
+   [
+    "-0.1%",
+    1.0
+   ],
+   [
+    "0.5%",
+    1.0
+   ],
+   [
+    "0.4%",
+    1.0
+   ],
+   [
+    "（注）",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "韓国",
+    1.0
+   ],
+   [
+    "米国",
+    1.0
+   ],
+   [
+    "0.6%",
+    1.0
+   ],
+   [
+    "-0.2%",
+    1.0
+   ],
+   [
+    "-0.1%",
+    1.0
+   ],
+   [
+    "-0.5%",
+    1.0
+   ],
+   [
+    "1960-1970 1970-1980 1980-1990 1990-2000 2000-2010 2010-2019 2019-2024 2024-2025 （年）",
+    1.0
+   ],
+   [
+    "（注） 1980年以前は「平成10年度国民経済計算（1990年基準）」、1981年から1994年までは「支出側GDP系列簡易遡及",
+    0.984
+   ],
+   [
+    "（2015年基準）」、1995年以降は「2025年10－12月期四半期別GDP速報（1次速報値）（20202年基準）」の",
+    0.983
+   ],
+   [
+    "データ。2020年データはコロナによる影響が大きいため、2010年-2024年は2019年でデータを区切りの期間として採用。",
+    1.0
+   ],
+   [
+    "（出所）内閣府「国民経済計算」",
+    1.0
+   ],
+   [
+    "0.4%",
+    1.0
+   ],
+   [
+    "-0.5%",
+    1.0
+   ],
+   [
+    "-1.0%",
+    1.0
+   ],
+   [
+    "-2%",
+    1.0
+   ],
+   [
+    "0.7%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "0.5%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "0.5%",
+    1.0
+   ],
+   [
+    "-0.1%",
+    1.0
+   ],
+   [
+    "0.8%",
+    1.0
+   ],
+   [
+    "カナダ",
+    1.0
+   ],
+   [
+    "家計消費",
+    1.0
+   ],
+   [
+    "英国",
+    1.0
+   ],
+   [
+    "フランス",
+    1.0
+   ],
+   [
+    "ドイツ",
+    1.0
+   ],
+   [
+    "日本",
+    1.0
+   ],
+   [
+    "イタリア",
+    1.0
+   ],
+   [
+    "実質GDP：2020年を基準とした現地通貨ベースの実質GDP（支出アプローチ）",
+    0.897
+   ],
+   [
+    "家計消費：2020年を基準とした現地通貨ベースの家計最終消費支出（Final consumption expenditure of households）、総固定資",
+    0.974
+   ],
+   [
+    "本形成（Gross fixed capital formation）",
+    1.0
+   ],
+   [
+    "韓国、米国のみ2010-2023年の平均成長率を計算",
+    1.0
+   ],
+   [
+    "（出所）日本：内閣府「国民経済計算」（2025年10-12月期第1次速報2026年2月16日（2020年基準））、他国：OECD Statを基に作成。",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "zht-ey-2026jan-p12",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 18,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8098,
+  "gt_chars": 167,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "跨國勞動力精進方案",
+    1.0
+   ],
+   [
+    "製造業加薪本國勞工 增加移工名額",
+    1.0
+   ],
+   [
+    "為本地勞工加薪",
+    1.0
+   ],
+   [
+    "2,000 元",
+    1.0
+   ],
+   [
+    "增聘1名移工",
+    1.0
+   ],
+   [
+    "開放旅宿業及商港碼頭業",
+    1.0
+   ],
+   [
+    "引進外國技術人力",
+    1.0
+   ],
+   [
+    "雇主得聘僱外國人技術",
+    1.0
+   ],
+   [
+    "人力且直接從海外引進",
+    1.0
+   ],
+   [
+    "放寬外國技術人力留用上限",
+    1.0
+   ],
+   [
+    "核配比率上限",
+    1.0
+   ],
+   [
+    "由25％放寬至 100%",
+    1.0
+   ],
+   [
+    "強化政府角色及效能",
+    1.0
+   ],
+   [
+    "設立「跨國勞動力延攬中",
+    1.0
+   ],
+   [
+    "心」,強化直接招募流程",
+    1.0
+   ],
+   [
+    "惟115年度預算未審議通過，",
+    1.0
+   ],
+   [
+    "將影響設立延攬中心",
+    1.0
+   ],
+   [
+    "12",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "if",
+   "il",
+   "il",
+   "au",
+   "1)",
+   "1)",
+   "NY"
+  ]
+ },
+ {
+  "id": "zht-ey-2026jan-p3",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 45,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8598,
+  "gt_chars": 192,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "最低(基本)工資連續10年調漲",
+    1.0
+   ],
+   [
+    "29,500",
+    1.0
+   ],
+   [
+    "28,590",
+    1.0
+   ],
+   [
+    "27,470",
+    1.0
+   ],
+   [
+    "月薪總調幅",
+    1.0
+   ],
+   [
+    "47.4%",
+    1.0
+   ],
+   [
+    "月",
+    1.0
+   ],
+   [
+    "23,100",
+    1.0
+   ],
+   [
+    "薪",
+    1.0
+   ],
+   [
+    "24,000",
+    1.0
+   ],
+   [
+    "25,250",
+    1.0
+   ],
+   [
+    "196",
+    1.0
+   ],
+   [
+    "23,800",
+    1.0
+   ],
+   [
+    "22,000",
+    1.0
+   ],
+   [
+    "190",
+    1.0
+   ],
+   [
+    "21,009",
+    1.0
+   ],
+   [
+    "183",
+    1.0
+   ],
+   [
+    "20,008",
+    1.0
+   ],
+   [
+    "168",
+    1.0
+   ],
+   [
+    "158",
+    1.0
+   ],
+   [
+    "時",
+    1.0
+   ],
+   [
+    "時薪總調幅",
+    1.0
+   ],
+   [
+    "63.3%",
+    1.0
+   ],
+   [
+    "140",
+    1.0
+   ],
+   [
+    "120",
+    1.0
+   ],
+   [
+    "126",
+    1.0
+   ],
+   [
+    "176",
+    1.0
+   ],
+   [
+    "160",
+    1.0
+   ],
+   [
+    "150",
+    1.0
+   ],
+   [
+    "薪",
+    1.0
+   ],
+   [
+    "247萬人",
+    1.0
+   ],
+   [
+    "受惠",
+    1.0
+   ],
+   [
+    "26,400",
+    1.0
+   ],
+   [
+    "133",
+    1.0
+   ],
+   [
+    "單位：新臺幣(元)",
+    1.0
+   ],
+   [
+    "105",
+    1.0
+   ],
+   [
+    "106",
+    1.0
+   ],
+   [
+    "107",
+    1.0
+   ],
+   [
+    "108",
+    1.0
+   ],
+   [
+    "109",
+    1.0
+   ],
+   [
+    "110",
+    1.0
+   ],
+   [
+    "111",
+    1.0
+   ],
+   [
+    "112",
+    1.0
+   ],
+   [
+    "113",
+    1.0
+   ],
+   [
+    "114",
+    1.0
+   ],
+   [
+    "115 年",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "zh-zenodo-geoint-p3",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 14,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8981,
+  "gt_chars": 222,
+  "text_editable": 0.9955,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "惯常认知与实证对照",
+    1.0
+   ],
+   [
+    "同一个大伞，现实中的摩擦",
+    1.0
+   ],
+   [
+    "大一统概念标签",
+    1.0
+   ],
+   [
+    "观察到的客观现实",
+    1.0
+   ],
+   [
+    "▪ 10 U.S.C. §467 将动静图层合二为一",
+    1.0
+   ],
+   [
+    "▪ GAO-15-193 ：地址数据被多部门重复采集",
+    1.0
+   ],
+   [
+    "▪ 北约 AAP-06 合并物理特征与地理活动",
+    1.0
+   ],
+   [
+    "▪ 2024 年中国撤销 SSF ，重组成三大独立",
+    1.0
+   ],
+   [
+    "兵种",
+    1.0
+   ],
+   [
+    "▪ 不同机构间的法定职责彼此重叠",
+    1.0
+   ],
+   [
+    "H.P. Dalk ı ran | DOI: 10.5281/zenodo.24622868 | EN: 10.5281/zenodo.24618864",
+    0.985
+   ],
+   [
+    "▪ Maven 演习：目标周期从数小时缩至数分",
+    1.0
+   ],
+   [
+    "钟",
+    1.0
+   ],
+   [
+    "3 / 16",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "fr-zenodo-bso-p13",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 54,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7872,
+  "gt_chars": 1084,
+  "text_editable": 0.9963,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Concrètement, quel plan de travail pour le projet ?",
+    1.0
+   ],
+   [
+    "Publication Downloader",
+    1.0
+   ],
+   [
+    "(WP 3)",
+    1.0
+   ],
+   [
+    "télécharge, stocke les",
+    1.0
+   ],
+   [
+    "publications brutes (pdfs)",
+    1.0
+   ],
+   [
+    "Sources : BSO1, abonnements",
+    1.0
+   ],
+   [
+    "Affiliation matcher (BSO 2)",
+    1.0
+   ],
+   [
+    "API d’inférence de disciplines",
+    0.963
+   ],
+   [
+    "scientifiques à partir de méta -",
+    1.0
+   ],
+   [
+    "données (NLP / ML)",
+    1.0
+   ],
+   [
+    "API d’alignement d’affiliation sur",
+    0.968
+   ],
+   [
+    "plusieurs référentiels nationaux et",
+    1.0
+   ],
+   [
+    "internationaux",
+    1.0
+   ],
+   [
+    "transforme les outputs",
+    1.0
+   ],
+   [
+    "GROBID",
+    1.0
+   ],
+   [
+    "enrichit les méta-données",
+    1.0
+   ],
+   [
+    "(affiliation et disciplines",
+    1.0
+   ],
+   [
+    "scientifiques)",
+    1.0
+   ],
+   [
+    "calcule KPI d’analyse",
+    1.0
+   ],
+   [
+    "extrait les métadonnées à partir des",
+    1.0
+   ],
+   [
+    "pdf",
+    1.0
+   ],
+   [
+    "détecte les références aux données",
+    1.0
+   ],
+   [
+    "de recherche et code logiciel",
+    1.0
+   ],
+   [
+    "Scientific tagger (BSO 2)",
+    1.0
+   ],
+   [
+    "Publication Analyzer",
+    1.0
+   ],
+   [
+    "(WP3)",
+    1.0
+   ],
+   [
+    "Repository harvesters",
+    1.0
+   ],
+   [
+    "(WP3)",
+    1.0
+   ],
+   [
+    "GROBID / SOFTCITE (WP 4)",
+    1.0
+   ],
+   [
+    "Annotation tooling (WP 2)",
+    1.0
+   ],
+   [
+    "estimation de la précision et du rappel",
+    1.0
+   ],
+   [
+    "des différents algorithmes de détection",
+    1.0
+   ],
+   [
+    "constitution de bases d’apprentissages",
+    0.971
+   ],
+   [
+    "pour WP3 et WP4",
+    1.0
+   ],
+   [
+    "Reconciliation (WP3)",
+    1.0
+   ],
+   [
+    "agrège et réconcilie les",
+    1.0
+   ],
+   [
+    "KPIs liés aux publications",
+    1.0
+   ],
+   [
+    "et aux entrepôts",
+    1.0
+   ],
+   [
+    "expose une API ouverte",
+    1.0
+   ],
+   [
+    "pour le front",
+    1.0
+   ],
+   [
+    "Repository Analyzer",
+    1.0
+   ],
+   [
+    "(WP3)",
+    1.0
+   ],
+   [
+    "Web User Interface",
+    1.0
+   ],
+   [
+    "(WP5)",
+    1.0
+   ],
+   [
+    "moissonne des répertoires de",
+    1.0
+   ],
+   [
+    "données / code logiciel",
+    1.0
+   ],
+   [
+    "spécificités d’implémentation",
+    0.964
+   ],
+   [
+    "pour chaque répertoire",
+    1.0
+   ],
+   [
+    "transforme les outputs",
+    1.0
+   ],
+   [
+    "du harvester",
+    1.0
+   ],
+   [
+    "enrichit les méta-données",
+    1.0
+   ],
+   [
+    "(affiliation et disciplines",
+    1.0
+   ],
+   [
+    "scientifiques)",
+    1.0
+   ],
+   [
+    "calcule KPI d’analyse",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "de-zenodo-hefdi-opendata-p8",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 24,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8628,
+  "gt_chars": 539,
+  "text_editable": 0.9685,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Drei Wellen von offenen Daten… und ihre Probleme",
+    1.0
+   ],
+   [
+    "1. Anfragen",
+    1.0
+   ],
+   [
+    "2. Veröffentlichung",
+    1.0
+   ],
+   [
+    "IFG/UIG: Behörden verzögern,",
+    1.0
+   ],
+   [
+    "Klagen häufig notwendig",
+    1.0
+   ],
+   [
+    "EGovG: Ohne Rechtsanspruch",
+    1.0
+   ],
+   [
+    "tut sich wenig…",
+    1.0
+   ],
+   [
+    "OS: 93% der Anfragen",
+    1.0
+   ],
+   [
+    "abgelehnt/nicht beantwortet",
+    1.0
+   ],
+   [
+    "(Gabelica et al., 2022)",
+    1.0
+   ],
+   [
+    "OS: Von 84% der Forschenden",
+    1.0
+   ],
+   [
+    "als Extraaufwand gesehen",
+    1.0
+   ],
+   [
+    "(Hessels et al., 2021)",
+    1.0
+   ],
+   [
+    "Fehlende Anreize",
+    1.0
+   ],
+   [
+    "Angst vor Wettbewerb",
+    1.0
+   ],
+   [
+    "Steigerung der Offenheit",
+    1.0
+   ],
+   [
+    "gesellschaftliche",
+    0.0
+   ],
+   [
+    "3. Kooperation",
+    1.0
+   ],
+   [
+    "r",
+    1.0
+   ],
+   [
+    "Wandel",
+    1.0
+   ],
+   [
+    "Ziel: Kooperationskultur",
+    1.0
+   ],
+   [
+    "zwischen Forschenden und",
+    1.0
+   ],
+   [
+    "anderen Nutzer:innen",
+    1.0
+   ],
+   [
+    "Benötigt neue Anreizsysteme,",
+    1.0
+   ],
+   [
+    "Kulturwandel, mehr digitale",
+    1.0
+   ],
+   [
+    "Kompetenzen, weniger prekäre",
+    1.0
+   ],
+   [
+    "Arbeitsverhältnisse…",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "es-zenodo-fundamentos-gdi-p22",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 33,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7206,
+  "gt_chars": 549,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Conceptos importantes",
+    1.0
+   ],
+   [
+    "Gestión de Datos",
+    1.0
+   ],
+   [
+    "de Investigación",
+    1.0
+   ],
+   [
+    "Planificar y organizar",
+    1.0
+   ],
+   [
+    "la recopilación,",
+    1.0
+   ],
+   [
+    "análisis,",
+    1.0
+   ],
+   [
+    "almacenamiento,",
+    1.0
+   ],
+   [
+    "reutilización y",
+    1.0
+   ],
+   [
+    "preservación de datos",
+    1.0
+   ],
+   [
+    "de investigación.",
+    1.0
+   ],
+   [
+    "Principios FAIR",
+    1.0
+   ],
+   [
+    "Datos abiertos",
+    1.0
+   ],
+   [
+    "Principios",
+    1.0
+   ],
+   [
+    "guías/directrices para",
+    1.0
+   ],
+   [
+    "mejorar la capacidad de",
+    1.0
+   ],
+   [
+    "búsqueda, accesibilidad,",
+    1.0
+   ],
+   [
+    "interoperabilidad y",
+    1.0
+   ],
+   [
+    "reutilización de objetos",
+    1.0
+   ],
+   [
+    "de investigación digitales",
+    1.0
+   ],
+   [
+    "por humanos y",
+    1.0
+   ],
+   [
+    "computadores.",
+    1.0
+   ],
+   [
+    "Los datos abiertos son",
+    1.0
+   ],
+   [
+    "datos que cualquier",
+    1.0
+   ],
+   [
+    "persona puede utilizar,",
+    1.0
+   ],
+   [
+    "reutilizar y redistribuir",
+    1.0
+   ],
+   [
+    "libremente, sujetos",
+    1.0
+   ],
+   [
+    "únicamente, como",
+    1.0
+   ],
+   [
+    "máximo, al requisito de",
+    1.0
+   ],
+   [
+    "atribuirlos y",
+    1.0
+   ],
+   [
+    "compartirlos por igual.",
+    1.0
+   ],
+   [
+    "Incremento de la reutilización e impacto",
+    1.0
+   ],
+   [
+    "22",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "BES"
+  ]
+ },
+ {
+  "id": "ko-zenodo-openalex-p5",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 36,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.6748,
+  "gt_chars": 472,
+  "text_editable": 0.6548,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Bibliometric 데이터 소스",
+    0.828
+   ],
+   [
+    ">> 과학계량분석에 사용되는 주요 데이터 소스",
+    0.0
+   ],
+   [
+    "<데이터 소스 주요 특성 비교>",
+    0.0
+   ],
+   [
+    "Feature",
+    1.0
+   ],
+   [
+    "Web of Science",
+    1.0
+   ],
+   [
+    "Scopus",
+    1.0
+   ],
+   [
+    "OpenAlex",
+    1.0
+   ],
+   [
+    "제공자",
+    0.0
+   ],
+   [
+    "Clarivate Analytics",
+    1.0
+   ],
+   [
+    "Elsevier",
+    1.0
+   ],
+   [
+    "OurResearch",
+    1.0
+   ],
+   [
+    "색인",
+    0.0
+   ],
+   [
+    "선택성",
+    0.0
+   ],
+   [
+    "(Journal Impact Factor 기반)",
+    0.913
+   ],
+   [
+    "선택성 + 포괄성",
+    0.143
+   ],
+   [
+    "포괄성, 다양성, 투명성",
+    0.0
+   ],
+   [
+    "데이터 범위",
+    0.0
+   ],
+   [
+    "문헌 약 9천만 건",
+    0.0
+   ],
+   [
+    "21,000여 종 핵심 저널(SCI)",
+    0.353
+   ],
+   [
+    "문헌 약 9천 4백만 건",
+    0.0
+   ],
+   [
+    "27,000여 종 핵심 저널",
+    0.5
+   ],
+   [
+    "저자 및 기관 필드",
+    0.0
+   ],
+   [
+    "✓ Researcher ID",
+    1.0
+   ],
+   [
+    "✓ preferred_organization_id",
+    1.0
+   ],
+   [
+    "✓ Author ID",
+    1.0
+   ],
+   [
+    "✓ Affiliation ID",
+    1.0
+   ],
+   [
+    "✓ Authors",
+    1.0
+   ],
+   [
+    "✓ Institutions",
+    1.0
+   ],
+   [
+    "분류 체계",
+    0.0
+   ],
+   [
+    "WoS Subject Category",
+    1.0
+   ],
+   [
+    "(저널 분류 기반),",
+    0.0
+   ],
+   [
+    "Citation Topics(인용 기반)",
+    0.8
+   ],
+   [
+    "All Science Journal Codes",
+    1.0
+   ],
+   [
+    "(저널 분류 기반)",
+    0.0
+   ],
+   [
+    "Topics",
+    1.0
+   ],
+   [
+    "(인용 기반)",
+    0.0
+   ],
+   [
+    "문헌(works) 약 2억 7천만 건",
+    0.0
+   ],
+   [
+    "다양한 소스 취합",
+    0.0
+   ],
+   [
+    "(Crossref, DOAJ, ROR, ORCID,",
+    1.0
+   ],
+   [
+    "Unpaywell, PubMed, ISSN, arXiv 등)",
+    0.966
+   ],
+   [
+    "5",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "~",
+   "4"
+  ]
+ },
+ {
+  "id": "en-zenodo-repo-qm-p7",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 29,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8981,
+  "gt_chars": 535,
+  "text_editable": 0.9981,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "QUALITY DEFINITION",
+    1.0
+   ],
+   [
+    "• Collection Policies",
+    1.0
+   ],
+   [
+    "• Deposit Guidelines",
+    1.0
+   ],
+   [
+    "• Quality Checklists",
+    1.0
+   ],
+   [
+    "QUALITY DOCUMENTATION",
+    1.0
+   ],
+   [
+    "• Quality Reports",
+    1.0
+   ],
+   [
+    "• Quality Flags",
+    1.0
+   ],
+   [
+    "• Related Publications",
+    1.0
+   ],
+   [
+    "QUALITY DEVELOPMENT",
+    1.0
+   ],
+   [
+    "• Templates",
+    1.0
+   ],
+   [
+    "• Direct Support",
+    1.0
+   ],
+   [
+    "• Training",
+    1.0
+   ],
+   [
+    "QUALITY EVALUATION",
+    1.0
+   ],
+   [
+    "• Quality Ratings",
+    1.0
+   ],
+   [
+    "• User Surveys",
+    0.909
+   ],
+   [
+    "• User Reports",
+    1.0
+   ],
+   [
+    "QUALITY CONTROL",
+    1.0
+   ],
+   [
+    "• Technical Routines",
+    1.0
+   ],
+   [
+    "• Assessment of Technical and Scientific Criteria",
+    1.0
+   ],
+   [
+    "• Quality Monitoring",
+    1.0
+   ],
+   [
+    "QUALITY IMPROVEMENT",
+    1.0
+   ],
+   [
+    "• Data Curation Standard Processes",
+    1.0
+   ],
+   [
+    "• Metadata Enrichment",
+    1.0
+   ],
+   [
+    "• Data Usage Clarification",
+    1.0
+   ],
+   [
+    "Kindling, Maxi (2022) Framework for Quality Assurance of Data Publications at Research Data Repositories (PhD thesis)",
+    1.0
+   ],
+   [
+    "DQM Workshop, 2022-10-05",
+    1.0
+   ],
+   [
+    "7",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "en-zenodo-metadata-mess-p16",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 19,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8409,
+  "gt_chars": 210,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Metadata Concerns",
+    1.0
+   ],
+   [
+    "\"Error\" by Nick J Webb is licensed under CC BY 2.0.",
+    1.0
+   ],
+   [
+    "Storage space and data loss",
+    1.0
+   ],
+   [
+    "Metadata loss from image",
+    1.0
+   ],
+   [
+    "conversion",
+    1.0
+   ],
+   [
+    "Metadata inconsistency from",
+    1.0
+   ],
+   [
+    "human error",
+    1.0
+   ],
+   [
+    "Suppressed metadata",
+    1.0
+   ],
+   [
+    "maintenance from bad user",
+    1.0
+   ],
+   [
+    "interface",
+    1.0
+   ],
+   [
+    "Missing metadata",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "=]"
+  ]
+ },
+ {
+  "id": "en-zenodo-wind-risk-p9",
+  "category": "table",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 70,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7918,
+  "gt_chars": 769,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Ordered Logit: risk is not a consistent predictor in Tanzania",
+    1.0
+   ],
+   [
+    "Standard ordered regression results of the factors affecting investment propensity using self-rated risk as the primary explanatory",
+    1.0
+   ],
+   [
+    "variable. The dependent variable is ordinal variable ranked from 1 to 5, low to high propensity.",
+    1.0
+   ],
+   [
+    "Variable",
+    1.0
+   ],
+   [
+    "Investment propensity (Tanzania: n=237)",
+    1.0
+   ],
+   [
+    "Coef",
+    1.0
+   ],
+   [
+    "Self-rated risk",
+    1.0
+   ],
+   [
+    "Location",
+    1.0
+   ],
+   [
+    "Investment return",
+    1.0
+   ],
+   [
+    "Investment amount",
+    1.0
+   ],
+   [
+    "Knowledge",
+    1.0
+   ],
+   [
+    "Electricity choice",
+    1.0
+   ],
+   [
+    "Wind farm",
+    1.0
+   ],
+   [
+    "Age",
+    1.0
+   ],
+   [
+    "Gender",
+    1.0
+   ],
+   [
+    "Education",
+    1.0
+   ],
+   [
+    "LR Chi-sq",
+    1.0
+   ],
+   [
+    "McFadden R 2",
+    1.0
+   ],
+   [
+    "Brant test",
+    1.0
+   ],
+   [
+    "* p < 0.1, ** p < 0.05, *** p < 0.01",
+    1.0
+   ],
+   [
+    "-0.007",
+    1.0
+   ],
+   [
+    "0.075",
+    1.0
+   ],
+   [
+    "0.018",
+    1.0
+   ],
+   [
+    "-0.302",
+    1.0
+   ],
+   [
+    "0.072",
+    1.0
+   ],
+   [
+    "-0.244",
+    1.0
+   ],
+   [
+    "0.131",
+    1.0
+   ],
+   [
+    "-0.019",
+    1.0
+   ],
+   [
+    "-0.013",
+    1.0
+   ],
+   [
+    "0.231",
+    1.0
+   ],
+   [
+    "Investment propensity (Ireland: n=115)",
+    1.0
+   ],
+   [
+    "P>|Z|",
+    1.0
+   ],
+   [
+    "Coef",
+    1.0
+   ],
+   [
+    "P>|Z|",
+    1.0
+   ],
+   [
+    "0.891",
+    1.0
+   ],
+   [
+    "0.631",
+    1.0
+   ],
+   [
+    "0.919",
+    1.0
+   ],
+   [
+    "0.237",
+    1.0
+   ],
+   [
+    "0.854",
+    1.0
+   ],
+   [
+    "0.408",
+    1.0
+   ],
+   [
+    "0.429",
+    1.0
+   ],
+   [
+    "0.833",
+    1.0
+   ],
+   [
+    "0.961",
+    1.0
+   ],
+   [
+    "0.252",
+    1.0
+   ],
+   [
+    "0.001",
+    1.0
+   ],
+   [
+    "0.847",
+    1.0
+   ],
+   [
+    "0.033",
+    1.0
+   ],
+   [
+    "0.083",
+    1.0
+   ],
+   [
+    "0.160",
+    1.0
+   ],
+   [
+    "0.051",
+    1.0
+   ],
+   [
+    "0.070",
+    1.0
+   ],
+   [
+    "0.080",
+    1.0
+   ],
+   [
+    "0.054",
+    1.0
+   ],
+   [
+    "0.914",
+    1.0
+   ],
+   [
+    "5.810 (0.971)",
+    1.0
+   ],
+   [
+    "0.008",
+    1.0
+   ],
+   [
+    "221.301 (0.001)",
+    1.0
+   ],
+   [
+    "0.434***",
+    1.0
+   ],
+   [
+    "-0.043",
+    1.0
+   ],
+   [
+    "0.514**",
+    1.0
+   ],
+   [
+    "0.483*",
+    1.0
+   ],
+   [
+    "0.658",
+    1.0
+   ],
+   [
+    "0.725*",
+    1.0
+   ],
+   [
+    "-0.515*",
+    1.0
+   ],
+   [
+    "-0.248*",
+    1.0
+   ],
+   [
+    "-0.644*",
+    1.0
+   ],
+   [
+    "-0.051",
+    1.0
+   ],
+   [
+    "49.927 (0.001)",
+    1.0
+   ],
+   [
+    "0.146",
+    1.0
+   ],
+   [
+    "369.823 (0.001)",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "en-zenodo-cmip6-survey-p15",
+  "category": "chart",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 20,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8936,
+  "gt_chars": 267,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "CMIP6: Satisfaction with chosen platform",
+    1.0
+   ],
+   [
+    "Errata system, redacted runs",
+    1.0
+   ],
+   [
+    "Data volume (for analysis, download, storage)",
+    1.0
+   ],
+   [
+    "Ease of navigation",
+    1.0
+   ],
+   [
+    "Notification of new data",
+    1.0
+   ],
+   [
+    "Ease of access",
+    1.0
+   ],
+   [
+    "Data availability (based on your specific needs)",
+    1.0
+   ],
+   [
+    "0%",
+    1.0
+   ],
+   [
+    "Very Dissatisfied",
+    1.0
+   ],
+   [
+    "Dissatisfied",
+    1.0
+   ],
+   [
+    "20%",
+    1.0
+   ],
+   [
+    "40%",
+    1.0
+   ],
+   [
+    "Neutral",
+    1.0
+   ],
+   [
+    "Satisfied",
+    1.0
+   ],
+   [
+    "60%",
+    1.0
+   ],
+   [
+    "80%",
+    1.0
+   ],
+   [
+    "Very Satisfied",
+    1.0
+   ],
+   [
+    "100%",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "en-zenodo-srdsn-rdm-p6",
+  "category": "chart",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 56,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8786,
+  "gt_chars": 663,
+  "text_editable": 0.9894,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "2025 Major highlights – Public reached",
+    1.0
+   ],
+   [
+    "% of responses by language",
+    1.0
+   ],
+   [
+    "7%",
+    1.0
+   ],
+   [
+    "39%",
+    1.0
+   ],
+   [
+    "40%",
+    1.0
+   ],
+   [
+    "14%",
+    1.0
+   ],
+   [
+    "English",
+    1.0
+   ],
+   [
+    "French",
+    1.0
+   ],
+   [
+    "German",
+    1.0
+   ],
+   [
+    "Italian",
+    1.0
+   ],
+   [
+    "Role distribution",
+    1.0
+   ],
+   [
+    "Bachelor / Masters student",
+    1.0
+   ],
+   [
+    "765 (32.80%)",
+    1.0
+   ],
+   [
+    "Doctoral student / Doctoral assistant",
+    1.0
+   ],
+   [
+    "505 (21.66%)",
+    1.0
+   ],
+   [
+    "Postdoc / Senior Scientist / Scientific collaborator",
+    1.0
+   ],
+   [
+    "555 (23.80%)",
+    1.0
+   ],
+   [
+    "Lecturer / Professor (e.g. Tenure Track / Adjunct / Visiting / MER /",
+    1.0
+   ],
+   [
+    "Associate / Full / Emeritus, ...)",
+    1.0
+   ],
+   [
+    "313 (13.42%)",
+    1.0
+   ],
+   [
+    "Data Manager / Data Scientist / Data champion / Data steward",
+    1.0
+   ],
+   [
+    "81 (3.47%)",
+    1.0
+   ],
+   [
+    "IT / Other technical staff",
+    1.0
+   ],
+   [
+    "99 (4.25%)",
+    1.0
+   ],
+   [
+    "Administrative staff (incl. higher management)",
+    1.0
+   ],
+   [
+    "83 (3.56%)",
+    1.0
+   ],
+   [
+    "Other ...",
+    1.0
+   ],
+   [
+    "38 (1.63%)",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "100",
+    1.0
+   ],
+   [
+    "200",
+    1.0
+   ],
+   [
+    "300",
+    1.0
+   ],
+   [
+    "400",
+    1.0
+   ],
+   [
+    "500",
+    1.0
+   ],
+   [
+    "600",
+    1.0
+   ],
+   [
+    "700",
+    1.0
+   ],
+   [
+    "800",
+    1.0
+   ],
+   [
+    "900",
+    1.0
+   ],
+   [
+    "Times Chosen",
+    0.364
+   ],
+   [
+    "200",
+    1.0
+   ],
+   [
+    "150",
+    1.0
+   ],
+   [
+    "100",
+    1.0
+   ],
+   [
+    "50",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "2",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ],
+   [
+    "4",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "7",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ],
+   [
+    "9",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "11",
+    1.0
+   ],
+   [
+    "12",
+    1.0
+   ],
+   [
+    "13",
+    1.0
+   ],
+   [
+    "14",
+    1.0
+   ],
+   [
+    "15",
+    1.0
+   ],
+   [
+    "16",
+    1.0
+   ],
+   [
+    "17",
+    1.0
+   ],
+   [
+    "18",
+    1.0
+   ],
+   [
+    "19",
+    1.0
+   ],
+   [
+    "20",
+    1.0
+   ],
+   [
+    "21",
+    1.0
+   ],
+   [
+    "22",
+    1.0
+   ],
+   [
+    "23",
+    1.0
+   ],
+   [
+    "24",
+    1.0
+   ],
+   [
+    "25",
+    1.0
+   ],
+   [
+    "26",
+    1.0
+   ],
+   [
+    "27",
+    1.0
+   ],
+   [
+    "28",
+    1.0
+   ],
+   [
+    "29",
+    1.0
+   ],
+   [
+    "30",
+    1.0
+   ],
+   [
+    "31",
+    1.0
+   ],
+   [
+    "32",
+    1.0
+   ],
+   [
+    "33",
+    1.0
+   ],
+   [
+    "34",
+    1.0
+   ],
+   [
+    "35",
+    1.0
+   ],
+   [
+    "36",
+    1.0
+   ],
+   [
+    "37",
+    1.0
+   ],
+   [
+    "38",
+    1.0
+   ],
+   [
+    "39",
+    1.0
+   ],
+   [
+    "40",
+    1.0
+   ],
+   [
+    "41",
+    1.0
+   ],
+   [
+    "42",
+    1.0
+   ],
+   [
+    "Weekly work hours to",
+    1.0
+   ],
+   [
+    "manage data, code, software",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "@"
+  ]
+ },
+ {
+  "id": "ai-en-title-illus",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 4,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8347,
+  "gt_chars": 81,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "The Future of",
+    1.0
+   ],
+   [
+    "Urban Farming",
+    1.0
+   ],
+   [
+    "How vertical farms will feed 9 billion people",
+    1.0
+   ],
+   [
+    "Green Cities Forum 2026",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "rt!",
+   ",",
+   ":",
+   "=",
+   "4",
+   "(ij",
+   "=",
+   "mis"
+  ]
+ },
+ {
+  "id": "ai-en-cards-icons",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 10,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8824,
+  "gt_chars": 170,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Three Pillars of Customer Retention",
+    1.0
+   ],
+   [
+    "1) Onboarding",
+    1.0
+   ],
+   [
+    "Guide users to their first",
+    1.0
+   ],
+   [
+    "win within 5 minutes.",
+    1.0
+   ],
+   [
+    "2) Engagement",
+    1.0
+   ],
+   [
+    "Weekly nudges tied to",
+    1.0
+   ],
+   [
+    "real product usage.",
+    1.0
+   ],
+   [
+    "3) Support",
+    1.0
+   ],
+   [
+    "Answer every ticket in",
+    1.0
+   ],
+   [
+    "under 2 hours.",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ai-en-table",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 25,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8874,
+  "gt_chars": 128,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Plan Comparison",
+    1.0
+   ],
+   [
+    "Feature",
+    1.0
+   ],
+   [
+    "Basic",
+    1.0
+   ],
+   [
+    "Pro",
+    1.0
+   ],
+   [
+    "Enterprise",
+    1.0
+   ],
+   [
+    "Users",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "Unlimited",
+    1.0
+   ],
+   [
+    "Storage",
+    1.0
+   ],
+   [
+    "10 GB",
+    1.0
+   ],
+   [
+    "1 TB",
+    1.0
+   ],
+   [
+    "Custom",
+    1.0
+   ],
+   [
+    "API access",
+    1.0
+   ],
+   [
+    "No",
+    1.0
+   ],
+   [
+    "Yes",
+    1.0
+   ],
+   [
+    "Yes",
+    1.0
+   ],
+   [
+    "SSO",
+    1.0
+   ],
+   [
+    "No",
+    1.0
+   ],
+   [
+    "No",
+    1.0
+   ],
+   [
+    "Yes",
+    1.0
+   ],
+   [
+    "Price / month",
+    1.0
+   ],
+   [
+    "$9",
+    1.0
+   ],
+   [
+    "$29",
+    1.0
+   ],
+   [
+    "Contact us",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ai-en-bar-chart",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 20,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8793,
+  "gt_chars": 134,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Revenue by Region, 2026 (USD millions)",
+    1.0
+   ],
+   [
+    "50",
+    1.0
+   ],
+   [
+    "40",
+    1.0
+   ],
+   [
+    "30",
+    1.0
+   ],
+   [
+    "20",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "42",
+    1.0
+   ],
+   [
+    "31",
+    1.0
+   ],
+   [
+    "27",
+    1.0
+   ],
+   [
+    "12",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ],
+   [
+    "North America",
+    1.0
+   ],
+   [
+    "Europe",
+    1.0
+   ],
+   [
+    "Asia Pacific",
+    1.0
+   ],
+   [
+    "Latin America",
+    1.0
+   ],
+   [
+    "Middle East",
+    1.0
+   ],
+   [
+    "Asia Pacific",
+    1.0
+   ],
+   [
+    "grew fastest:",
+    1.0
+   ],
+   [
+    "+38% YoY",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "="
+  ]
+ },
+ {
+  "id": "ai-en-line-chart",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 48,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.866,
+  "gt_chars": 218,
+  "text_editable": 0.945,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Monthly Active Users",
+    1.0
+   ],
+   [
+    "Mobile",
+    1.0
+   ],
+   [
+    "Web",
+    1.0
+   ],
+   [
+    "450k",
+    1.0
+   ],
+   [
+    "400k",
+    1.0
+   ],
+   [
+    "350k",
+    1.0
+   ],
+   [
+    "300k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "200k",
+    1.0
+   ],
+   [
+    "150k",
+    1.0
+   ],
+   [
+    "100k",
+    1.0
+   ],
+   [
+    "50k",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "Active Users",
+    1.0
+   ],
+   [
+    "Jan",
+    1.0
+   ],
+   [
+    "Feb",
+    1.0
+   ],
+   [
+    "Mar",
+    1.0
+   ],
+   [
+    "Apr",
+    1.0
+   ],
+   [
+    "May",
+    1.0
+   ],
+   [
+    "Jun",
+    1.0
+   ],
+   [
+    "Jul",
+    1.0
+   ],
+   [
+    "Aug",
+    1.0
+   ],
+   [
+    "Sep",
+    1.0
+   ],
+   [
+    "Oct",
+    1.0
+   ],
+   [
+    "Nov",
+    1.0
+   ],
+   [
+    "Dec",
+    1.0
+   ],
+   [
+    "205k",
+    1.0
+   ],
+   [
+    "205k",
+    1.0
+   ],
+   [
+    "210k",
+    1.0
+   ],
+   [
+    "215k",
+    1.0
+   ],
+   [
+    "225k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "315k",
+    1.0
+   ],
+   [
+    "240k",
+    1.0
+   ],
+   [
+    "345k",
+    1.0
+   ],
+   [
+    "245k",
+    0.0
+   ],
+   [
+    "365k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "390k",
+    1.0
+   ],
+   [
+    "255k",
+    0.0
+   ],
+   [
+    "410k",
+    1.0
+   ],
+   [
+    "260k",
+    0.0
+   ],
+   [
+    "120k",
+    1.0
+   ],
+   [
+    "140k",
+    1.0
+   ],
+   [
+    "160k",
+    1.0
+   ],
+   [
+    "185k",
+    1.0
+   ],
+   [
+    "Mobile overtook web in June.",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "Ss om"
+  ]
+ },
+ {
+  "id": "ai-en-infographic",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 18,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8552,
+  "gt_chars": 260,
+  "text_editable": 1.0,
+  "text_baked": 0.0077,
+  "ghost_text": 0.0077,
+  "lines": [
+   [
+    "Where Our Water Goes",
+    1.0
+   ],
+   [
+    "Industry 19%",
+    1.0
+   ],
+   [
+    "Water used in manufacturing, energy",
+    1.0
+   ],
+   [
+    "production, and industrial processes.",
+    1.0
+   ],
+   [
+    "19%",
+    1.0
+   ],
+   [
+    "4,000 km3",
+    1.0
+   ],
+   [
+    "per year",
+    1.0
+   ],
+   [
+    "11%",
+    1.0
+   ],
+   [
+    "70%",
+    1.0
+   ],
+   [
+    "Households 11%",
+    1.0
+   ],
+   [
+    "Water used in homes for",
+    1.0
+   ],
+   [
+    "drinking, cooking, cleaning,",
+    1.0
+   ],
+   [
+    "and sanitation.",
+    1.0
+   ],
+   [
+    "Agriculture 70%",
+    1.0
+   ],
+   [
+    "Water used to grow crops,",
+    1.0
+   ],
+   [
+    "raise livestock, and",
+    1.0
+   ],
+   [
+    "support irrigation.",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "oie",
+   "ve",
+   "ba",
+   "~",
+   "—."
+  ]
+ },
+ {
+  "id": "ai-en-sketch",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 13,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7588,
+  "gt_chars": 83,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "How a Request Travels",
+    1.0
+   ],
+   [
+    "cache hit?",
+    1.0
+   ],
+   [
+    "TLS",
+    1.0
+   ],
+   [
+    "pool of 8",
+    1.0
+   ],
+   [
+    "pool of 8",
+    1.0
+   ],
+   [
+    "Browser",
+    1.0
+   ],
+   [
+    "CDN",
+    1.0
+   ],
+   [
+    "Load",
+    1.0
+   ],
+   [
+    "Balancer",
+    1.0
+   ],
+   [
+    "App",
+    1.0
+   ],
+   [
+    "Server",
+    1.0
+   ],
+   [
+    "Database",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ai-zh-cards",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 13,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8942,
+  "gt_chars": 73,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "数字化转型的四个关键",
+    1.0
+   ],
+   [
+    "数据治理",
+    1.0
+   ],
+   [
+    "统一口径，",
+    1.0
+   ],
+   [
+    "建立指标中心；",
+    1.0
+   ],
+   [
+    "流程再造",
+    1.0
+   ],
+   [
+    "线上审批，",
+    1.0
+   ],
+   [
+    "减少重复录入；",
+    1.0
+   ],
+   [
+    "人才培养",
+    1.0
+   ],
+   [
+    "每季度开展",
+    1.0
+   ],
+   [
+    "数字技能培训；",
+    1.0
+   ],
+   [
+    "技术平台",
+    1.0
+   ],
+   [
+    "云原生架构，",
+    1.0
+   ],
+   [
+    "按需扩展。",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "So"
+  ]
+ },
+ {
+  "id": "ai-zh-table",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 21,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.874,
+  "gt_chars": 86,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "各季度销售数据对比",
+    1.0
+   ],
+   [
+    "季度",
+    1.0
+   ],
+   [
+    "销售额（万元）",
+    1.0
+   ],
+   [
+    "同比增长",
+    1.0
+   ],
+   [
+    "新增客户",
+    1.0
+   ],
+   [
+    "第一季度",
+    1.0
+   ],
+   [
+    "1,280",
+    1.0
+   ],
+   [
+    "12%",
+    1.0
+   ],
+   [
+    "356",
+    1.0
+   ],
+   [
+    "第二季度",
+    1.0
+   ],
+   [
+    "1,460",
+    1.0
+   ],
+   [
+    "15%",
+    1.0
+   ],
+   [
+    "402",
+    1.0
+   ],
+   [
+    "第三季度",
+    1.0
+   ],
+   [
+    "1,720",
+    1.0
+   ],
+   [
+    "18%",
+    1.0
+   ],
+   [
+    "488",
+    1.0
+   ],
+   [
+    "第四季度",
+    1.0
+   ],
+   [
+    "2,050",
+    1.0
+   ],
+   [
+    "21%",
+    1.0
+   ],
+   [
+    "563",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ai-zh-chart",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 15,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8771,
+  "gt_chars": 131,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "用户年龄分布",
+    1.0
+   ],
+   [
+    "16%",
+    1.0
+   ],
+   [
+    "38%",
+    1.0
+   ],
+   [
+    "22%",
+    1.0
+   ],
+   [
+    "24%",
+    1.0
+   ],
+   [
+    "18-24岁",
+    1.0
+   ],
+   [
+    "35-44岁",
+    1.0
+   ],
+   [
+    "25-34岁",
+    1.0
+   ],
+   [
+    "45岁以上",
+    1.0
+   ],
+   [
+    "核心用户集中在25-34岁",
+    1.0
+   ],
+   [
+    "该年龄段用户占比最高，是平台核心用户群。",
+    1.0
+   ],
+   [
+    "年轻用户占比逐年提升",
+    1.0
+   ],
+   [
+    "年轻用户规模持续增长，占比逐年上升。",
+    1.0
+   ],
+   [
+    "45岁以上用户付费意愿最高",
+    1.0
+   ],
+   [
+    "尽管占比相对较低，但付费转化和意愿最强。",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "ai-en-title-illus",
+  "cat": "ai-title",
+  "prompt": "Title slide. Big headline 'The Future of Urban Farming', subtitle 'How vertical farms will feed 9 billion people', small footer 'Green Cities Forum 2026'. Right half: a soft, detailed illustration of a vertical farm tower with plants. Warm cream background with subtle gradient."
+ },
+ {
+  "id": "ai-en-cards-icons",
+  "cat": "ai-cards",
+  "prompt": "Slide titled 'Three Pillars of Customer Retention'. Three rounded cards in a row, each with a flat line icon on top, a bold card heading and two lines of body text: 1) 'Onboarding' - 'Guide users to their first win within 5 minutes.' 2) 'Engagement' - 'Weekly nudges tied to real product usage.' 3) 'Support' - 'Answer every ticket in under 2 hours.' Navy and teal palette, white background."
+ },
+ {
+  "id": "ai-en-table",
+  "cat": "ai-table",
+  "prompt": "Slide titled 'Plan Comparison'. A clean table with 4 columns (Feature, Basic, Pro, Enterprise) and 5 rows: Users | 1 | 10 | Unlimited; Storage | 10 GB | 1 TB | Custom; API access | No | Yes | Yes; SSO | No | No | Yes; Price / month | $9 | $29 | Contact us. Header row in dark blue with white text, zebra striped rows."
+ },
+ {
+  "id": "ai-en-bar-chart",
+  "cat": "ai-chart",
+  "prompt": "Slide titled 'Revenue by Region, 2026 (USD millions)'. A vertical bar chart with 5 bars labeled North America 42, Europe 31, Asia Pacific 27, Latin America 12, Middle East 8, value labels above each bar, y-axis gridlines 0 to 50. Right side: a short takeaway box 'Asia Pacific grew fastest: +38% YoY'. Corporate blue palette."
+ },
+ {
+  "id": "ai-en-line-chart",
+  "cat": "ai-chart",
+  "prompt": "Slide titled 'Monthly Active Users'. Line chart Jan to Dec with two lines: 'Mobile' rising from 120k to 410k and 'Web' rising from 200k to 260k, legend at top right, axis labels. Below chart one sentence: 'Mobile overtook web in June.' Dark navy background with bright lines and white text."
+ },
+ {
+  "id": "ai-en-infographic",
+  "cat": "ai-mixed",
+  "prompt": "Infographic slide titled 'Where Our Water Goes'. Center: a large donut chart with segments Agriculture 70%, Industry 19%, Households 11% and the label '4,000 km³ per year' in the middle. Around it three callout boxes with icons explaining each segment in one sentence. Watercolor-style blue background with soft texture."
+ },
+ {
+  "id": "ai-en-sketch",
+  "cat": "ai-mixed",
+  "prompt": "Hand-drawn whiteboard sketch style slide titled 'How a Request Travels'. Boxes and arrows drawn in marker: 'Browser' -> 'CDN' -> 'Load Balancer' -> 'App Server' -> 'Database', with small handwritten notes near arrows ('cache hit?', 'TLS', 'pool of 8'). Off-white paper texture background."
+ },
+ {
+  "id": "ai-zh-cards",
+  "cat": "ai-cards",
+  "prompt": "中文幻灯片，标题「数字化转型的四个关键」。2x2 四张圆角卡片，每张有图标、加粗小标题和两行说明：「数据治理」统一口径，建立指标中心；「流程再造」线上审批，减少重复录入；「人才培养」每季度开展数字技能培训；「技术平台」云原生架构，按需扩展。蓝白配色。所有文字为简体中文且准确。"
+ },
+ {
+  "id": "ai-zh-table",
+  "cat": "ai-table",
+  "prompt": "中文幻灯片，标题「各季度销售数据对比」。一个表格，表头：季度 | 销售额（万元） | 同比增长 | 新增客户。数据行：第一季度 | 1,280 | 12% | 356；第二季度 | 1,460 | 15% | 402；第三季度 | 1,720 | 18% | 488；第四季度 | 2,050 | 21% | 563。表头深红色白字，其余行浅灰交替。所有文字为简体中文且准确。"
+ },
+ {
+  "id": "ai-zh-chart",
+  "cat": "ai-chart",
+  "prompt": "中文幻灯片，标题「用户年龄分布」。左侧为饼图：18-24岁 22%、25-34岁 38%、35-44岁 24%、45岁以上 16%，带百分比标注和图例。右侧为三条要点：「核心用户集中在25-34岁」「年轻用户占比逐年提升」「45岁以上用户付费意愿最高」。橙色系配色。所有文字为简体中文且准确。"
+ }
+]

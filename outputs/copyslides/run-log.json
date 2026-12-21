@@ -1,0 +1,27 @@
+{
+ "ai-en-cards-icons": {
+  "ok": true,
+  "seconds": null,
+  "error": null,
+  "mode": "Pro (site default); 2 credit(s)/slide",
+  "timestamp": "2026-12-21T07:58:34.145Z",
+  "credits_before": 3,
+  "credits_after": 1,
+  "history_row": "ai-en-cards-icons.pptx 1 0.08 MB 2026-12-21 07:59 Preview Download",
+  "download_name": "ai-en-cards-icons.pptx",
+  "download": "My History",
+  "slides": 1,
+  "bytes": 85302,
+  "seconds_note": "runner missed the \"Download all\" button (fixed since) and was stopped; screenshots show Convert clicked ~07:58:45Z and the finished slide by 07:59:30Z (~45 s); file fetched later from My History",
+  "seconds_approx": 45
+ },
+ "nasa-asrs-principles": {
+  "ok": false,
+  "seconds": null,
+  "error": "not enough credits: 1 left, Pro needs 2",
+  "mode": "Pro (site default); 2 credit(s)/slide",
+  "timestamp": "2026-12-21T08:09:41.275Z",
+  "credits_before": 1,
+  "credits_after": 1
+ }
+}

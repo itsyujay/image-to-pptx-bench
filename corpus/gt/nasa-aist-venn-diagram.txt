@@ -1,0 +1,27 @@
+AI for NASA Applications
+(Ref. 2018 1st NASA AI Workshop Introduction)
+Hardware and
+Software
+Infrastructure
+• AI Expertise
+• Conceptual Software &
+Algorithm Development
+• At the Edge/Onboard
+Implementations
+AI Algorithm
+Development and
+Onboard
+Implementations
+• HW and SW Infrastructure , including
+GPUs, Tools, etc.
+• Novel HW investigation, e.g., Quantum
+and Neuromorphic Computing
+• Fast Access to Large Amounts of Data
+Science
+Applications
+and Big Data
+Analytics
+• Science Applications and
+Data Analytics
+• Algorithm Relevance and
+Validation

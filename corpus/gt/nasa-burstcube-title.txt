@@ -1,0 +1,17 @@
+BurstCube
+Mission Systems
+How to Train Your CubeSat
+Sean Semper, PhD*
+Katherine Fowee Gasaway, PhD
+Robert Moss
+Avionics, Navigation & Communications Electronics Branch
+NASA Goddard Space Flight Center
+*sean.r.semper@nasa.gov
+Artificial Intelligence (AI) Usage Disclosure
+This presentation was created with assistance from
+MS Copilot Version 2.20260815.50.0 for text editing
+and revisions (slides 1 – 5). The content has been
+reviewed and edited by Sean Semper.
+Achieving cost-effective missions requires
+simplifying systems and preserving “test-as-you-fly”
+SSC26-FT-43

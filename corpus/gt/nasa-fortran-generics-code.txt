@@ -1,0 +1,29 @@
+National Aeronautics and
+Space Administration
+F202y Simple example: swap template
+TEMPLATE SWAP_TMPL(T)
+TYPE :: T; END TYPE
+PUBLIC :: swap
+INTERFACE :: swap ! Enable overloads
+PROCEDURE :: swap_t
+END INTERFACE
+CONTAINS
+SUBROUTINE swap_t(x, y)
+TYPE(T), INTENT(INOUT) :: x, y
+TYPE(T) :: tmp
+tmp = x
+x = y
+y = tmp
+END SUBROUTINE swap_t
+END TEMPLATE
+Global Modeling and Assimilation Office
+gmao.gsfc.nasa.gov
+INSTANTIATE SWAP_TMPL(REAL)
+INSTANTIATE SWAP_TMPL(MyType)
+REAL :: x, y
+TYPE(MyType) :: t1, t2
+x = 5; y = 3
+call swap(x,y)
+…
+call swap(t1, t2)
+NCAR

@@ -1,0 +1,70 @@
+Concrètement, quel plan de travail pour le projet ?
+Publication Downloader
+(WP 3)
+-
+télécharge, stocke les
+publications brutes (pdfs)
+Sources : BSO1, abonnements
+-
+-
+-
+-
+-
+-
+Affiliation matcher (BSO 2)
+API d’inférence de disciplines
+scientifiques à partir de méta -
+données (NLP / ML)
+API d’alignement d’affiliation sur
+plusieurs référentiels nationaux et
+internationaux
+transforme les outputs
+GROBID
+enrichit les méta-données
+(affiliation et disciplines
+scientifiques)
+calcule KPI d’analyse
+-
+extrait les métadonnées à partir des
+pdf
+détecte les références aux données
+de recherche et code logiciel
+Scientific tagger (BSO 2)
+Publication Analyzer
+(WP3)
+Repository harvesters
+(WP3)
+GROBID / SOFTCITE (WP 4)
+-
+Annotation tooling (WP 2)
+-
+-
+estimation de la précision et du rappel
+des différents algorithmes de détection
+constitution de bases d’apprentissages
+pour WP3 et WP4
+Reconciliation (WP3)
+-
+-
+agrège et réconcilie les
+KPIs liés aux publications
+et aux entrepôts
+expose une API ouverte
+pour le front
+Repository Analyzer
+(WP3)
+-
+-
+-
+Web User Interface
+(WP5)
+moissonne des répertoires de
+données / code logiciel
+spécificités d’implémentation
+pour chaque répertoire
+transforme les outputs
+du harvester
+enrichit les méta-données
+(affiliation et disciplines
+scientifiques)
+calcule KPI d’analyse

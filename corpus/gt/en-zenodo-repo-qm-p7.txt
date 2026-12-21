@@ -1,0 +1,27 @@
+QUALITY DEFINITION
+• Collection Policies
+• Deposit Guidelines
+• Quality Checklists
+QUALITY DOCUMENTATION
+• Quality Reports
+• Quality Flags
+• Related Publications
+QUALITY DEVELOPMENT
+• Templates
+• Direct Support
+• Training
+QUALITY EVALUATION
+• Quality Ratings
+• User Surveys
+• User Reports
+QUALITY CONTROL
+• Technical Routines
+• Assessment of Technical and Scientific Criteria
+• Quality Monitoring
+QUALITY IMPROVEMENT
+• Data Curation Standard Processes
+• Metadata Enrichment
+• Data Usage Clarification
+Kindling, Maxi (2022) Framework for Quality Assurance of Data Publications at Research Data Repositories (PhD thesis)
+DQM Workshop, 2022-10-05
+7

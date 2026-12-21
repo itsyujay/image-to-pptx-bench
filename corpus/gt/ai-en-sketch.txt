@@ -1,0 +1,12 @@
+How a Request Travels
+cache hit?
+TLS
+pool of 8
+pool of 8
+Browser
+CDN
+Load
+Balancer
+App
+Server
+Database

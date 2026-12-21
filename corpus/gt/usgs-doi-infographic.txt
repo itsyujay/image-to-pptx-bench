@@ -1,0 +1,35 @@
+Digital Object Identifiers
+for USGS Data and Software
+Digital Object Identifiers (DOIs) are unique, persistent
+identifiers assigned to a specific work, like a data release.
+A DOI name is an alphanumeric
+character string divided into
+two parts: 10.5066/F7DB8141
+a prefix and a suffix, separated by a slash.
+10.5066 /
+is the prefix for USGS data and software DOIs.
+Navigate users to your data
+A DOI directs to a URL where an object, or information
+about an object is found online.
+N
+DOI
+W
+E
+URL
+S
+https://doi.org/10.5066/F7DB8141
+will redirect users to
+https://code.usgs.gov/usgs/fortpymdwizard
+When a DOI is clicked by a user,
+it is redirected to the URL that was assigned to the DOI.
+DOIs aren't magic
+DOIs stay constant, but the location of the object can change.
+If the URL for an object changes, the metadata for the DOI must be updated
+in the DOI Tool* so the DOI will continue to redirect users to the object.
+2%
+of USGS data/software
+DOIs (as of 2021) are
+assigned to broken URLs
+*Contact GS_Data_Management@usgs.gov if you have questions or need help updating your DOI!
+U.S. Department of Interior
+U.S. Geological Survey

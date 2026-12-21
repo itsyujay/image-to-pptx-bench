@@ -1,0 +1,13 @@
+Legacy Step Method Workflow [Analytical]
+Prerun
+Single Run Frame
+Phosphor
+Intensity
+Images
+Converted to Temperature
+Δ𝑡
+Obtain C H assuming:
+Semi-infinite model
+Constant material properties
+C H is a step function
+8

@@ -1,0 +1,32 @@
+Conceptos importantes
+Gestión de Datos
+de Investigación
+Planificar y organizar
+la recopilación,
+análisis,
+almacenamiento,
+reutilización y
+preservación de datos
+de investigación.
+Principios FAIR
+Datos abiertos
+Principios
+guías/directrices para
+mejorar la capacidad de
+búsqueda, accesibilidad,
+interoperabilidad y
+reutilización de objetos
+de investigación digitales
+por humanos y
+computadores.
+Los datos abiertos son
+datos que cualquier
+persona puede utilizar,
+reutilizar y redistribuir
+libremente, sujetos
+únicamente, como
+máximo, al requisito de
+atribuirlos y
+compartirlos por igual.
+Incremento de la reutilización e impacto
+22

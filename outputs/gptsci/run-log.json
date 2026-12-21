@@ -1,0 +1,107 @@
+{
+ "ai-en-cards-icons": {
+  "ok": true,
+  "seconds": 32.3,
+  "error": null,
+  "mode": "Standard AI model (site default; 1 credit/slide), Auto-crop photos on (default), WideScreen template (default)",
+  "credits_before": {
+   "monthly": 4,
+   "permanent": 0,
+   "created": 1
+  },
+  "credits_after": {
+   "monthly": 3,
+   "permanent": 0,
+   "created": 2
+  },
+  "timestamp": "2026-12-21T08:09:18.124Z",
+  "model_checked": "Standard: fast and cost-effective for most slides (1 Credit per slide)",
+  "download_name": "output.pptx",
+  "slides": 1,
+  "bytes": 26205,
+  "earlier_attempts": [
+   {
+    "ok": false,
+    "seconds": 602.1,
+    "error": "no download button (timeout)",
+    "mode": "Standard AI model (site default; 1 credit/slide), Auto-crop photos on (default), WideScreen template (default)",
+    "credits_before": {
+     "monthly": 5,
+     "permanent": 0,
+     "created": 0
+    },
+    "credits_after": {
+     "monthly": 4,
+     "permanent": 0,
+     "created": 1
+    },
+    "timestamp": "2026-12-21T07:57:37.151Z",
+    "model_checked": "Standard: fast and cost-effective for most slides (1 Credit per slide) | Standard: fast and cost-effective for most slides (0.2 Credits)",
+    "note": "conversion succeeded on the site (1 credit spent) but the runner did not recognise the \"Download PowerPoint Slide\" button, so the file was not saved; runner fixed, page rerun"
+   }
+  ]
+ },
+ "nasa-asrs-principles": {
+  "ok": true,
+  "seconds": 48.6,
+  "error": null,
+  "mode": "Standard AI model (site default; 1 credit/slide), Auto-crop photos on (default), WideScreen template (default)",
+  "credits_before": {
+   "monthly": 3,
+   "permanent": 0,
+   "created": 2
+  },
+  "credits_after": {
+   "monthly": 2,
+   "permanent": 0,
+   "created": 3
+  },
+  "timestamp": "2026-12-21T08:10:48.451Z",
+  "model_checked": "Standard: fast and cost-effective for most slides (1 Credit per slide)",
+  "download_name": "output.pptx",
+  "slides": 1,
+  "bytes": 33669
+ },
+ "epa-sensors-thresholds-table": {
+  "ok": true,
+  "seconds": 40.6,
+  "error": null,
+  "mode": "Standard AI model (site default; 1 credit/slide), Auto-crop photos on (default), WideScreen template (default)",
+  "credits_before": {
+   "monthly": 2,
+   "permanent": 0,
+   "created": 3
+  },
+  "credits_after": {
+   "monthly": 1,
+   "permanent": 0,
+   "created": 4
+  },
+  "timestamp": "2026-12-21T08:12:14.195Z",
+  "model_checked": "Standard: fast and cost-effective for most slides (1 Credit per slide)",
+  "download_name": "output.pptx",
+  "slides": 1,
+  "bytes": 27916
+ },
+ "ja-soumu-wp-p7": {
+  "ok": true,
+  "seconds": 72.6,
+  "error": null,
+  "mode": "Standard AI model (site default; 1 credit/slide), Auto-crop photos on (default), WideScreen template (default)",
+  "credits_before": {
+   "monthly": 1,
+   "permanent": 0,
+   "created": 4
+  },
+  "credits_after": {
+   "monthly": 0,
+   "permanent": 0,
+   "created": 5
+  },
+  "timestamp": "2026-12-21T08:13:48.674Z",
+  "model_checked": "Standard: fast and cost-effective for most slides (1 Credit per slide)",
+  "download_name": "output.pptx",
+  "slides": 1,
+  "bytes": 26441
+ }
+}

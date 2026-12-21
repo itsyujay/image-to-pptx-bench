@@ -1,0 +1,61 @@
+8
+NACA RM A50A04
+TABLE I.- PHYSICAL CHARACTERISTICS OF X-4 AIRPLANE
+Engines (two)
+Westinghouse J-30-WE-7-9
+Rating (each) static thrust at sea level, pounds
+1600
+Airplane weight, pounds
+Maximum (238 gal fuel)
+7786
+Minimum (10 gal fuel trapped)
+6406
+Wing loading, pounds per square foot
+Maximum
+38.9
+Minimum
+32.0
+Center-of-gravity travel (flight 10), percent M.A.C.
+Gear down, full load
+19.35
+Gear down, empty
+16.65
+Gear up, full load
+19.05
+Gear up, empty
+16.25
+Height, over-all, feet
+14.83
+Length, over-all, feet
+23.25
+Wing
+Area, square feet
+200
+Span, feet
+26.83
+Airfoil section
+0010-64
+Mean aerodynamic chord, feet
+7.81
+Aspect ratio
+3.6
+Root chord, feet
+10.25
+Tip chord, feet
+4.67
+Taper ratio
+2.2:1
+Sweepback (leading edge), degrees
+41.57
+Dihedral (chord plane), degrees
+0
+Wing flaps (split)
+Area, square feet
+16.7
+Span, feet
+8.92
+Chord, percent wing chord
+25
+Travel, degrees
+30
+NACA

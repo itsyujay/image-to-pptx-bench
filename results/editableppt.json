@@ -1,0 +1,536 @@
+[
+ {
+  "id": "nasa-burstcube-title",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-ames-artemis2-photo",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-prognostics-process-diagram",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-fortran-generics-code",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-aist-venn-diagram",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-artemis2-science-orgchart",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-msr-ees-workflow",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "epa-sensors-monitor-types",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-asrs-principles",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 18,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 9,
+   "picture_area": 1.585,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 8
+  },
+  "ssim": 0.7588,
+  "gt_chars": 553,
+  "text_editable": 0.9855,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "ASRS Principles",
+    1.0
+   ],
+   [
+    "1. VOLUNTARY",
+    0.818
+   ],
+   [
+    "When aviation personnel voluntarily submit reports",
+    1.0
+   ],
+   [
+    "the resulting data are more detailed and descriptive",
+    1.0
+   ],
+   [
+    "2. CONFIDENTIAL",
+    0.857
+   ],
+   [
+    "Protection of identity is provided by regulations and",
+    1.0
+   ],
+   [
+    "by NASA ‘s de-identification of persons, companies,",
+    1.0
+   ],
+   [
+    "and other identifying information",
+    1.0
+   ],
+   [
+    "3. NON-PUNITIVE",
+    0.846
+   ],
+   [
+    "FAA will not use, nor will NASA provide, any",
+    1.0
+   ],
+   [
+    "qualifying report submitted to ASRS (or information",
+    1.0
+   ],
+   [
+    "derived therein) for use in disciplinary or other",
+    1.0
+   ],
+   [
+    "adverse action. (14 CFR 91.25 & AC 00-46F)",
+    1.0
+   ],
+   [
+    "Reporting Incentives",
+    1.0
+   ],
+   [
+    "VOLUNTARY",
+    1.0
+   ],
+   [
+    "CONFIDENTIAL",
+    1.0
+   ],
+   [
+    "NON-PUNITIVE",
+    1.0
+   ],
+   [
+    "4. INDEPENDENT",
+    0.846
+   ],
+   [
+    "NASA serves as the independent third-party;",
+    1.0
+   ],
+   [
+    "separate from employer and regulator",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-msr-pac-science-bullets",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-vonbraun-1969-funding-chart",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-vonbraun-1969-milestones",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-csti-1988-budget-table",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-ames-unstructured-viewgraph",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-ssotf-1987-rotated-diagram",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-naca-x4-typed-table",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "cdc-vitalsigns-sepsis",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "cdc-vitalsigns-heart",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-century-of-serving",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-housing-costs-2025",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nws-extreme-heat-planning-timeline",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "usgs-doi-infographic",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "epa-sensors-thresholds-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-ejdsi-feature-priority-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-burstcube-lessons-table-dark",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-mer-ldv-miles-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nchs-db510-data-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "arxiv-2612-28351-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-fuel-share-by-region",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-electricity-generation-change",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-disability-across-us",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nchs-db520-bar-chart",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-asrs-reporter-pie",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-digital-budget-p2",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-digital-budget-p4",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-soumu-wp-p13",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-soumu-wp-p7",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-meti-shinkijiku-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-meti-shinkijiku-p8",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "zht-ey-2026jan-p12",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "zht-ey-2026jan-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "zh-zenodo-geoint-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "fr-zenodo-bso-p13",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "de-zenodo-hefdi-opendata-p8",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "es-zenodo-fundamentos-gdi-p22",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ko-zenodo-openalex-p5",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-repo-qm-p7",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-metadata-mess-p16",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-wind-risk-p9",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-cmip6-survey-p15",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-srdsn-rdm-p6",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-title-illus",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-cards-icons",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 7,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 11,
+   "picture_area": 1.656,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 10
+  },
+  "ssim": 0.8413,
+  "gt_chars": 170,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Three Pillars of Customer Retention",
+    1.0
+   ],
+   [
+    "1) Onboarding",
+    1.0
+   ],
+   [
+    "Guide users to their first",
+    1.0
+   ],
+   [
+    "win within 5 minutes.",
+    1.0
+   ],
+   [
+    "2) Engagement",
+    1.0
+   ],
+   [
+    "Weekly nudges tied to",
+    1.0
+   ],
+   [
+    "real product usage.",
+    1.0
+   ],
+   [
+    "3) Support",
+    1.0
+   ],
+   [
+    "Answer every ticket in",
+    1.0
+   ],
+   [
+    "under 2 hours.",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ai-en-table",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-bar-chart",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-line-chart",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-infographic",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-sketch",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-zh-cards",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-zh-table",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-zh-chart",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ }
+]

@@ -1,0 +1,100 @@
+NCHS Data Brief ■ No. 510 ■ October 2024
+Data table for Figure 2. Percentage of emergency department visits made by adults age 65 and
+older with and without Alzheimer disease who arrived by ambulance, by age group:
+United States, 2020–2022
+Age group (years)
+Percent
+Standard error
+95% confidence interval
+Total
+With Alzheimer disease
+Without Alzheimer disease
+61.0
+34.9
+2.8
+1.1
+55.2–66.6
+32.8–37.0
+65–74
+With Alzheimer disease
+Without Alzheimer disease
+52.2
+28.8
+6.4
+1.2
+38.8–65.4
+26.4–31.3
+75–84
+With Alzheimer disease
+Without Alzheimer disease
+56.0
+36.9
+4.5
+1.4
+46.8–65.0
+34.2–39.6
+85 and older
+With Alzheimer disease
+Without Alzheimer disease
+69.4
+49.2
+4.3
+2.2
+60.0–77.7
+44.7–53.7
+NOTES: Percentages are based on a sample of 602 emergency department (ED) visits made by adults age 65 and older with Alzheimer disease, representing an
+annual average of approximately 1.99 million ED visits, and a sample of 8,582 ED visits made by adults age 65 and older without Alzheimer disease, representing
+an annual average of approximately 26.96 million ED visits. Data on arrival by ambulance were missing for 3.8% of ED visits made by adults age 65 and older with
+Alzheimer disease and 1.1% of ED visits made by adults age 65 and older without Alzheimer disease; records with missing data were excluded from the analysis.
+To be counted as an ED visit by a patient with Alzheimer disease, the “Alzheimer’s disease/Dementia” checkbox on the survey instrument had to be marked.
+SOURCE: National Center for Health Statistics, National Hospital Ambulatory Medical Care Survey, 2020–2022.
+Data table for Figure 3. Percentage of emergency department visits made by adults age 65 and
+older with and without Alzheimer disease who live in a nursing home, by age group:
+United States, 2020–2022
+Age group (years)
+Percent
+Standard error
+95% confidence interval
+Total
+With Alzheimer disease
+Without Alzheimer disease
+29.6
+5.9
+3.0
+0.4
+23.7–36.0
+5.1–6.8
+65–74
+With Alzheimer disease
+Without Alzheimer disease
+22.3
+2.9
+4.2
+0.4
+14.3–32.1
+2.2–3.7
+75–84
+With Alzheimer disease
+Without Alzheimer disease
+25.1
+6.0
+4.6
+0.7
+16.4–35.4
+4.7–7.5
+85 and older
+With Alzheimer disease
+Without Alzheimer disease
+36.9
+15.0
+5.1
+1.5
+26.8–40.8
+12.1–18.3
+NOTES: Percentages are based on a sample of 602 emergency department (ED) visits made by adults age 65 and older with Alzheimer disease, representing an
+annual average of approximately 1.99 million ED visits, and a sample of 8,582 ED visits made by adults age 65 and older without Alzheimer disease, representing
+an annual average of approximately 26.96 million ED visits. Data on residence were missing for 2.1% of ED visits by adults age 65 and older with Alzheimer
+disease and 2.9% of ED visits by adults 65 and older without Alzheimer disease; records with missing data were excluded from the analysis. To be counted as an
+ED visit by a patient with Alzheimer disease, the “Alzheimer’s disease/Dementia” checkbox on the survey instrument had to be marked.
+SOURCE: National Center for Health Statistics, National Hospital Ambulatory Medical Care Survey, 2020–2022.
+■ 8 ■

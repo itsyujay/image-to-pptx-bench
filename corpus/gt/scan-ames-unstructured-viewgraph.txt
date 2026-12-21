@@ -1,0 +1,17 @@
+AMES RESEARCH CENTER
+HYBRID PRISMATIC/CARTESIAN GRID GENERATION /SOLVER
+MELTON, PANDYA & STEGER
+OBJECTIVE
+Explore hybrid prismatic/Cartesian grid/solver technology
+TECHNICAL APPROACH
+Combine prismatic near-body grid with outer Cartesian grid
+using a hybrid Chimera technique
+Solve Euler equations via modified Jameson finite-volume solver
+STATUS
+Demonstrated Euler solutions about ellipsoid and ONERA M6 wing
+FUTURE DIRECTIONS
+Continued development of prismatic and Cartesian grid
+generation/solver technology before further hybrid work pursued
+Semi-implicit prismatic Navier-Stokes solver
+Improved Cartesian grid adaptation
+25

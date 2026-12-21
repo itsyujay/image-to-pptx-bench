@@ -1,0 +1,38 @@
+Regulatory smoke exposure thresholds
+State
+Threshold Value
+(or PM 2.5 concentration)
+Action
+CA
+AQI ≥ 150 (150.4 µg/m 3 )
+• Implement engineering and administrative controls
+• Provide respirators for voluntary use
+AQI ≥ 500 (500.4 µg/m 3 )
+• Require respirator use
+AQI ≥ 101 (35.5 µg/m 3 )
+• Develop training and communication program
+• Provide respirators for voluntary use
+AQI ≥ 201 (150.5 µg/m 3 )
+• Implement engineering and administrative controls
+• Require respirator use
+AQI ≥ 501 (500.4 µg/m 3 )
+• Require respirator use
+• Implement respiratory protection program
+20.5 µg/m 3
+• Develop information and hazard communication plan
+• Encourage use of exposure controls
+55.5 µg/m 3
+• Implement engineering and administrative controls
+• Provide respirators for voluntary use at no cost
+OR
+WA
+10
+Engineering controls
+• work in buildings or
+vehicles with filtered
+air
+Administrative controls
+• relocate work
+• change schedule or
+intensity
+• increase breaks

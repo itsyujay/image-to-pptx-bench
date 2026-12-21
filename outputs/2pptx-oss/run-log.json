@@ -1,0 +1,307 @@
+{
+ "ai-en-title-illus": {
+  "ok": true,
+  "s": 38.5,
+  "version": "e1b0edfce1fd"
+ },
+ "ai-en-cards-icons": {
+  "ok": true,
+  "s": 52.7,
+  "version": "e1b0edfce1fd"
+ },
+ "ai-en-bar-chart": {
+  "ok": true,
+  "s": 41.2,
+  "version": "e1b0edfce1fd"
+ },
+ "ai-en-line-chart": {
+  "ok": true,
+  "s": 54.8,
+  "version": "e1b0edfce1fd"
+ },
+ "ai-en-infographic": {
+  "ok": true,
+  "s": 32.7,
+  "version": "e1b0edfce1fd"
+ },
+ "ai-en-sketch": {
+  "ok": true,
+  "s": 36.3,
+  "version": "e1b0edfce1fd"
+ },
+ "ai-zh-cards": {
+  "ok": true,
+  "s": 38.6,
+  "version": "e1b0edfce1fd"
+ },
+ "ai-zh-table": {
+  "ok": true,
+  "s": 38.4,
+  "version": "e1b0edfce1fd"
+ },
+ "ai-zh-chart": {
+  "ok": true,
+  "s": 40.7,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-burstcube-title": {
+  "ok": true,
+  "s": 53.1,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-ames-artemis2-photo": {
+  "ok": true,
+  "s": 41.5,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-prognostics-process-diagram": {
+  "ok": true,
+  "s": 47.1,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-fortran-generics-code": {
+  "ok": true,
+  "s": 58.3,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-aist-venn-diagram": {
+  "ok": true,
+  "s": 77.4,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-artemis2-science-orgchart": {
+  "ok": true,
+  "s": 63.5,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-msr-ees-workflow": {
+  "ok": true,
+  "s": 41.1,
+  "version": "e1b0edfce1fd"
+ },
+ "epa-sensors-monitor-types": {
+  "ok": true,
+  "s": 57.9,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-asrs-principles": {
+  "ok": true,
+  "s": 69.1,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-msr-pac-science-bullets": {
+  "ok": true,
+  "s": 63.9,
+  "version": "e1b0edfce1fd"
+ },
+ "scan-vonbraun-1969-funding-chart": {
+  "ok": true,
+  "s": 76.9,
+  "version": "e1b0edfce1fd"
+ },
+ "scan-vonbraun-1969-milestones": {
+  "ok": true,
+  "s": 75.8,
+  "version": "e1b0edfce1fd"
+ },
+ "scan-csti-1988-budget-table": {
+  "ok": true,
+  "s": 80.6,
+  "version": "e1b0edfce1fd"
+ },
+ "scan-ames-unstructured-viewgraph": {
+  "ok": true,
+  "s": 69.3,
+  "version": "e1b0edfce1fd"
+ },
+ "scan-ssotf-1987-rotated-diagram": {
+  "ok": true,
+  "s": 141.8,
+  "version": "e1b0edfce1fd"
+ },
+ "scan-naca-x4-typed-table": {
+  "ok": true,
+  "s": 103.2,
+  "version": "e1b0edfce1fd"
+ },
+ "cdc-vitalsigns-sepsis": {
+  "ok": true,
+  "s": 45.4,
+  "version": "e1b0edfce1fd"
+ },
+ "cdc-vitalsigns-heart": {
+  "ok": true,
+  "s": 68.1,
+  "version": "e1b0edfce1fd"
+ },
+ "census-century-of-serving": {
+  "ok": true,
+  "s": 72.6,
+  "version": "e1b0edfce1fd"
+ },
+ "census-housing-costs-2025": {
+  "ok": true,
+  "s": 131.1,
+  "version": "e1b0edfce1fd"
+ },
+ "nws-extreme-heat-planning-timeline": {
+  "ok": true,
+  "s": 52.0,
+  "version": "e1b0edfce1fd"
+ },
+ "usgs-doi-infographic": {
+  "ok": true,
+  "s": 47.7,
+  "version": "e1b0edfce1fd"
+ },
+ "epa-sensors-thresholds-table": {
+  "ok": true,
+  "s": 52.6,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-ejdsi-feature-priority-table": {
+  "ok": true,
+  "s": 61.0,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-burstcube-lessons-table-dark": {
+  "ok": true,
+  "s": 55.1,
+  "version": "e1b0edfce1fd"
+ },
+ "eia-mer-ldv-miles-table": {
+  "ok": true,
+  "s": 82.8,
+  "version": "e1b0edfce1fd"
+ },
+ "nchs-db510-data-table": {
+  "ok": true,
+  "s": 85.1,
+  "version": "e1b0edfce1fd"
+ },
+ "arxiv-2612-28351-table": {
+  "ok": true,
+  "s": 95.6,
+  "version": "e1b0edfce1fd"
+ },
+ "eia-fuel-share-by-region": {
+  "ok": true,
+  "s": 27.1,
+  "version": "e1b0edfce1fd"
+ },
+ "eia-electricity-generation-change": {
+  "ok": true,
+  "s": 27.6,
+  "version": "e1b0edfce1fd"
+ },
+ "census-disability-across-us": {
+  "ok": true,
+  "s": 71.1,
+  "version": "e1b0edfce1fd"
+ },
+ "nchs-db520-bar-chart": {
+  "ok": true,
+  "s": 99.6,
+  "version": "e1b0edfce1fd"
+ },
+ "nasa-asrs-reporter-pie": {
+  "ok": true,
+  "s": 125.1,
+  "version": "e1b0edfce1fd"
+ },
+ "ja-digital-budget-p2": {
+  "ok": true,
+  "s": 178.4,
+  "version": "e1b0edfce1fd"
+ },
+ "ja-digital-budget-p4": {
+  "ok": true,
+  "s": 240.5,
+  "version": "e1b0edfce1fd"
+ },
+ "ja-soumu-wp-p13": {
+  "ok": true,
+  "s": 116.5,
+  "version": "e1b0edfce1fd"
+ },
+ "ja-soumu-wp-p7": {
+  "ok": true,
+  "s": 106.3,
+  "version": "e1b0edfce1fd"
+ },
+ "ja-meti-shinkijiku-p3": {
+  "ok": true,
+  "s": 86.5,
+  "version": "e1b0edfce1fd"
+ },
+ "ja-meti-shinkijiku-p8": {
+  "ok": true,
+  "s": 120.4,
+  "version": "e1b0edfce1fd"
+ },
+ "zh-zenodo-geoint-p3": {
+  "ok": true,
+  "s": 69.6,
+  "version": "e1b0edfce1fd"
+ },
+ "fr-zenodo-bso-p13": {
+  "ok": true,
+  "s": 75.4,
+  "version": "e1b0edfce1fd"
+ },
+ "de-zenodo-hefdi-opendata-p8": {
+  "ok": true,
+  "s": 55.0,
+  "version": "e1b0edfce1fd"
+ },
+ "es-zenodo-fundamentos-gdi-p22": {
+  "ok": true,
+  "s": 60.0,
+  "version": "e1b0edfce1fd"
+ },
+ "ko-zenodo-openalex-p5": {
+  "ok": true,
+  "s": 68.1,
+  "version": "e1b0edfce1fd"
+ },
+ "en-zenodo-repo-qm-p7": {
+  "ok": true,
+  "s": 78.8,
+  "version": "e1b0edfce1fd"
+ },
+ "en-zenodo-metadata-mess-p16": {
+  "ok": true,
+  "s": 44.6,
+  "version": "e1b0edfce1fd"
+ },
+ "en-zenodo-wind-risk-p9": {
+  "ok": true,
+  "s": 106.8,
+  "version": "e1b0edfce1fd"
+ },
+ "en-zenodo-cmip6-survey-p15": {
+  "ok": true,
+  "s": 63.4,
+  "version": "e1b0edfce1fd"
+ },
+ "en-zenodo-srdsn-rdm-p6": {
+  "ok": true,
+  "s": 65.0,
+  "version": "e1b0edfce1fd"
+ },
+ "ai-en-table": {
+  "ok": true,
+  "s": 44.4,
+  "version": "e1b0edfce1fd"
+ },
+ "zht-ey-2026jan-p12": {
+  "ok": true,
+  "s": 70.4,
+  "version": "e1b0edfce1fd"
+ },
+ "zht-ey-2026jan-p3": {
+  "ok": true,
+  "s": 43.6,
+  "version": "e1b0edfce1fd"
+ }
+}

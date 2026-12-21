@@ -1,0 +1,2182 @@
+[
+ {
+  "id": "nasa-burstcube-title",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 13,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 13,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 13
+  },
+  "ssim": 0.809,
+  "gt_chars": 488,
+  "text_editable": 0.6291,
+  "text_baked": 0.0082,
+  "ghost_text": 0.0082,
+  "lines": [
+   [
+    "BurstCube",
+    1.0
+   ],
+   [
+    "Mission Systems",
+    1.0
+   ],
+   [
+    "How to Train Your CubeSat",
+    1.0
+   ],
+   [
+    "Sean Semper, PhD*",
+    0.933
+   ],
+   [
+    "Katherine Fowee Gasaway, PhD",
+    1.0
+   ],
+   [
+    "Robert Moss",
+    1.0
+   ],
+   [
+    "Avionics, Navigation & Communications Electronics Branch",
+    1.0
+   ],
+   [
+    "NASA Goddard Space Flight Center",
+    1.0
+   ],
+   [
+    "*sean.r.semper@nasa.gov",
+    1.0
+   ],
+   [
+    "Artificial Intelligence (AI) Usage Disclosure",
+    0.0
+   ],
+   [
+    "This presentation was created with assistance from",
+    0.0
+   ],
+   [
+    "MS Copilot Version 2.20260815.50.0 for text editing",
+    0.044
+   ],
+   [
+    "and revisions (slides 1 – 5). The content has been",
+    0.15
+   ],
+   [
+    "reviewed and edited by Sean Semper.",
+    0.433
+   ],
+   [
+    "Achieving cost-effective missions requires",
+    1.0
+   ],
+   [
+    "simplifying systems and preserving “test-as-you-fly”",
+    0.978
+   ],
+   [
+    "SSC26-FT-43",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "VW,",
+   "/",
+   "Y",
+   "fy",
+   "Yj",
+   "We"
+  ]
+ },
+ {
+  "id": "nasa-ames-artemis2-photo",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-prognostics-process-diagram",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-fortran-generics-code",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-aist-venn-diagram",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-artemis2-science-orgchart",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-msr-ees-workflow",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "epa-sensors-monitor-types",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-asrs-principles",
+  "category": "conventional",
+  "status": "not run",
+  "error": "[useSlideAnalysis] Error: PipelineError: OCR detection stalled on WEBGPU after 900s. Your device may be too slow for this slide. Try a smaller image, fewer slides at once, or enable hardware acceleration in your browser."
+ },
+ {
+  "id": "nasa-msr-pac-science-bullets",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-vonbraun-1969-funding-chart",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-vonbraun-1969-milestones",
+  "category": "scanned",
+  "status": "not run",
+  "error": "[useSlideAnalysis] Error: PipelineError: OCR detection stalled on WEBGPU after 900s. Your device may be too slow for this slide. Try a smaller image, fewer slides at once, or enable hardware acceleration in your browser."
+ },
+ {
+  "id": "scan-csti-1988-budget-table",
+  "category": "scanned",
+  "status": "not run",
+  "error": "[useSlideAnalysis] Error: PipelineError: OCR detection stalled on WEBGPU after 900s. Your device may be too slow for this slide. Try a smaller image, fewer slides at once, or enable hardware acceleration in your browser."
+ },
+ {
+  "id": "scan-ames-unstructured-viewgraph",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-ssotf-1987-rotated-diagram",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-naca-x4-typed-table",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "cdc-vitalsigns-sepsis",
+  "category": "infographic",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 17,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 17,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 17
+  },
+  "ssim": 0.919,
+  "gt_chars": 1233,
+  "text_editable": 0.1942,
+  "text_baked": 0.6886,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Prevent sepsis and improve early recognition.",
+    1.0
+   ],
+   [
+    "Improve health conditions.",
+    1.0
+   ],
+   [
+    "George is a 72-year-old man with diabetes. During",
+    0.15
+   ],
+   [
+    "his check-up, George’s healthcare provider takes the",
+    0.067
+   ],
+   [
+    "opportunity to strengthen his chronic disease care",
+    0.068
+   ],
+   [
+    "(glucose control and skin care), provide recommended",
+    0.065
+   ],
+   [
+    "vaccines, and share information about symptoms that",
+    0.067
+   ],
+   [
+    "indicate an infection is worsening or sepsis is developing.",
+    0.235
+   ],
+   [
+    "Educate patients and their families.",
+    0.094
+   ],
+   [
+    "One month later, George has a cut on his foot that might",
+    0.133
+   ],
+   [
+    "be infected. He calls his healthcare provider, who tells him",
+    0.176
+   ],
+   [
+    "how to take care of the cut and signs of infection. Two days",
+    0.062
+   ],
+   [
+    "later, his foot is worse and he becomes short of breath, has",
+    0.204
+   ],
+   [
+    "clammy skin, and is more tired than usual. He recognizes",
+    0.149
+   ],
+   [
+    "symptoms are worsening and it could be sepsis. He seeks",
+    0.304
+   ],
+   [
+    "medical attention immediately.",
+    0.0
+   ],
+   [
+    "Sepsis?",
+    1.0
+   ],
+   [
+    "Think sepsis. Act fast.",
+    1.0
+   ],
+   [
+    "At the hospital, a healthcare provider recognizes the signs",
+    0.02
+   ],
+   [
+    "and symptoms of sepsis. She immediately orders tests to",
+    0.213
+   ],
+   [
+    "determine the source of infection and starts appropriate",
+    0.184
+   ],
+   [
+    "treatment, including antibiotics. She documents the dose,",
+    0.0
+   ],
+   [
+    "duration, and purpose of antibiotics.",
+    0.091
+   ],
+   [
+    "Reassess patient management.",
+    0.0
+   ],
+   [
+    "Healthcare providers closely monitor George’s progress",
+    0.0
+   ],
+   [
+    "and adjust therapy as needed. When George improves,",
+    0.114
+   ],
+   [
+    "his providers transfer him to a rehabilitation facility to",
+    0.08
+   ],
+   [
+    "continue his recovery. The hospital care team discusses",
+    0.229
+   ],
+   [
+    "his treatment plan with the team at the new facility.",
+    0.159
+   ],
+   [
+    "SOURCE: CDC Vital Signs, August 2016.",
+    0.514
+   ],
+   [
+    "3",
+    0.0
+   ]
+  ],
+  "residual_ocr": [
+   "Is a man witn aiabetes. During",
+   "his check-up, George’s healthcare provider takes the",
+   "Opportunity to strengthen his disease care",
+   "(glucose control and skin care),",
+   "vaccines, and share information",
+   "indicate an infection is worsening or sepsis is",
+   "Ge",
+   "Educate patients and their families.",
+   "One month later, George has a cut on his foot that might",
+   "be infected. He his healthcare provider, who tells him",
+   "how to take",
+   "of the cut and signs of infection. Two days",
+   "later, his worse and he becomes short of breath, has",
+   "clammy skin, and is more tired than usual. He recognizes",
+   "are warsenina and it could be sepsis. He seeks",
+   "ALtne nospital, a provider recognizes the signs",
+   "and symptoms of sepsis. She immediately orders tests to",
+   "determine the source of infection and starts appropriate",
+   "treatment, including antibiotics. She documents the dose,",
+   "duration, and purpose of antibiotics.",
+   "patient",
+   "providers closely monitor progress",
+   "adjust therapy",
+   "needed. When George improves,",
+   "nis nraviders transie: nim to a rehabilitation to",
+   "his The hospital care team",
+   "treatment",
+   "with the team at the new",
+   "Z",
+   "*"
+  ]
+ },
+ {
+  "id": "cdc-vitalsigns-heart",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-century-of-serving",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-housing-costs-2025",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nws-extreme-heat-planning-timeline",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "usgs-doi-infographic",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "epa-sensors-thresholds-table",
+  "category": "table",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 33,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 33,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 33
+  },
+  "ssim": 0.7455,
+  "gt_chars": 783,
+  "text_editable": 0.9962,
+  "text_baked": 0.0128,
+  "ghost_text": 0.0102,
+  "lines": [
+   [
+    "Regulatory smoke exposure thresholds",
+    1.0
+   ],
+   [
+    "State",
+    1.0
+   ],
+   [
+    "Threshold Value",
+    1.0
+   ],
+   [
+    "(or PM 2.5 concentration)",
+    1.0
+   ],
+   [
+    "Action",
+    1.0
+   ],
+   [
+    "CA",
+    1.0
+   ],
+   [
+    "AQI ≥ 150 (150.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use",
+    1.0
+   ],
+   [
+    "AQI ≥ 500 (500.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "AQI ≥ 101 (35.5 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Develop training and communication program",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use",
+    1.0
+   ],
+   [
+    "AQI ≥ 201 (150.5 µg/m 3 )",
+    0.947
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "AQI ≥ 501 (500.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "• Implement respiratory protection program",
+    1.0
+   ],
+   [
+    "20.5 µg/m 3",
+    1.0
+   ],
+   [
+    "• Develop information and hazard communication plan",
+    1.0
+   ],
+   [
+    "• Encourage use of exposure controls",
+    1.0
+   ],
+   [
+    "55.5 µg/m 3",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use at no cost",
+    1.0
+   ],
+   [
+    "OR",
+    1.0
+   ],
+   [
+    "WA",
+    0.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "Engineering controls",
+    1.0
+   ],
+   [
+    "• work in buildings or",
+    1.0
+   ],
+   [
+    "vehicles with filtered",
+    1.0
+   ],
+   [
+    "air",
+    1.0
+   ],
+   [
+    "Administrative controls",
+    1.0
+   ],
+   [
+    "• relocate work",
+    1.0
+   ],
+   [
+    "• change schedule or",
+    1.0
+   ],
+   [
+    "intensity",
+    1.0
+   ],
+   [
+    "• increase breaks",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "EPA",
+   "Environmenta! Protection",
+   "States",
+   "Agency",
+   "CA",
+   "WA"
+  ]
+ },
+ {
+  "id": "nasa-ejdsi-feature-priority-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-burstcube-lessons-table-dark",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-mer-ldv-miles-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nchs-db510-data-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "arxiv-2612-28351-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-fuel-share-by-region",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-electricity-generation-change",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-disability-across-us",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nchs-db520-bar-chart",
+  "category": "chart",
+  "status": "not run",
+  "error": "[useSlideAnalysis] Error: PipelineError: Your GPU disconnected while running OCR. This usually happens when a graphics driver hits a memory or timeout limit. Chrome can keep graphics switched off for a few minutes afterwards, so close every Chrome window, reopen Chrome, and try again. Visit /guide/o"
+ },
+ {
+  "id": "nasa-asrs-reporter-pie",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-digital-budget-p2",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-digital-budget-p4",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-soumu-wp-p13",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-soumu-wp-p7",
+  "category": "non-english",
+  "status": "not run",
+  "error": "[useSlideAnalysis] Error: PipelineError: OCR detection stalled on WEBGPU after 900s. Your device may be too slow for this slide. Try a smaller image, fewer slides at once, or enable hardware acceleration in your browser."
+ },
+ {
+  "id": "ja-meti-shinkijiku-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-meti-shinkijiku-p8",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "zht-ey-2026jan-p12",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 17,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 17,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 17
+  },
+  "ssim": 0.7927,
+  "gt_chars": 167,
+  "text_editable": 0.988,
+  "text_baked": 0.012,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "跨國勞動力精進方案",
+    1.0
+   ],
+   [
+    "製造業加薪本國勞工 增加移工名額",
+    1.0
+   ],
+   [
+    "為本地勞工加薪",
+    1.0
+   ],
+   [
+    "2,000 元",
+    1.0
+   ],
+   [
+    "增聘1名移工",
+    1.0
+   ],
+   [
+    "開放旅宿業及商港碼頭業",
+    1.0
+   ],
+   [
+    "引進外國技術人力",
+    1.0
+   ],
+   [
+    "雇主得聘僱外國人技術",
+    1.0
+   ],
+   [
+    "人力且直接從海外引進",
+    1.0
+   ],
+   [
+    "放寬外國技術人力留用上限",
+    1.0
+   ],
+   [
+    "核配比率上限",
+    1.0
+   ],
+   [
+    "由25％放寬至 100%",
+    1.0
+   ],
+   [
+    "強化政府角色及效能",
+    1.0
+   ],
+   [
+    "設立「跨國勞動力延攬中",
+    1.0
+   ],
+   [
+    "心」,強化直接招募流程",
+    1.0
+   ],
+   [
+    "惟115年度預算未審議通過，",
+    1.0
+   ],
+   [
+    "將影響設立延攬中心",
+    1.0
+   ],
+   [
+    "12",
+    0.0
+   ]
+  ],
+  "residual_ocr": [
+   "if",
+   "il",
+   "il",
+   "au",
+   "[圖",
+   "1",
+   "NS",
+   "12"
+  ]
+ },
+ {
+  "id": "zht-ey-2026jan-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "zh-zenodo-geoint-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "fr-zenodo-bso-p13",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "de-zenodo-hefdi-opendata-p8",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "es-zenodo-fundamentos-gdi-p22",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ko-zenodo-openalex-p5",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 25,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 25,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 25
+  },
+  "ssim": 0.8798,
+  "gt_chars": 472,
+  "text_editable": 0.623,
+  "text_baked": 0.2754,
+  "ghost_text": 0.0085,
+  "lines": [
+   [
+    "Bibliometric 데이터 소스",
+    0.828
+   ],
+   [
+    ">> 과학계량분석에 사용되는 주요 데이터 소스",
+    0.0
+   ],
+   [
+    "<데이터 소스 주요 특성 비교>",
+    0.0
+   ],
+   [
+    "Feature",
+    1.0
+   ],
+   [
+    "Web of Science",
+    1.0
+   ],
+   [
+    "Scopus",
+    1.0
+   ],
+   [
+    "OpenAlex",
+    1.0
+   ],
+   [
+    "제공자",
+    0.0
+   ],
+   [
+    "Clarivate Analytics",
+    1.0
+   ],
+   [
+    "Elsevier",
+    1.0
+   ],
+   [
+    "OurResearch",
+    1.0
+   ],
+   [
+    "색인",
+    0.0
+   ],
+   [
+    "선택성",
+    0.0
+   ],
+   [
+    "(Journal Impact Factor 기반)",
+    0.913
+   ],
+   [
+    "선택성 + 포괄성",
+    0.0
+   ],
+   [
+    "포괄성, 다양성, 투명성",
+    0.0
+   ],
+   [
+    "데이터 범위",
+    0.0
+   ],
+   [
+    "문헌 약 9천만 건",
+    0.0
+   ],
+   [
+    "21,000여 종 핵심 저널(SCI)",
+    0.353
+   ],
+   [
+    "문헌 약 9천 4백만 건",
+    0.0
+   ],
+   [
+    "27,000여 종 핵심 저널",
+    0.5
+   ],
+   [
+    "저자 및 기관 필드",
+    0.0
+   ],
+   [
+    "✓ Researcher ID",
+    1.0
+   ],
+   [
+    "✓ preferred_organization_id",
+    1.0
+   ],
+   [
+    "✓ Author ID",
+    1.0
+   ],
+   [
+    "✓ Affiliation ID",
+    1.0
+   ],
+   [
+    "✓ Authors",
+    1.0
+   ],
+   [
+    "✓ Institutions",
+    1.0
+   ],
+   [
+    "분류 체계",
+    0.0
+   ],
+   [
+    "WoS Subject Category",
+    1.0
+   ],
+   [
+    "(저널 분류 기반),",
+    0.0
+   ],
+   [
+    "Citation Topics(인용 기반)",
+    0.8
+   ],
+   [
+    "All Science Journal Codes",
+    1.0
+   ],
+   [
+    "(저널 분류 기반)",
+    0.0
+   ],
+   [
+    "Topics",
+    1.0
+   ],
+   [
+    "(인용 기반)",
+    0.0
+   ],
+   [
+    "문헌(works) 약 2억 7천만 건",
+    0.0
+   ],
+   [
+    "다양한 소스 취합",
+    0.0
+   ],
+   [
+    "(Crossref, DOAJ, ROR, ORCID,",
+    1.0
+   ],
+   [
+    "Unpaywell, PubMed, ISSN, arXiv 등)",
+    0.483
+   ],
+   [
+    "5",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "소스",
+   "량부선",
+   ">>과학계",
+   "에사용되는주요데이터소스",
+   "e",
+   "과학계량",
+   "분석연",
+   "aT",
+   "구에서",
+   "저토",
+   "로사용되어왔",
+   "더",
+   "언요데이터소스",
+   "OHO",
+   "오픈데이터,2",
+   "프프래포",
+   "개방협력을추구하는",
+   "전체데이터베이스스샷(매월말)형태로무료다운로드",
+   "소스29EM",
+   "<데이터",
+   "비교>",
+   "제공자",
+   "색인",
+   "선택성",
+   "선택성+포괄성포괄성,다양성,투명성",
+   "문헌약9천만건",
+   "co",
+   "무허야",
+   "9천4백만건",
+   "데이터범위",
+   "다양한소스취합",
+   "저자및기관필드",
+   "AuthorID",
+   "류제계",
+   "(저널분류기반),",
+   "(저널분류기반)",
+   "(인용기반)",
+   "Ki",
+   "tologyInformation"
+  ]
+ },
+ {
+  "id": "en-zenodo-repo-qm-p7",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-metadata-mess-p16",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-wind-risk-p9",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-cmip6-survey-p15",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-srdsn-rdm-p6",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-title-illus",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 4,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 4,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 4
+  },
+  "ssim": 0.8028,
+  "gt_chars": 81,
+  "text_editable": 0.9506,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "The Future of",
+    1.0
+   ],
+   [
+    "Urban Farming",
+    1.0
+   ],
+   [
+    "How vertical farms will feed 9 billion people",
+    0.895
+   ],
+   [
+    "Green Cities Forum 2026",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   ">",
+   "»",
+   "*4",
+   "4",
+   "Me",
+   "=",
+   "ay",
+   "\"",
+   "| j",
+   "a",
+   "id",
+   "&",
+   "hy"
+  ]
+ },
+ {
+  "id": "ai-en-cards-icons",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 10,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 10,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 10
+  },
+  "ssim": 0.8708,
+  "gt_chars": 170,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Three Pillars of Customer Retention",
+    1.0
+   ],
+   [
+    "1) Onboarding",
+    1.0
+   ],
+   [
+    "Guide users to their first",
+    1.0
+   ],
+   [
+    "win within 5 minutes.",
+    1.0
+   ],
+   [
+    "2) Engagement",
+    1.0
+   ],
+   [
+    "Weekly nudges tied to",
+    1.0
+   ],
+   [
+    "real product usage.",
+    1.0
+   ],
+   [
+    "3) Support",
+    1.0
+   ],
+   [
+    "Answer every ticket in",
+    1.0
+   ],
+   [
+    "under 2 hours.",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ai-en-table",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 19,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 19,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 19
+  },
+  "ssim": 0.8669,
+  "gt_chars": 128,
+  "text_editable": 0.9219,
+  "text_baked": 0.0781,
+  "ghost_text": 0.0156,
+  "lines": [
+   [
+    "Plan Comparison",
+    1.0
+   ],
+   [
+    "Feature",
+    1.0
+   ],
+   [
+    "Basic",
+    1.0
+   ],
+   [
+    "Pro",
+    1.0
+   ],
+   [
+    "Enterprise",
+    1.0
+   ],
+   [
+    "Users",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "Unlimited",
+    1.0
+   ],
+   [
+    "Storage",
+    1.0
+   ],
+   [
+    "10 GB",
+    1.0
+   ],
+   [
+    "1 TB",
+    0.333
+   ],
+   [
+    "Custom",
+    1.0
+   ],
+   [
+    "API access",
+    1.0
+   ],
+   [
+    "No",
+    1.0
+   ],
+   [
+    "Yes",
+    1.0
+   ],
+   [
+    "Yes",
+    1.0
+   ],
+   [
+    "SSO",
+    0.0
+   ],
+   [
+    "No",
+    1.0
+   ],
+   [
+    "No",
+    1.0
+   ],
+   [
+    "Yes",
+    1.0
+   ],
+   [
+    "Price / month",
+    1.0
+   ],
+   [
+    "$9",
+    0.0
+   ],
+   [
+    "$29",
+    0.0
+   ],
+   [
+    "Contact us",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "10",
+   "1TB",
+   "$9",
+   "$29"
+  ]
+ },
+ {
+  "id": "ai-en-bar-chart",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 7,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 7,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 7
+  },
+  "ssim": 0.8786,
+  "gt_chars": 134,
+  "text_editable": 0.8582,
+  "text_baked": 0.1567,
+  "ghost_text": 0.0149,
+  "lines": [
+   [
+    "Revenue by Region, 2026 (USD millions)",
+    1.0
+   ],
+   [
+    "50",
+    0.0
+   ],
+   [
+    "40",
+    0.0
+   ],
+   [
+    "30",
+    0.0
+   ],
+   [
+    "20",
+    1.0
+   ],
+   [
+    "10",
+    0.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "42",
+    0.0
+   ],
+   [
+    "31",
+    0.0
+   ],
+   [
+    "27",
+    0.0
+   ],
+   [
+    "12",
+    0.0
+   ],
+   [
+    "8",
+    1.0
+   ],
+   [
+    "North America",
+    1.0
+   ],
+   [
+    "Europe",
+    1.0
+   ],
+   [
+    "Asia Pacific",
+    1.0
+   ],
+   [
+    "Latin America",
+    1.0
+   ],
+   [
+    "Middle East",
+    1.0
+   ],
+   [
+    "Asia Pacific",
+    1.0
+   ],
+   [
+    "grew fastest:",
+    1.0
+   ],
+   [
+    "+38% YoY",
+    0.571
+   ]
+  ],
+  "residual_ocr": [
+   "50",
+   "42",
+   "40",
+   "31",
+   "30",
+   "27",
+   "20",
+   "12",
+   "10",
+   "YoY"
+  ]
+ },
+ {
+  "id": "ai-en-line-chart",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 20,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 20,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 20
+  },
+  "ssim": 0.7837,
+  "gt_chars": 218,
+  "text_editable": 0.8578,
+  "text_baked": 0.156,
+  "ghost_text": 0.0138,
+  "lines": [
+   [
+    "Monthly Active Users",
+    1.0
+   ],
+   [
+    "Mobile",
+    1.0
+   ],
+   [
+    "Web",
+    1.0
+   ],
+   [
+    "450k",
+    1.0
+   ],
+   [
+    "400k",
+    1.0
+   ],
+   [
+    "350k",
+    1.0
+   ],
+   [
+    "300k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "200k",
+    1.0
+   ],
+   [
+    "150k",
+    1.0
+   ],
+   [
+    "100k",
+    1.0
+   ],
+   [
+    "50k",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "Active Users",
+    1.0
+   ],
+   [
+    "Jan",
+    0.0
+   ],
+   [
+    "Feb",
+    0.0
+   ],
+   [
+    "Mar",
+    1.0
+   ],
+   [
+    "Apr",
+    0.0
+   ],
+   [
+    "May",
+    1.0
+   ],
+   [
+    "Jun",
+    1.0
+   ],
+   [
+    "Jul",
+    0.0
+   ],
+   [
+    "Aug",
+    0.0
+   ],
+   [
+    "Sep",
+    0.0
+   ],
+   [
+    "Oct",
+    0.0
+   ],
+   [
+    "Nov",
+    0.0
+   ],
+   [
+    "Dec",
+    0.0
+   ],
+   [
+    "205k",
+    1.0
+   ],
+   [
+    "205k",
+    1.0
+   ],
+   [
+    "210k",
+    1.0
+   ],
+   [
+    "215k",
+    1.0
+   ],
+   [
+    "225k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "315k",
+    1.0
+   ],
+   [
+    "240k",
+    1.0
+   ],
+   [
+    "345k",
+    0.0
+   ],
+   [
+    "245k",
+    1.0
+   ],
+   [
+    "365k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "390k",
+    1.0
+   ],
+   [
+    "255k",
+    1.0
+   ],
+   [
+    "410k",
+    1.0
+   ],
+   [
+    "260k",
+    1.0
+   ],
+   [
+    "120k",
+    1.0
+   ],
+   [
+    "140k",
+    1.0
+   ],
+   [
+    "160k",
+    1.0
+   ],
+   [
+    "185k",
+    1.0
+   ],
+   [
+    "Mobile overtook web in June.",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "345k",
+   "50k",
+   "Jan",
+   "Feb",
+   "Apr",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ]
+ },
+ {
+  "id": "ai-en-infographic",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 8,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 8,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 8
+  },
+  "ssim": 0.8295,
+  "gt_chars": 260,
+  "text_editable": 0.4705,
+  "text_baked": 0.4077,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Where Our Water Goes",
+    1.0
+   ],
+   [
+    "Industry 19%",
+    0.818
+   ],
+   [
+    "Water used in manufacturing, energy",
+    0.355
+   ],
+   [
+    "production, and industrial processes.",
+    0.088
+   ],
+   [
+    "19%",
+    0.0
+   ],
+   [
+    "4,000 km3",
+    0.875
+   ],
+   [
+    "per year",
+    1.0
+   ],
+   [
+    "11%",
+    0.0
+   ],
+   [
+    "70%",
+    0.0
+   ],
+   [
+    "Households 11%",
+    0.923
+   ],
+   [
+    "Water used in homes for",
+    1.0
+   ],
+   [
+    "drinking, cooking, cleaning,",
+    0.0
+   ],
+   [
+    "and sanitation.",
+    0.88
+   ],
+   [
+    "Agriculture 70%",
+    0.929
+   ],
+   [
+    "Water used to grow crops,",
+    0.429
+   ],
+   [
+    "raise livestock, and",
+    0.167
+   ],
+   [
+    "support irrigation.",
+    0.0
+   ]
+  ],
+  "residual_ocr": [
+   "\\",
+   "19%",
+   "Water used in manufacturing, energy",
+   "and industrial",
+   "a",
+   "11%",
+   "0%",
+   ") Water used to grow crops,",
+   "/ livestock, and",
+   "support irrigation.",
+   "»"
+  ]
+ },
+ {
+  "id": "ai-en-sketch",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 9,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 9,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 9
+  },
+  "ssim": 0.7459,
+  "gt_chars": 83,
+  "text_editable": 0.8916,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "How a Request Travels",
+    1.0
+   ],
+   [
+    "cache hit?",
+    1.0
+   ],
+   [
+    "TLS",
+    0.0
+   ],
+   [
+    "pool of 8",
+    1.0
+   ],
+   [
+    "pool of 8",
+    1.0
+   ],
+   [
+    "Browser",
+    1.0
+   ],
+   [
+    "CDN",
+    0.0
+   ],
+   [
+    "Load",
+    1.0
+   ],
+   [
+    "Balancer",
+    1.0
+   ],
+   [
+    "App",
+    0.0
+   ],
+   [
+    "Server",
+    1.0
+   ],
+   [
+    "Database",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ai-zh-cards",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 13,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 13,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 13
+  },
+  "ssim": 0.8685,
+  "gt_chars": 73,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "数字化转型的四个关键",
+    1.0
+   ],
+   [
+    "数据治理",
+    1.0
+   ],
+   [
+    "统一口径，",
+    1.0
+   ],
+   [
+    "建立指标中心；",
+    1.0
+   ],
+   [
+    "流程再造",
+    1.0
+   ],
+   [
+    "线上审批，",
+    1.0
+   ],
+   [
+    "减少重复录入；",
+    1.0
+   ],
+   [
+    "人才培养",
+    1.0
+   ],
+   [
+    "每季度开展",
+    1.0
+   ],
+   [
+    "数字技能培训；",
+    1.0
+   ],
+   [
+    "技术平台",
+    1.0
+   ],
+   [
+    "云原生架构，",
+    1.0
+   ],
+   [
+    "按需扩展。",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "-98"
+  ]
+ },
+ {
+  "id": "ai-zh-table",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 12,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 12,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 12
+  },
+  "ssim": 0.8576,
+  "gt_chars": 86,
+  "text_editable": 0.7209,
+  "text_baked": 0.2791,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "各季度销售数据对比",
+    1.0
+   ],
+   [
+    "季度",
+    1.0
+   ],
+   [
+    "销售额（万元）",
+    1.0
+   ],
+   [
+    "同比增长",
+    1.0
+   ],
+   [
+    "新增客户",
+    1.0
+   ],
+   [
+    "第一季度",
+    1.0
+   ],
+   [
+    "1,280",
+    1.0
+   ],
+   [
+    "12%",
+    0.0
+   ],
+   [
+    "356",
+    0.0
+   ],
+   [
+    "第二季度",
+    1.0
+   ],
+   [
+    "1,460",
+    1.0
+   ],
+   [
+    "15%",
+    0.0
+   ],
+   [
+    "402",
+    0.0
+   ],
+   [
+    "第三季度",
+    1.0
+   ],
+   [
+    "1,720",
+    1.0
+   ],
+   [
+    "18%",
+    0.0
+   ],
+   [
+    "488",
+    0.0
+   ],
+   [
+    "第四季度",
+    1.0
+   ],
+   [
+    "2,050",
+    1.0
+   ],
+   [
+    "21%",
+    0.0
+   ],
+   [
+    "563",
+    0.0
+   ]
+  ],
+  "residual_ocr": [
+   "12%",
+   "356",
+   "15%",
+   "402",
+   "18%",
+   "488",
+   "21%",
+   "563"
+  ]
+ },
+ {
+  "id": "ai-zh-chart",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 11,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 11,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 11
+  },
+  "ssim": 0.8677,
+  "gt_chars": 131,
+  "text_editable": 0.9084,
+  "text_baked": 0.0229,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "用户年龄分布",
+    1.0
+   ],
+   [
+    "16%",
+    0.0
+   ],
+   [
+    "38%",
+    0.0
+   ],
+   [
+    "22%",
+    0.0
+   ],
+   [
+    "24%",
+    0.0
+   ],
+   [
+    "18-24岁",
+    1.0
+   ],
+   [
+    "35-44岁",
+    1.0
+   ],
+   [
+    "25-34岁",
+    1.0
+   ],
+   [
+    "45岁以上",
+    1.0
+   ],
+   [
+    "核心用户集中在25-34岁",
+    1.0
+   ],
+   [
+    "该年龄段用户占比最高，是平台核心用户群。",
+    1.0
+   ],
+   [
+    "年轻用户占比逐年提升",
+    1.0
+   ],
+   [
+    "年轻用户规模持续增长，占比逐年上升。",
+    1.0
+   ],
+   [
+    "45岁以上用户付费意愿最高",
+    1.0
+   ],
+   [
+    "尽管占比相对较低，但付费转化和意愿最强。",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "eee",
+   "38%",
+   "we",
+   "eee"
+  ]
+ }
+]

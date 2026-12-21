@@ -1,0 +1,25 @@
+Plan Comparison
+Feature
+Basic
+Pro
+Enterprise
+Users
+1
+10
+Unlimited
+Storage
+10 GB
+1 TB
+Custom
+API access
+No
+Yes
+Yes
+SSO
+No
+No
+Yes
+Price / month
+$9
+$29
+Contact us

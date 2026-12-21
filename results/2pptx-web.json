@@ -1,0 +1,2901 @@
+[
+ {
+  "id": "nasa-burstcube-title",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 18,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8119,
+  "gt_chars": 488,
+  "text_editable": 0.9939,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "BurstCube",
+    1.0
+   ],
+   [
+    "Mission Systems",
+    1.0
+   ],
+   [
+    "How to Train Your CubeSat",
+    1.0
+   ],
+   [
+    "Sean Semper, PhD*",
+    1.0
+   ],
+   [
+    "Katherine Fowee Gasaway, PhD",
+    1.0
+   ],
+   [
+    "Robert Moss",
+    1.0
+   ],
+   [
+    "Avionics, Navigation & Communications Electronics Branch",
+    1.0
+   ],
+   [
+    "NASA Goddard Space Flight Center",
+    1.0
+   ],
+   [
+    "*sean.r.semper@nasa.gov",
+    1.0
+   ],
+   [
+    "Artificial Intelligence (AI) Usage Disclosure",
+    0.927
+   ],
+   [
+    "This presentation was created with assistance from",
+    1.0
+   ],
+   [
+    "MS Copilot Version 2.20260815.50.0 for text editing",
+    1.0
+   ],
+   [
+    "and revisions (slides 1 – 5). The content has been",
+    1.0
+   ],
+   [
+    "reviewed and edited by Sean Semper.",
+    1.0
+   ],
+   [
+    "Achieving cost-effective missions requires",
+    1.0
+   ],
+   [
+    "simplifying systems and preserving “test-as-you-fly”",
+    1.0
+   ],
+   [
+    "SSC26-FT-43",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "G",
+   "4",
+   "WY",
+   "WY"
+  ]
+ },
+ {
+  "id": "nasa-ames-artemis2-photo",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-prognostics-process-diagram",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-fortran-generics-code",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-aist-venn-diagram",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-artemis2-science-orgchart",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-msr-ees-workflow",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "epa-sensors-monitor-types",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-asrs-principles",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 23,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.7976,
+  "gt_chars": 553,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "ASRS Principles",
+    1.0
+   ],
+   [
+    "1. VOLUNTARY",
+    1.0
+   ],
+   [
+    "When aviation personnel voluntarily submit reports",
+    1.0
+   ],
+   [
+    "the resulting data are more detailed and descriptive",
+    1.0
+   ],
+   [
+    "2. CONFIDENTIAL",
+    1.0
+   ],
+   [
+    "Protection of identity is provided by regulations and",
+    1.0
+   ],
+   [
+    "by NASA ‘s de-identification of persons, companies,",
+    1.0
+   ],
+   [
+    "and other identifying information",
+    1.0
+   ],
+   [
+    "3. NON-PUNITIVE",
+    1.0
+   ],
+   [
+    "FAA will not use, nor will NASA provide, any",
+    1.0
+   ],
+   [
+    "qualifying report submitted to ASRS (or information",
+    1.0
+   ],
+   [
+    "derived therein) for use in disciplinary or other",
+    1.0
+   ],
+   [
+    "adverse action. (14 CFR 91.25 & AC 00-46F)",
+    1.0
+   ],
+   [
+    "Reporting Incentives",
+    1.0
+   ],
+   [
+    "VOLUNTARY",
+    1.0
+   ],
+   [
+    "CONFIDENTIAL",
+    1.0
+   ],
+   [
+    "NON-PUNITIVE",
+    1.0
+   ],
+   [
+    "4. INDEPENDENT",
+    1.0
+   ],
+   [
+    "NASA serves as the independent third-party;",
+    1.0
+   ],
+   [
+    "separate from employer and regulator",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-msr-pac-science-bullets",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-vonbraun-1969-funding-chart",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-vonbraun-1969-milestones",
+  "category": "scanned",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 47,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8854,
+  "gt_chars": 336,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "MAJOR SCHEDULE MILESTONES",
+    1.0
+   ],
+   [
+    "1982 MANNED MARS LANDING",
+    1.0
+   ],
+   [
+    "69",
+    1.0
+   ],
+   [
+    "70",
+    1.0
+   ],
+   [
+    "71",
+    1.0
+   ],
+   [
+    "72",
+    1.0
+   ],
+   [
+    "73",
+    1.0
+   ],
+   [
+    "74",
+    1.0
+   ],
+   [
+    "75",
+    1.0
+   ],
+   [
+    "76",
+    1.0
+   ],
+   [
+    "77",
+    1.0
+   ],
+   [
+    "78",
+    1.0
+   ],
+   [
+    "79",
+    1.0
+   ],
+   [
+    "80",
+    1.0
+   ],
+   [
+    "81",
+    1.0
+   ],
+   [
+    "82",
+    1.0
+   ],
+   [
+    "83",
+    1.0
+   ],
+   [
+    "84",
+    1.0
+   ],
+   [
+    "NERVA ENGINE",
+    1.0
+   ],
+   [
+    "STAGE",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "1st FLIGHT",
+    1.0
+   ],
+   [
+    "NUCLEAR SHUTTLE",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "1st FLIGHT",
+    1.0
+   ],
+   [
+    "SPACE SHUTTLE",
+    1.0
+   ],
+   [
+    "SPACE",
+    1.0
+   ],
+   [
+    "PLANETARY",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "STATION",
+    1.0
+   ],
+   [
+    "PROTOTYPE",
+    1.0
+   ],
+   [
+    "MISSION MODULE",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "1st FLIGHT",
+    1.0
+   ],
+   [
+    "MARS EXCURSION MODULE",
+    1.0
+   ],
+   [
+    "GO-AHEAD",
+    1.0
+   ],
+   [
+    "1st FLIGHT",
+    1.0
+   ],
+   [
+    "SAMPLE RETURN PROBE",
+    1.0
+   ],
+   [
+    "MISSION",
+    1.0
+   ],
+   [
+    "DEPARTURE",
+    1.0
+   ],
+   [
+    "* FIRST DECISION THAT IS",
+    1.0
+   ],
+   [
+    "MARS PECULIAR",
+    1.0
+   ],
+   [
+    "MSFC-69-PD-SA 181",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "scan-csti-1988-budget-table",
+  "category": "scanned",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 52,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8452,
+  "gt_chars": 360,
+  "text_editable": 0.9944,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "CSTI PROGRAM BUDGET",
+    1.0
+   ],
+   [
+    "OAST",
+    1.0
+   ],
+   [
+    "CSTI",
+    1.0
+   ],
+   [
+    "PLANNED",
+    1.0
+   ],
+   [
+    "ELEMENTS",
+    1.0
+   ],
+   [
+    "FY 88",
+    1.0
+   ],
+   [
+    "FY89",
+    1.0
+   ],
+   [
+    "FY 90-94",
+    1.0
+   ],
+   [
+    "ROBOTICS",
+    1.0
+   ],
+   [
+    "13.0",
+    1.0
+   ],
+   [
+    "13.8",
+    1.0
+   ],
+   [
+    "80",
+    1.0
+   ],
+   [
+    "AUTONOMOUS SYSTEMS",
+    1.0
+   ],
+   [
+    "12.1",
+    1.0
+   ],
+   [
+    "12.1",
+    1.0
+   ],
+   [
+    "70",
+    1.0
+   ],
+   [
+    "EARTH-TO-ORBIT",
+    1.0
+   ],
+   [
+    "15.8",
+    1.0
+   ],
+   [
+    "29.1",
+    1.0
+   ],
+   [
+    "160",
+    1.0
+   ],
+   [
+    "BOOSTER TECHNOLOGY",
+    1.0
+   ],
+   [
+    "8.0",
+    1.0
+   ],
+   [
+    "9.0",
+    1.0
+   ],
+   [
+    "20",
+    1.0
+   ],
+   [
+    "AEROASSIST FLIGHT EXP.",
+    1.0
+   ],
+   [
+    "15.0",
+    1.0
+   ],
+   [
+    "13.3",
+    1.0
+   ],
+   [
+    "150",
+    1.0
+   ],
+   [
+    "SCIENCE SENSOR TECHNOLOGY",
+    1.0
+   ],
+   [
+    "7.8",
+    1.0
+   ],
+   [
+    "7.8",
+    1.0
+   ],
+   [
+    "40",
+    1.0
+   ],
+   [
+    "DATA: HIGH RATE/CAPACITY",
+    1.0
+   ],
+   [
+    "8.7",
+    1.0
+   ],
+   [
+    "8.1",
+    1.0
+   ],
+   [
+    "30",
+    1.0
+   ],
+   [
+    "CONTROL OF FLEX. STRUCTURES",
+    1.0
+   ],
+   [
+    "17.1",
+    1.0
+   ],
+   [
+    "15.7",
+    1.0
+   ],
+   [
+    "100",
+    1.0
+   ],
+   [
+    "PRECISION SEG. REFLECTORS",
+    1.0
+   ],
+   [
+    "4.9",
+    1.0
+   ],
+   [
+    "4.9",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "HIGH CAPACITY POWER",
+    1.0
+   ],
+   [
+    "12.8",
+    1.0
+   ],
+   [
+    "11.1",
+    1.0
+   ],
+   [
+    "40",
+    1.0
+   ],
+   [
+    "PROGRAM TOTALS",
+    1.0
+   ],
+   [
+    "115.2",
+    1.0
+   ],
+   [
+    "121.8",
+    1.0
+   ],
+   [
+    "700",
+    1.0
+   ],
+   [
+    "49",
+    0.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "scan-ames-unstructured-viewgraph",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-ssotf-1987-rotated-diagram",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-naca-x4-typed-table",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "cdc-vitalsigns-sepsis",
+  "category": "infographic",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 32,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8277,
+  "gt_chars": 1233,
+  "text_editable": 0.9984,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Prevent sepsis and improve early recognition.",
+    1.0
+   ],
+   [
+    "Improve health conditions.",
+    1.0
+   ],
+   [
+    "George is a 72-year-old man with diabetes. During",
+    1.0
+   ],
+   [
+    "his check-up, George’s healthcare provider takes the",
+    0.978
+   ],
+   [
+    "opportunity to strengthen his chronic disease care",
+    1.0
+   ],
+   [
+    "(glucose control and skin care), provide recommended",
+    1.0
+   ],
+   [
+    "vaccines, and share information about symptoms that",
+    1.0
+   ],
+   [
+    "indicate an infection is worsening or sepsis is developing.",
+    1.0
+   ],
+   [
+    "Educate patients and their families.",
+    1.0
+   ],
+   [
+    "One month later, George has a cut on his foot that might",
+    1.0
+   ],
+   [
+    "be infected. He calls his healthcare provider, who tells him",
+    1.0
+   ],
+   [
+    "how to take care of the cut and signs of infection. Two days",
+    1.0
+   ],
+   [
+    "later, his foot is worse and he becomes short of breath, has",
+    1.0
+   ],
+   [
+    "clammy skin, and is more tired than usual. He recognizes",
+    1.0
+   ],
+   [
+    "symptoms are worsening and it could be sepsis. He seeks",
+    1.0
+   ],
+   [
+    "medical attention immediately.",
+    1.0
+   ],
+   [
+    "Sepsis?",
+    1.0
+   ],
+   [
+    "Think sepsis. Act fast.",
+    1.0
+   ],
+   [
+    "At the hospital, a healthcare provider recognizes the signs",
+    1.0
+   ],
+   [
+    "and symptoms of sepsis. She immediately orders tests to",
+    1.0
+   ],
+   [
+    "determine the source of infection and starts appropriate",
+    1.0
+   ],
+   [
+    "treatment, including antibiotics. She documents the dose,",
+    1.0
+   ],
+   [
+    "duration, and purpose of antibiotics.",
+    1.0
+   ],
+   [
+    "Reassess patient management.",
+    1.0
+   ],
+   [
+    "Healthcare providers closely monitor George’s progress",
+    0.98
+   ],
+   [
+    "and adjust therapy as needed. When George improves,",
+    1.0
+   ],
+   [
+    "his providers transfer him to a rehabilitation facility to",
+    1.0
+   ],
+   [
+    "continue his recovery. The hospital care team discusses",
+    1.0
+   ],
+   [
+    "his treatment plan with the team at the new facility.",
+    1.0
+   ],
+   [
+    "SOURCE: CDC Vital Signs, August 2016.",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "cdc-vitalsigns-heart",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-century-of-serving",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-housing-costs-2025",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nws-extreme-heat-planning-timeline",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "usgs-doi-infographic",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "epa-sensors-thresholds-table",
+  "category": "table",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 42,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8275,
+  "gt_chars": 783,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Regulatory smoke exposure thresholds",
+    1.0
+   ],
+   [
+    "State",
+    1.0
+   ],
+   [
+    "Threshold Value",
+    1.0
+   ],
+   [
+    "(or PM 2.5 concentration)",
+    1.0
+   ],
+   [
+    "Action",
+    1.0
+   ],
+   [
+    "CA",
+    1.0
+   ],
+   [
+    "AQI ≥ 150 (150.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use",
+    1.0
+   ],
+   [
+    "AQI ≥ 500 (500.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "AQI ≥ 101 (35.5 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Develop training and communication program",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use",
+    1.0
+   ],
+   [
+    "AQI ≥ 201 (150.5 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "AQI ≥ 501 (500.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "• Implement respiratory protection program",
+    1.0
+   ],
+   [
+    "20.5 µg/m 3",
+    1.0
+   ],
+   [
+    "• Develop information and hazard communication plan",
+    1.0
+   ],
+   [
+    "• Encourage use of exposure controls",
+    1.0
+   ],
+   [
+    "55.5 µg/m 3",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use at no cost",
+    1.0
+   ],
+   [
+    "OR",
+    1.0
+   ],
+   [
+    "WA",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "Engineering controls",
+    1.0
+   ],
+   [
+    "• work in buildings or",
+    1.0
+   ],
+   [
+    "vehicles with filtered",
+    1.0
+   ],
+   [
+    "air",
+    1.0
+   ],
+   [
+    "Administrative controls",
+    1.0
+   ],
+   [
+    "• relocate work",
+    1.0
+   ],
+   [
+    "• change schedule or",
+    1.0
+   ],
+   [
+    "intensity",
+    1.0
+   ],
+   [
+    "• increase breaks",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-ejdsi-feature-priority-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-burstcube-lessons-table-dark",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-mer-ldv-miles-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nchs-db510-data-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "arxiv-2612-28351-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-fuel-share-by-region",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-electricity-generation-change",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-disability-across-us",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nchs-db520-bar-chart",
+  "category": "chart",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 35,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.9072,
+  "gt_chars": 1000,
+  "text_editable": 0.997,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "NCHS Data Brief ■ No. 520 ■ December 2024",
+    1.0
+   ],
+   [
+    "Receipt of family planning services in the past 12 months was highest",
+    1.0
+   ],
+   [
+    "among White, non-Hispanic (subsequently, White) females.",
+    1.0
+   ],
+   [
+    "In 2022–2023, a higher percentage of White females ages 15–49 received any family",
+    1.0
+   ],
+   [
+    "planning service in the past 12 months (39.7%) compared with Black non-Hispanic",
+    1.0
+   ],
+   [
+    "(subsequently, Black) (34.7%) and Hispanic (32.4%) females (Figure 3, Table 3).",
+    1.0
+   ],
+   [
+    "A higher percentage of White females (27.0%) received a birth control method or",
+    1.0
+   ],
+   [
+    "prescription compared with Black (21.0%) and Hispanic (20.3%) females.",
+    1.0
+   ],
+   [
+    "Figure 3. Percentage of females ages 15‒49 who received any family planning service or a",
+    0.986
+   ],
+   [
+    "birth control method or prescription from a medical care provider in the past 12 months, by",
+    1.0
+   ],
+   [
+    "race and Hispanic origin: United States, 2022‒2023",
+    0.977
+   ],
+   [
+    "Black, non-Hispanic",
+    1.0
+   ],
+   [
+    "Hispanic",
+    1.0
+   ],
+   [
+    "White, non-Hispanic",
+    1.0
+   ],
+   [
+    "50",
+    1.0
+   ],
+   [
+    "1 39.7",
+    1.0
+   ],
+   [
+    "40",
+    1.0
+   ],
+   [
+    "34.7",
+    1.0
+   ],
+   [
+    "32.4",
+    1.0
+   ],
+   [
+    "30",
+    1.0
+   ],
+   [
+    "Percent",
+    1.0
+   ],
+   [
+    "1 27.0",
+    1.0
+   ],
+   [
+    "21.0",
+    1.0
+   ],
+   [
+    "20",
+    1.0
+   ],
+   [
+    "20.3",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "Any family planning service",
+    1.0
+   ],
+   [
+    "Birth control method or prescription",
+    1.0
+   ],
+   [
+    "1 Significantly different from Black non-Hispanic and Hispanic females (p < 0.05).",
+    1.0
+   ],
+   [
+    "NOTE: People of Hispanic origin may be of any race.",
+    1.0
+   ],
+   [
+    "SOURCE: National Center for Health Statistics, National Survey of Family Growth, 2022‒2023.",
+    0.988
+   ],
+   [
+    "■ 3 ■",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-asrs-reporter-pie",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-digital-budget-p2",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-digital-budget-p4",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-soumu-wp-p13",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-soumu-wp-p7",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 115,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.756,
+  "gt_chars": 770,
+  "text_editable": 0.9961,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "個人におけるAI利用 ～AIがもたらす行動様式の変化～",
+    1.0
+   ],
+   [
+    "",
+    0.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "生成AIに対する感覚について、「生成AIはどのような存在か」を尋ねたところ、日本・米国・ドイツでは「機械・道具」と回答する割合が最も高く、",
+    1.0
+   ],
+   [
+    "中国では「秘書・アシスタント」と回答する割合が最も高い。次に高い回答割合としては、日本では「辞書・百科事典」が続く一方で、米国・中国",
+    0.985
+   ],
+   [
+    "では「友人」が、ドイツでは「カウンセラー」が続く。生成AIの利用率が高い3か国では、生成AIを「機械・道具」 「秘書・アシスタント」としてだけ",
+    1.0
+   ],
+   [
+    "でなく、「友人」 「カウンセラー」など感情を共有する相手として捉えている層が相当数存在することがうかがわれる。",
+    1.0
+   ],
+   [
+    "生成AIに対する感覚②（生成AIはどのような存在か）（国別）",
+    0.967
+   ],
+   [
+    "No.",
+    1.0
+   ],
+   [
+    "日本",
+    1.0
+   ],
+   [
+    "米国",
+    1.0
+   ],
+   [
+    "ドイツ",
+    1.0
+   ],
+   [
+    "中国",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "38.3",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "46.0",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "43.3",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "44.7",
+    1.0
+   ],
+   [
+    "2",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "28.9",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "25.3",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "41.0",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "39.9",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "21.4",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "24.5",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "28.8",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "38.1",
+    1.0
+   ],
+   [
+    "4",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "12.9",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "21.5",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "22.8",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "26.9",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "12.9",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "19.6",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "14.3",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "22.1",
+    1.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "10.9",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "16.0",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "14.1",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "21.2",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "10.9",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "11.5",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "12.7",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "20.7",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "10.6",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "12.5",
+    1.0
+   ],
+   [
+    "7",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "6.2",
+    1.0
+   ],
+   [
+    "9",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "5.3",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "4.0",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "9.0",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "11",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "2.8",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "6.6",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "7.2",
+    1.0
+   ],
+   [
+    "9.1",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "19.1",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "16.2",
+    1.0
+   ],
+   [
+    "6.1",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "6.6",
+    1.0
+   ],
+   [
+    "5.8",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "0.0",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ja-meti-shinkijiku-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-meti-shinkijiku-p8",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "zht-ey-2026jan-p12",
+  "category": "non-english",
+  "status": "not run",
+  "error": "not rerun: page re-cut after the run (logo removed) and the daily free limit was used up"
+ },
+ {
+  "id": "zht-ey-2026jan-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "zh-zenodo-geoint-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "fr-zenodo-bso-p13",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "de-zenodo-hefdi-opendata-p8",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "es-zenodo-fundamentos-gdi-p22",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ko-zenodo-openalex-p5",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 36,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.6754,
+  "gt_chars": 472,
+  "text_editable": 0.6548,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Bibliometric 데이터 소스",
+    0.828
+   ],
+   [
+    ">> 과학계량분석에 사용되는 주요 데이터 소스",
+    0.0
+   ],
+   [
+    "<데이터 소스 주요 특성 비교>",
+    0.0
+   ],
+   [
+    "Feature",
+    1.0
+   ],
+   [
+    "Web of Science",
+    1.0
+   ],
+   [
+    "Scopus",
+    1.0
+   ],
+   [
+    "OpenAlex",
+    1.0
+   ],
+   [
+    "제공자",
+    0.0
+   ],
+   [
+    "Clarivate Analytics",
+    1.0
+   ],
+   [
+    "Elsevier",
+    1.0
+   ],
+   [
+    "OurResearch",
+    1.0
+   ],
+   [
+    "색인",
+    0.0
+   ],
+   [
+    "선택성",
+    0.0
+   ],
+   [
+    "(Journal Impact Factor 기반)",
+    0.913
+   ],
+   [
+    "선택성 + 포괄성",
+    0.143
+   ],
+   [
+    "포괄성, 다양성, 투명성",
+    0.0
+   ],
+   [
+    "데이터 범위",
+    0.0
+   ],
+   [
+    "문헌 약 9천만 건",
+    0.0
+   ],
+   [
+    "21,000여 종 핵심 저널(SCI)",
+    0.353
+   ],
+   [
+    "문헌 약 9천 4백만 건",
+    0.0
+   ],
+   [
+    "27,000여 종 핵심 저널",
+    0.5
+   ],
+   [
+    "저자 및 기관 필드",
+    0.0
+   ],
+   [
+    "✓ Researcher ID",
+    1.0
+   ],
+   [
+    "✓ preferred_organization_id",
+    1.0
+   ],
+   [
+    "✓ Author ID",
+    1.0
+   ],
+   [
+    "✓ Affiliation ID",
+    1.0
+   ],
+   [
+    "✓ Authors",
+    1.0
+   ],
+   [
+    "✓ Institutions",
+    1.0
+   ],
+   [
+    "분류 체계",
+    0.0
+   ],
+   [
+    "WoS Subject Category",
+    1.0
+   ],
+   [
+    "(저널 분류 기반),",
+    0.0
+   ],
+   [
+    "Citation Topics(인용 기반)",
+    0.8
+   ],
+   [
+    "All Science Journal Codes",
+    1.0
+   ],
+   [
+    "(저널 분류 기반)",
+    0.0
+   ],
+   [
+    "Topics",
+    1.0
+   ],
+   [
+    "(인용 기반)",
+    0.0
+   ],
+   [
+    "문헌(works) 약 2억 7천만 건",
+    0.0
+   ],
+   [
+    "다양한 소스 취합",
+    0.0
+   ],
+   [
+    "(Crossref, DOAJ, ROR, ORCID,",
+    1.0
+   ],
+   [
+    "Unpaywell, PubMed, ISSN, arXiv 등)",
+    0.966
+   ],
+   [
+    "5",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "~"
+  ]
+ },
+ {
+  "id": "en-zenodo-repo-qm-p7",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-metadata-mess-p16",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-wind-risk-p9",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-cmip6-survey-p15",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-srdsn-rdm-p6",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-title-illus",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": "daily free limit reached (Not enough free files today); the runner first missed the dialog and timed out"
+ },
+ {
+  "id": "ai-en-cards-icons",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 10,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.896,
+  "gt_chars": 170,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Three Pillars of Customer Retention",
+    1.0
+   ],
+   [
+    "1) Onboarding",
+    1.0
+   ],
+   [
+    "Guide users to their first",
+    1.0
+   ],
+   [
+    "win within 5 minutes.",
+    1.0
+   ],
+   [
+    "2) Engagement",
+    1.0
+   ],
+   [
+    "Weekly nudges tied to",
+    1.0
+   ],
+   [
+    "real product usage.",
+    1.0
+   ],
+   [
+    "3) Support",
+    1.0
+   ],
+   [
+    "Answer every ticket in",
+    1.0
+   ],
+   [
+    "under 2 hours.",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ai-en-table",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 25,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.9038,
+  "gt_chars": 128,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Plan Comparison",
+    1.0
+   ],
+   [
+    "Feature",
+    1.0
+   ],
+   [
+    "Basic",
+    1.0
+   ],
+   [
+    "Pro",
+    1.0
+   ],
+   [
+    "Enterprise",
+    1.0
+   ],
+   [
+    "Users",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "Unlimited",
+    1.0
+   ],
+   [
+    "Storage",
+    1.0
+   ],
+   [
+    "10 GB",
+    1.0
+   ],
+   [
+    "1 TB",
+    1.0
+   ],
+   [
+    "Custom",
+    1.0
+   ],
+   [
+    "API access",
+    1.0
+   ],
+   [
+    "No",
+    1.0
+   ],
+   [
+    "Yes",
+    1.0
+   ],
+   [
+    "Yes",
+    1.0
+   ],
+   [
+    "SSO",
+    1.0
+   ],
+   [
+    "No",
+    1.0
+   ],
+   [
+    "No",
+    1.0
+   ],
+   [
+    "Yes",
+    1.0
+   ],
+   [
+    "Price / month",
+    1.0
+   ],
+   [
+    "$9",
+    1.0
+   ],
+   [
+    "$29",
+    1.0
+   ],
+   [
+    "Contact us",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ai-en-bar-chart",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 20,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8886,
+  "gt_chars": 134,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Revenue by Region, 2026 (USD millions)",
+    1.0
+   ],
+   [
+    "50",
+    1.0
+   ],
+   [
+    "40",
+    1.0
+   ],
+   [
+    "30",
+    1.0
+   ],
+   [
+    "20",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "42",
+    1.0
+   ],
+   [
+    "31",
+    1.0
+   ],
+   [
+    "27",
+    1.0
+   ],
+   [
+    "12",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ],
+   [
+    "North America",
+    1.0
+   ],
+   [
+    "Europe",
+    1.0
+   ],
+   [
+    "Asia Pacific",
+    1.0
+   ],
+   [
+    "Latin America",
+    1.0
+   ],
+   [
+    "Middle East",
+    1.0
+   ],
+   [
+    "Asia Pacific",
+    1.0
+   ],
+   [
+    "grew fastest:",
+    1.0
+   ],
+   [
+    "+38% YoY",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "="
+  ]
+ },
+ {
+  "id": "ai-en-line-chart",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 48,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8876,
+  "gt_chars": 218,
+  "text_editable": 0.945,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Monthly Active Users",
+    1.0
+   ],
+   [
+    "Mobile",
+    1.0
+   ],
+   [
+    "Web",
+    1.0
+   ],
+   [
+    "450k",
+    1.0
+   ],
+   [
+    "400k",
+    1.0
+   ],
+   [
+    "350k",
+    1.0
+   ],
+   [
+    "300k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "200k",
+    1.0
+   ],
+   [
+    "150k",
+    1.0
+   ],
+   [
+    "100k",
+    1.0
+   ],
+   [
+    "50k",
+    1.0
+   ],
+   [
+    "0",
+    1.0
+   ],
+   [
+    "Active Users",
+    1.0
+   ],
+   [
+    "Jan",
+    1.0
+   ],
+   [
+    "Feb",
+    1.0
+   ],
+   [
+    "Mar",
+    1.0
+   ],
+   [
+    "Apr",
+    1.0
+   ],
+   [
+    "May",
+    1.0
+   ],
+   [
+    "Jun",
+    1.0
+   ],
+   [
+    "Jul",
+    1.0
+   ],
+   [
+    "Aug",
+    1.0
+   ],
+   [
+    "Sep",
+    1.0
+   ],
+   [
+    "Oct",
+    1.0
+   ],
+   [
+    "Nov",
+    1.0
+   ],
+   [
+    "Dec",
+    1.0
+   ],
+   [
+    "205k",
+    1.0
+   ],
+   [
+    "205k",
+    1.0
+   ],
+   [
+    "210k",
+    1.0
+   ],
+   [
+    "215k",
+    1.0
+   ],
+   [
+    "225k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "315k",
+    1.0
+   ],
+   [
+    "240k",
+    1.0
+   ],
+   [
+    "345k",
+    1.0
+   ],
+   [
+    "245k",
+    0.0
+   ],
+   [
+    "365k",
+    1.0
+   ],
+   [
+    "250k",
+    1.0
+   ],
+   [
+    "390k",
+    1.0
+   ],
+   [
+    "255k",
+    0.0
+   ],
+   [
+    "410k",
+    1.0
+   ],
+   [
+    "260k",
+    0.0
+   ],
+   [
+    "120k",
+    1.0
+   ],
+   [
+    "140k",
+    1.0
+   ],
+   [
+    "160k",
+    1.0
+   ],
+   [
+    "185k",
+    1.0
+   ],
+   [
+    "Mobile overtook web in June.",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "Ss om"
+  ]
+ },
+ {
+  "id": "ai-en-infographic",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 18,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8597,
+  "gt_chars": 260,
+  "text_editable": 1.0,
+  "text_baked": 0.0077,
+  "ghost_text": 0.0077,
+  "lines": [
+   [
+    "Where Our Water Goes",
+    1.0
+   ],
+   [
+    "Industry 19%",
+    1.0
+   ],
+   [
+    "Water used in manufacturing, energy",
+    1.0
+   ],
+   [
+    "production, and industrial processes.",
+    1.0
+   ],
+   [
+    "19%",
+    1.0
+   ],
+   [
+    "4,000 km3",
+    1.0
+   ],
+   [
+    "per year",
+    1.0
+   ],
+   [
+    "11%",
+    1.0
+   ],
+   [
+    "70%",
+    1.0
+   ],
+   [
+    "Households 11%",
+    1.0
+   ],
+   [
+    "Water used in homes for",
+    1.0
+   ],
+   [
+    "drinking, cooking, cleaning,",
+    1.0
+   ],
+   [
+    "and sanitation.",
+    1.0
+   ],
+   [
+    "Agriculture 70%",
+    1.0
+   ],
+   [
+    "Water used to grow crops,",
+    1.0
+   ],
+   [
+    "raise livestock, and",
+    1.0
+   ],
+   [
+    "support irrigation.",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "oie",
+   "ve",
+   "ba",
+   "~",
+   "—."
+  ]
+ },
+ {
+  "id": "ai-en-sketch",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 13,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8065,
+  "gt_chars": 83,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "How a Request Travels",
+    1.0
+   ],
+   [
+    "cache hit?",
+    1.0
+   ],
+   [
+    "TLS",
+    1.0
+   ],
+   [
+    "pool of 8",
+    1.0
+   ],
+   [
+    "pool of 8",
+    1.0
+   ],
+   [
+    "Browser",
+    1.0
+   ],
+   [
+    "CDN",
+    1.0
+   ],
+   [
+    "Load",
+    1.0
+   ],
+   [
+    "Balancer",
+    1.0
+   ],
+   [
+    "App",
+    1.0
+   ],
+   [
+    "Server",
+    1.0
+   ],
+   [
+    "Database",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ai-zh-cards",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": "daily free limit reached (Not enough free files today); the runner first missed the dialog and timed out"
+ },
+ {
+  "id": "ai-zh-table",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-zh-chart",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 15,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 0
+  },
+  "ssim": 0.8901,
+  "gt_chars": 131,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "用户年龄分布",
+    1.0
+   ],
+   [
+    "16%",
+    1.0
+   ],
+   [
+    "38%",
+    1.0
+   ],
+   [
+    "22%",
+    1.0
+   ],
+   [
+    "24%",
+    1.0
+   ],
+   [
+    "18-24岁",
+    1.0
+   ],
+   [
+    "35-44岁",
+    1.0
+   ],
+   [
+    "25-34岁",
+    1.0
+   ],
+   [
+    "45岁以上",
+    1.0
+   ],
+   [
+    "核心用户集中在25-34岁",
+    1.0
+   ],
+   [
+    "该年龄段用户占比最高，是平台核心用户群。",
+    1.0
+   ],
+   [
+    "年轻用户占比逐年提升",
+    1.0
+   ],
+   [
+    "年轻用户规模持续增长，占比逐年上升。",
+    1.0
+   ],
+   [
+    "45岁以上用户付费意愿最高",
+    1.0
+   ],
+   [
+    "尽管占比相对较低，但付费转化和意愿最强。",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ }
+]

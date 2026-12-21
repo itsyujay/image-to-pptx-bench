@@ -1,0 +1,260 @@
+Housing Costs: 2025
+American Community Survey
+By Jacob Fabina
+September 2026
+$2,163 was the median selected monthly owner
+costs for homes owned with a mortgage in 2025,
+an increase of 3.5 percent from the real median of
+$2,090 in 2024.
+This was not significantly different than the 3.8 percent
+increase between 2023 ($2,013) and 2024 in real median
+monthly owner costs. The real median mortgage payment
+increased 2.4 percent from $1,562 in 2024 to $1,598 in 2025,
+while annual median property insurance payments increased
+from $1,600 to $1,738.
+2.0% was the real increase in median gross rent,
+which includes the monthly cost of utilities and fuel,
+between 2024 and 2025.
+Median gross rent reached $1,557 in 2025. Excluding the
+monthly cost of utilities and fuel, growth in median contract rent
+outpaced inflation, with a real increase of 2.1 percent in 2025 to
+$1,371.
+21.9% was the median percentage of household
+income spent on selected monthly owner costs for
+owners with a mortgage in 2025.
+This measure of the cost burden on homeowners increased
+from 21.4 percent in 2024. For renters, the median percent of
+household income spent on gross rent remained at 30.9 percent
+in 2025 despite the gross rent increase.
+The share of renters not paying rent declined in seven states,
+including five in the South. However, the share not paying rent
+doubled in the District of Columbia in 2025. These rentals are
+generally provided free by friends or relatives or in exchange for
+services such as resident manager.
+The percent of households cost burdened, defined as those
+paying more than 30 percent of their household income on
+housing costs, was higher for renters than owners across
+Growth in Share of Renters Not Paying Rent for Selected
+States: 2024–2025
+States
+Share of renters
+not paying rent in
+2025
+Share of renters
+not paying rent in
+2024
+Change in share of
+renters not paying
+rent, 2024–2025
+Level
+Margin of
+error (±)²
+Level
+Margin of
+error (±)²
+Change¹
+Margin of
+error (±)²
+District of Columbia
+3.4
+1.1
+1.6
+0.6
+1.8
+1.3
+Massachusetts
+3.0
+0.4
+3.6
+0.3
+–0.6
+0.5
+Michigan
+5.1
+0.4
+5.7
+0.4
+–0.6
+0.6
+North Carolina
+5.1
+0.4
+5.7
+0.4
+–0.6
+0.5
+Georgia
+5.0
+0.3
+5.8
+0.4
+–0.8
+0.5
+South Carolina
+7.1
+0.6
+8.1
+0.7
+–1.0
+0.9
+Alabama
+9.3
+0.8
+10.7
+0.8
+–1.4
+1.1
+South Dakota
+5.3
+1.1
+7.5
+1.3
+–2.2
+1.7
+¹ Percentage point change estimates for these selected states were statisti-
+cally significant at the 90 percent confidence level.
+² A margin of error is a measure of an estimate’s variability. The larger
+the margin of error in relation to the size of the estimate, the less reliable the
+estimate.
+Note: Estimates adjusted for inflation.
+household income brackets, except for those earning less than
+$10,000, where the percent burdened did not differ. For those
+earning between $35,000 and $49,999 per year, the share of
+renters burdened was 72.1 percent, compared to 41.7 percent of
+owners.
+As of 2025, many states among those with the highest
+selected monthly owner cost burden for homes owned with a
+mortgage were in the Northeast and West. In the South, Florida
+homeowners spent 25.1 percent of their household income
+on owner costs and renters spent 35.5 percent of household
+income on gross rent.
+Percent of Homeowners and Renters Cost
+Burdened by Income Bracket: 2025
+(In percent)
+Owners burdened
+Renters burdened
+98
+98
+78
+84
+56
+86
+42
+72
+31
+49
+21
+26
+7
+8
+Less than
+$10,000
+$10,000–
+$19,999
+$20,000–
+$34,999
+$35,000–
+$49,999
+$50,000–
+$74,999
+$75,000–
+$99,999
+$100,000
+or more
+Note: Estimates adjusted for inflation.
+Source: 2025 American Community Survey 1-year estimates.
+Real Median Gross Rent Over Time: 2021–2025
+(In 2025 dollars)
+1,560
+1,540
+1,520
+1,500
+1,480
+1,460
+1,440
+1,420
+1,400
+2021
+2022
+2023
+2024
+2025
+Note: Estimates adjusted for inflation.
+Source: 2021–2025 American Community Survey 1-year estimates.
+Median Costs as Percentage of Household Income for
+Selected States: 2025
+States
+Median monthly selected
+owner costs as percentage
+of income for households
+with a mortgage in 2025
+Median gross rent as
+percentage of income in
+2025
+Level
+Margin of
+error (±)¹
+Level
+Margin of
+error (±)¹
+California
+25.3
+0.2
+32.9
+0.3
+Florida
+25.1
+0.3
+35.5
+0.5
+Hawaii
+24.9
+0.8
+32.8
+1.2
+Colorado
+23.4
+0.3
+30.9
+0.7
+Washington
+23.4
+0.3
+30.3
+0.6
+New Jersey
+23.3
+0.3
+31.6
+0.7
+Rhode Island
+23.2
+0.8
+29.8
+1.4
+New York
+23.0
+0.2
+31.2
+0.4
+Oregon
+23.0
+0.4
+31.6
+0.8
+Wyoming
+22.9
+1.1
+25.5
+2.0
+¹ A margin of error is a measure of an estimate’s variability. The larger
+the margin of error in relation to the size of the estimate, the less reliable the
+estimate.
+The U.S. Census Bureau has reviewed this data product to ensure appropriate access, use, and disclosure avoidance protection of the confidential source data used to produce this product (Data Management System
+(DMS) number: P-7533841; Disclosure Review Board (DRB) approval number: CBDRB-FY27-SEHSD003-001).
+U.S. Department of Commerce
+U.S. CENSUS BUREAU
+census.gov
+Note: For more information on the American Community Survey,
+refer to <www.census.gov/programs-surveys/acs/>.
+Source: 2021–2025 American Community Survey 1-year estimates.

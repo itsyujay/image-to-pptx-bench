@@ -1,0 +1,27 @@
+Consider the monitor type used for
+comparison
+The Federal Reference Method
+(FRM) is the gold standard for
+accuracy, but samples are
+integrated over 24-hours and
+there is a lag-time due to
+laboratory analysis.
+25
+The Federal Equivalent Methods
+(FEMs) provide automated data at
+higher time resolution (generally
+every hour). They are used across
+the official air monitoring
+network and were designated by
+comparison to FRMs under typical
+conditions (not smoke).
+Temporary monitors also provide
+hourly data, were tested for
+performance under high
+concentrations, and are used
+extensively by government
+organizations for supplemental
+monitoring during wildland fire
+smoke events.
+Higher time resolution comparisons provided by collocation with FEMs or temporary
+monitors are recommended for smoke evaluations.

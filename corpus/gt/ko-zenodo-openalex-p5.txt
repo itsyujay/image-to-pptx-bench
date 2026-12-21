@@ -1,0 +1,41 @@
+Bibliometric 데이터 소스
+>> 과학계량분석에 사용되는 주요 데이터 소스
+<데이터 소스 주요 특성 비교>
+Feature
+Web of Science
+Scopus
+OpenAlex
+제공자
+Clarivate Analytics
+Elsevier
+OurResearch
+색인
+선택성
+(Journal Impact Factor 기반)
+선택성 + 포괄성
+포괄성, 다양성, 투명성
+데이터 범위
+문헌 약 9천만 건
+21,000여 종 핵심 저널(SCI)
+문헌 약 9천 4백만 건
+27,000여 종 핵심 저널
+저자 및 기관 필드
+✓ Researcher ID
+✓ preferred_organization_id
+✓ Author ID
+✓ Affiliation ID
+✓ Authors
+✓ Institutions
+분류 체계
+WoS Subject Category
+(저널 분류 기반),
+Citation Topics(인용 기반)
+All Science Journal Codes
+(저널 분류 기반)
+Topics
+(인용 기반)
+문헌(works) 약 2억 7천만 건
+다양한 소스 취합
+(Crossref, DOAJ, ROR, ORCID,
+Unpaywell, PubMed, ISSN, arXiv 등)
+5

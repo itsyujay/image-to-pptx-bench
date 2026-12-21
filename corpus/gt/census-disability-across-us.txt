@@ -1,0 +1,72 @@
+Disability Across the U.S.
+Number of People With a Disability by Age, Sex and Type
+Male
+Female
+K = Thousands
+M = Millions
+HEARING difficulty
+172K
+149K
+2.5M
+1.6M
+4.5M
+3.4M
+5–17
+18–64
+65+
+VISION difficulty
+297K
+296K
+2.1M
+2.4M
+1.5M
+2.0M
+5–17
+18–64
+65+
+COGNITIVE difficulty
+1.8M
+1.0M
+5.5M
+5.5M
+2.0M
+2.7M
+5–17
+18–64
+65+
+AMBULATORY difficulty
+189K
+163K
+3.8M
+4.7M
+4.7M
+7.4M
+5–17
+18–64
+65+
+SELF-CARE difficulty
+465K
+261K
+1.7M
+1.7M
+1.7M
+2.5M
+5–17
+18–64
+65+
+INDEPENDENT LIVING difficulty
+*
+3.9M
+4.2M
+2.8M
+4.9M
+5–17
+18–64
+65+
+*Data for the 5–17 age group with an independent living disability are not shown because these estimates are not available for people
+under age 18 in the disability series tables on data.census.gov.
+U.S. Department of Commerce
+U.S. CENSUS BUREAU
+census.gov
+Source: 2024 American Community Survey 1-year estimates,
+<www.census.gov/programs-surveys/acs.html>

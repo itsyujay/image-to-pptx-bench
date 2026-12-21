@@ -1,0 +1,1201 @@
+[
+ {
+  "id": "nasa-burstcube-title",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-ames-artemis2-photo",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-prognostics-process-diagram",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-fortran-generics-code",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-aist-venn-diagram",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-artemis2-science-orgchart",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-msr-ees-workflow",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "epa-sensors-monitor-types",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-asrs-principles",
+  "category": "conventional",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 33,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 16,
+   "pictures": 1,
+   "picture_area": 0.003,
+   "full_slide_picture": false,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 17
+  },
+  "aspect_mismatch": 0.75,
+  "ssim": 0.5876,
+  "gt_chars": 553,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "ASRS Principles",
+    1.0
+   ],
+   [
+    "1. VOLUNTARY",
+    1.0
+   ],
+   [
+    "When aviation personnel voluntarily submit reports",
+    1.0
+   ],
+   [
+    "the resulting data are more detailed and descriptive",
+    1.0
+   ],
+   [
+    "2. CONFIDENTIAL",
+    1.0
+   ],
+   [
+    "Protection of identity is provided by regulations and",
+    1.0
+   ],
+   [
+    "by NASA ‘s de-identification of persons, companies,",
+    1.0
+   ],
+   [
+    "and other identifying information",
+    1.0
+   ],
+   [
+    "3. NON-PUNITIVE",
+    1.0
+   ],
+   [
+    "FAA will not use, nor will NASA provide, any",
+    1.0
+   ],
+   [
+    "qualifying report submitted to ASRS (or information",
+    1.0
+   ],
+   [
+    "derived therein) for use in disciplinary or other",
+    1.0
+   ],
+   [
+    "adverse action. (14 CFR 91.25 & AC 00-46F)",
+    1.0
+   ],
+   [
+    "Reporting Incentives",
+    1.0
+   ],
+   [
+    "VOLUNTARY",
+    1.0
+   ],
+   [
+    "CONFIDENTIAL",
+    1.0
+   ],
+   [
+    "NON-PUNITIVE",
+    1.0
+   ],
+   [
+    "4. INDEPENDENT",
+    1.0
+   ],
+   [
+    "NASA serves as the independent third-party;",
+    1.0
+   ],
+   [
+    "separate from employer and regulator",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-msr-pac-science-bullets",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-vonbraun-1969-funding-chart",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-vonbraun-1969-milestones",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-csti-1988-budget-table",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-ames-unstructured-viewgraph",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-ssotf-1987-rotated-diagram",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "scan-naca-x4-typed-table",
+  "category": "scanned",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "cdc-vitalsigns-sepsis",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "cdc-vitalsigns-heart",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-century-of-serving",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-housing-costs-2025",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nws-extreme-heat-planning-timeline",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "usgs-doi-infographic",
+  "category": "infographic",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "epa-sensors-thresholds-table",
+  "category": "table",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 14,
+   "tables": 1,
+   "table_cells": 20,
+   "charts": 0,
+   "autoshapes": 2,
+   "pictures": 1,
+   "picture_area": 0.001,
+   "full_slide_picture": false,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 4
+  },
+  "ssim": 0.6978,
+  "gt_chars": 783,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Regulatory smoke exposure thresholds",
+    1.0
+   ],
+   [
+    "State",
+    1.0
+   ],
+   [
+    "Threshold Value",
+    1.0
+   ],
+   [
+    "(or PM 2.5 concentration)",
+    1.0
+   ],
+   [
+    "Action",
+    1.0
+   ],
+   [
+    "CA",
+    1.0
+   ],
+   [
+    "AQI ≥ 150 (150.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use",
+    1.0
+   ],
+   [
+    "AQI ≥ 500 (500.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "AQI ≥ 101 (35.5 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Develop training and communication program",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use",
+    1.0
+   ],
+   [
+    "AQI ≥ 201 (150.5 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "AQI ≥ 501 (500.4 µg/m 3 )",
+    1.0
+   ],
+   [
+    "• Require respirator use",
+    1.0
+   ],
+   [
+    "• Implement respiratory protection program",
+    1.0
+   ],
+   [
+    "20.5 µg/m 3",
+    1.0
+   ],
+   [
+    "• Develop information and hazard communication plan",
+    1.0
+   ],
+   [
+    "• Encourage use of exposure controls",
+    1.0
+   ],
+   [
+    "55.5 µg/m 3",
+    1.0
+   ],
+   [
+    "• Implement engineering and administrative controls",
+    1.0
+   ],
+   [
+    "• Provide respirators for voluntary use at no cost",
+    1.0
+   ],
+   [
+    "OR",
+    1.0
+   ],
+   [
+    "WA",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "Engineering controls",
+    1.0
+   ],
+   [
+    "• work in buildings or",
+    1.0
+   ],
+   [
+    "vehicles with filtered",
+    1.0
+   ],
+   [
+    "air",
+    1.0
+   ],
+   [
+    "Administrative controls",
+    1.0
+   ],
+   [
+    "• relocate work",
+    1.0
+   ],
+   [
+    "• change schedule or",
+    1.0
+   ],
+   [
+    "intensity",
+    1.0
+   ],
+   [
+    "• increase breaks",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "nasa-ejdsi-feature-priority-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-burstcube-lessons-table-dark",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-mer-ldv-miles-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nchs-db510-data-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "arxiv-2612-28351-table",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-fuel-share-by-region",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "eia-electricity-generation-change",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "census-disability-across-us",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nchs-db520-bar-chart",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "nasa-asrs-reporter-pie",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-digital-budget-p2",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-digital-budget-p4",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-soumu-wp-p13",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-soumu-wp-p7",
+  "category": "non-english",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 7,
+   "tables": 1,
+   "table_cells": 104,
+   "charts": 0,
+   "autoshapes": 5,
+   "pictures": 0,
+   "picture_area": 0.0,
+   "full_slide_picture": false,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 6
+  },
+  "aspect_mismatch": 0.812,
+  "ssim": 0.5026,
+  "gt_chars": 770,
+  "text_editable": 0.9987,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "個人におけるAI利用 ～AIがもたらす行動様式の変化～",
+    1.0
+   ],
+   [
+    "",
+    0.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "生成AIに対する感覚について、「生成AIはどのような存在か」を尋ねたところ、日本・米国・ドイツでは「機械・道具」と回答する割合が最も高く、",
+    1.0
+   ],
+   [
+    "中国では「秘書・アシスタント」と回答する割合が最も高い。次に高い回答割合としては、日本では「辞書・百科事典」が続く一方で、米国・中国",
+    1.0
+   ],
+   [
+    "では「友人」が、ドイツでは「カウンセラー」が続く。生成AIの利用率が高い3か国では、生成AIを「機械・道具」 「秘書・アシスタント」としてだけ",
+    1.0
+   ],
+   [
+    "でなく、「友人」 「カウンセラー」など感情を共有する相手として捉えている層が相当数存在することがうかがわれる。",
+    1.0
+   ],
+   [
+    "生成AIに対する感覚②（生成AIはどのような存在か）（国別）",
+    1.0
+   ],
+   [
+    "No.",
+    1.0
+   ],
+   [
+    "日本",
+    1.0
+   ],
+   [
+    "米国",
+    1.0
+   ],
+   [
+    "ドイツ",
+    1.0
+   ],
+   [
+    "中国",
+    1.0
+   ],
+   [
+    "1",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "38.3",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "46.0",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "43.3",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "44.7",
+    1.0
+   ],
+   [
+    "2",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "28.9",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "25.3",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "41.0",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "39.9",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "21.4",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "24.5",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "28.8",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "38.1",
+    1.0
+   ],
+   [
+    "4",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "12.9",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "21.5",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "22.8",
+    1.0
+   ],
+   [
+    "辞書・百科事典",
+    1.0
+   ],
+   [
+    "26.9",
+    1.0
+   ],
+   [
+    "5",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "12.9",
+    1.0
+   ],
+   [
+    "秘書・アシスタント",
+    1.0
+   ],
+   [
+    "19.6",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "14.3",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "22.1",
+    1.0
+   ],
+   [
+    "6",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "10.9",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "16.0",
+    1.0
+   ],
+   [
+    "友人",
+    1.0
+   ],
+   [
+    "14.1",
+    1.0
+   ],
+   [
+    "機械・道具",
+    1.0
+   ],
+   [
+    "21.2",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "10.9",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "カウンセラー",
+    1.0
+   ],
+   [
+    "11.5",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "12.7",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "20.7",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "10.6",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "12.5",
+    1.0
+   ],
+   [
+    "7",
+    1.0
+   ],
+   [
+    "8",
+    1.0
+   ],
+   [
+    "家族",
+    1.0
+   ],
+   [
+    "6.2",
+    1.0
+   ],
+   [
+    "9",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "5.3",
+    1.0
+   ],
+   [
+    "10",
+    1.0
+   ],
+   [
+    "同僚",
+    1.0
+   ],
+   [
+    "4.0",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "9.0",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "11",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "2.8",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "6.6",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "7.2",
+    1.0
+   ],
+   [
+    "9.1",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "自分を強化または拡張して",
+    1.0
+   ],
+   [
+    "19.1",
+    1.0
+   ],
+   [
+    "くれる分身または一部",
+    1.0
+   ],
+   [
+    "先生・コーチ",
+    1.0
+   ],
+   [
+    "16.2",
+    1.0
+   ],
+   [
+    "6.1",
+    1.0
+   ],
+   [
+    "恋人",
+    1.0
+   ],
+   [
+    "6.6",
+    1.0
+   ],
+   [
+    "5.8",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "0.0",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
+ },
+ {
+  "id": "ja-meti-shinkijiku-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ja-meti-shinkijiku-p8",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "zht-ey-2026jan-p12",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "zht-ey-2026jan-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "zh-zenodo-geoint-p3",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "fr-zenodo-bso-p13",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "de-zenodo-hefdi-opendata-p8",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "es-zenodo-fundamentos-gdi-p22",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ko-zenodo-openalex-p5",
+  "category": "non-english",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-repo-qm-p7",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-metadata-mess-p16",
+  "category": "conventional",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-wind-risk-p9",
+  "category": "table",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-cmip6-survey-p15",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "en-zenodo-srdsn-rdm-p6",
+  "category": "chart",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-title-illus",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-cards-icons",
+  "category": "ai-generated",
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 7,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 20,
+   "pictures": 0,
+   "picture_area": 0.0,
+   "full_slide_picture": false,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 20
+  },
+  "ssim": 0.8586,
+  "gt_chars": 170,
+  "text_editable": 1.0,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Three Pillars of Customer Retention",
+    1.0
+   ],
+   [
+    "1) Onboarding",
+    1.0
+   ],
+   [
+    "Guide users to their first",
+    1.0
+   ],
+   [
+    "win within 5 minutes.",
+    1.0
+   ],
+   [
+    "2) Engagement",
+    1.0
+   ],
+   [
+    "Weekly nudges tied to",
+    1.0
+   ],
+   [
+    "real product usage.",
+    1.0
+   ],
+   [
+    "3) Support",
+    1.0
+   ],
+   [
+    "Answer every ticket in",
+    1.0
+   ],
+   [
+    "under 2 hours.",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "Ah",
+   "cal"
+  ]
+ },
+ {
+  "id": "ai-en-table",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-bar-chart",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-line-chart",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-infographic",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-en-sketch",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-zh-cards",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-zh-table",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ },
+ {
+  "id": "ai-zh-chart",
+  "category": "ai-generated",
+  "status": "not run",
+  "error": null
+ }
+]

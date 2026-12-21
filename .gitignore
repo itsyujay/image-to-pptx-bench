@@ -1,0 +1,5 @@
+cache/
+work/
+outputs/*/*.pptx
+__pycache__/
+*.pyc

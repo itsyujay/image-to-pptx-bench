@@ -1,0 +1,45 @@
+BurstCube Lessons Learned
+Top 3 Lessons Learned
+What Happened?
+1
+2
+3
+What did we learn from it?
+Proposed Mitigation Strategies
+Recommended Actions
+Scalability is not true…
+“Mission complexity doesn’t scale
+with size. Even though the budget is
+small, the complexity is still there.
+It’s a space mission.”
+Reduced complexity everywhere!
+e.g. simpler components, less
+components, find the minimal
+set/solution for the problem
+(including software)
+“Test as you fly” objective,
+missed the mark
+When other issues arise and take
+away schedule margin continue to
+“Test as you fly” with an
+incompressible test list
+Test everything in as close to a flight
+configuration as possible. This
+includes operations end-to-end
+testing (data, flight
+hardware/software, etc.)
+Create an incompressible test list
+and stick to it, implement day-in-the-
+testing campaigns, and verify and
+validate the mission system early and
+often
+Mentoring at all levels of the
+project was not implemented
+Early career team members are not
+the only ones that should have
+mentors. Mentoring allows us to
+learn from our previous mistakes
+Create a mentoring plan (even if it’s
+at the project level) and do not
+divert from it
+SSC26-FT-43

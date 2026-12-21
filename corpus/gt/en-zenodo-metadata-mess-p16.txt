@@ -1,0 +1,16 @@
+Metadata Concerns
+●
+●
+●
+●
+"Error" by Nick J Webb is licensed under CC BY 2.0.
+●
+Storage space and data loss
+Metadata loss from image
+conversion
+Metadata inconsistency from
+human error
+Suppressed metadata
+maintenance from bad user
+interface
+Missing metadata

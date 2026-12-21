@@ -1,0 +1,277 @@
+{
+  "ai-en-bar-chart": {
+    "ok": true,
+    "seconds": 439.6,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T04:50:04.881Z",
+    "convert_seconds": 437.7,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(6",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 2833ms",
+      "[RapidOCR] Recognition completed in 434947ms (webgpu/PP-OCRv5+Tesseract(6)) - 7 regions"
+    ]
+  },
+  "ai-en-cards-icons": {
+    "ok": true,
+    "seconds": 486.8,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T06:32:47.714Z",
+    "convert_seconds": 485,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(10)",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 3428ms",
+      "[RapidOCR] Recognition completed in 482368ms (webgpu/PP-OCRv5+Tesseract(10)) - 10 regions"
+    ]
+  },
+  "ai-en-infographic": {
+    "ok": true,
+    "seconds": 536.6,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T06:40:59.520Z",
+    "convert_seconds": 535.1,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(6)",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 2922ms",
+      "[RapidOCR] Recognition completed in 534239ms (webgpu/PP-OCRv5+Tesseract(6)) - 8 regions"
+    ]
+  },
+  "ai-en-line-chart": {
+    "ok": true,
+    "seconds": 473.5,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T06:50:01.142Z",
+    "convert_seconds": 472.2,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(2)",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 3161ms",
+      "[RapidOCR] Recognition completed in 469259ms (webgpu/PP-OCRv5+Tesseract(2)) - 20 regions"
+    ]
+  },
+  "ai-en-sketch": {
+    "ok": true,
+    "seconds": 457,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T06:57:59.677Z",
+    "convert_seconds": 455.2,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(4)",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 3619ms",
+      "[RapidOCR] Recognition completed in 452945ms (webgpu/PP-OCRv5+Tesseract(4)) - 9 regions"
+    ]
+  },
+  "ai-en-table": {
+    "ok": true,
+    "seconds": 530.3,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T07:23:29.745Z",
+    "convert_seconds": 528.5,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(6)",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 2966ms",
+      "[RapidOCR] Recognition completed in 527682ms (webgpu/PP-OCRv5+Tesseract(6)) - 19 regions"
+    ]
+  },
+  "ai-en-title-illus": {
+    "ok": true,
+    "seconds": 456.2,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T07:23:29.745Z",
+    "convert_seconds": 454.2,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(3)",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 2873ms",
+      "[RapidOCR] Recognition completed in 452200ms (webgpu/PP-OCRv5+Tesseract(3)) - 4 regions"
+    ]
+  },
+  "ai-zh-cards": {
+    "ok": true,
+    "seconds": 482.9,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T07:31:10.989Z",
+    "convert_seconds": 481.3,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 3777ms",
+      "[RapidOCR] Recognition completed in 480182ms (webgpu/PP-OCRv5) - 13 regions"
+    ]
+  },
+  "ai-zh-chart": {
+    "ok": true,
+    "seconds": 518.7,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T07:32:25.078Z",
+    "convert_seconds": 517.2,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 2937ms",
+      "[RapidOCR] Recognition completed in 516689ms (webgpu/PP-OCRv5) - 11 regions"
+    ]
+  },
+  "ai-zh-table": {
+    "ok": true,
+    "seconds": 498.2,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T07:39:18.873Z",
+    "convert_seconds": 496.5,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 3187ms",
+      "[RapidOCR] Recognition completed in 493706ms (webgpu/PP-OCRv5) - 12 regions"
+    ]
+  },
+  "cdc-vitalsigns-sepsis": {
+    "ok": true,
+    "seconds": 1197.8,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T07:41:08.803Z",
+    "convert_seconds": 1195.9,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(3)",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 3104ms",
+      "[RapidOCR] Recognition completed in 1193510ms (webgpu/PP-OCRv5+Tesseract(3)) - 17 regions"
+    ]
+  },
+  "epa-sensors-thresholds-table": {
+    "ok": true,
+    "seconds": 1287.7,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T07:47:42.111Z",
+    "convert_seconds": 1285.2,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(22)",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 3389ms",
+      "[RapidOCR] Recognition completed in 1284421ms (webgpu/PP-OCRv5+Tesseract(22)) - 33 regions"
+    ]
+  },
+  "ja-soumu-wp-p7": {
+    "ok": false,
+    "seconds": 980,
+    "error": "[useSlideAnalysis] Error: PipelineError: OCR detection stalled on WEBGPU after 900s. Your device may be too slow for this slide. Try a smaller image, fewer slides at once, or enable hardware acceleration in your browser.",
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T08:01:11.628Z"
+  },
+  "ko-zenodo-openalex-p5": {
+    "ok": true,
+    "seconds": 1477,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T08:09:14.795Z",
+    "convert_seconds": 1474.5,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(16)",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 4546ms",
+      "[RapidOCR] Recognition completed in 1471438ms (webgpu/PP-OCRv5+Tesseract(16)) - 25 regions"
+    ]
+  },
+  "nasa-asrs-principles": {
+    "ok": false,
+    "seconds": 991,
+    "error": "[useSlideAnalysis] Error: PipelineError: OCR detection stalled on WEBGPU after 900s. Your device may be too slow for this slide. Try a smaller image, fewer slides at once, or enable hardware acceleration in your browser.",
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T08:17:36.619Z"
+  },
+  "nchs-db520-bar-chart": {
+    "ok": false,
+    "seconds": 113.3,
+    "error": "[useSlideAnalysis] Error: PipelineError: Your GPU disconnected while running OCR. This usually happens when a graphics driver hits a memory or timeout limit. Chrome can keep graphics switched off for a few minutes afterwards, so close every Chrome window, reopen Chrome, and try again. Visit /guide/o",
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T08:34:12.615Z"
+  },
+  "nasa-burstcube-title": {
+    "ok": true,
+    "seconds": 1041.2,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T08:33:56.805Z",
+    "convert_seconds": 1039.4,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5+Tesseract(8)",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 3472ms",
+      "[RapidOCR] Recognition completed in 1038208ms (webgpu/PP-OCRv5+Tesseract(8)) - 13 regions"
+    ]
+  },
+  "scan-csti-1988-budget-table": {
+    "ok": false,
+    "seconds": 980.7,
+    "error": "[useSlideAnalysis] Error: PipelineError: OCR detection stalled on WEBGPU after 900s. Your device may be too slow for this slide. Try a smaller image, fewer slides at once, or enable hardware acceleration in your browser.",
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T08:36:10.925Z"
+  },
+  "scan-vonbraun-1969-milestones": {
+    "ok": false,
+    "seconds": 975.1,
+    "error": "[useSlideAnalysis] Error: PipelineError: OCR detection stalled on WEBGPU after 900s. Your device may be too slow for this slide. Try a smaller image, fewer slides at once, or enable hardware acceleration in your browser.",
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T08:51:23.035Z"
+  },
+  "zht-ey-2026jan-p12": {
+    "ok": true,
+    "seconds": 706.2,
+    "error": null,
+    "deckedit_version": "3.75.0",
+    "timestamp": "2026-12-21T09:35:11.535Z",
+    "convert_seconds": 704.3,
+    "download_name": "converted-presentation.pptx",
+    "engine": "webgpu/PP-OCRv5",
+    "engine_notes": [
+      "[ComputeCapability] tier=webgpu reason=webgpu-adapter-elected hwc=16 coi=true webgpu=true",
+      "[RapidOCR] Provider decision: provider=webgpu reason=default",
+      "[RapidOCR] ✓ Sessions created with: WEBGPU in 2575ms",
+      "[RapidOCR] Recognition completed in 702219ms (webgpu/PP-OCRv5) - 17 regions"
+    ]
+  }
+}

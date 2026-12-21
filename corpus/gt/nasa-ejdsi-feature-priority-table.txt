@@ -1,0 +1,55 @@
+1
+Identified Gap
+Between Users &
+NASA Data
+2
+Leveraged NASA
+Data Services
+3
+Feature & Data
+Prioritization
+4
+Data Workflow
+Process
+Feature
+Priority
+Feature
+Priority
+Change background on hover
+P1 ✅
+Filter by geographic area
+P2 🕑
+Help Tutorial
+P1 ✅
+Add or remove columns (compare mode)
+P2 ✅
+Filter by indicator
+P1 ✅
+Download dataset
+P2
+Filter by intended use
+P1 ✅
+Sort by newest first or alphabetical
+P3
+View by list
+P1 ✅
+View dataset visualization
+P3
+View by columns (table mode)
+P1 ✅
+View dataset images
+P3
+View dataset overview
+P1 ✅
+Share dataset
+P1 ✅
+Explore related source to a data set
+P3
+View tool tips for metadata categories
+P1 ✅
+View related variables as an attribute
+P3
+Explore source in SDE
+P1: must-have, P2: good-to-have, P3: nice-to-have
+✅: Complete, 🕑: In progress
+P3 ✅
