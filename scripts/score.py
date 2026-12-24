@@ -90,7 +90,20 @@ def iter_shapes(shapes):
             yield sh
 
 
+def shown_as(v: float, code: str | None) -> str | None:
+    """A number the way its format code writes it ('0"k"' -> 205k, '0%' -> 28%); None for codes not covered."""
+    m = re.fullmatch(r'((?:"[^"]*"|[$€£¥+(-])*)(#,##)?0(\.0+)?(,*)((?:"[^"]*"|[%)])*)', (code or "").split(";")[0].strip())
+    if not m:
+        return None
+    pre, sep, dec, scale, suf = m.groups()
+    v = v / 1000 ** len(scale) * (100 if "%" in re.sub(r'"[^"]*"', "", suf) else 1)
+    n = f"{abs(v):,.{len(dec) - 1 if dec else 0}f}"
+    return ("-" if v < 0 else "") + pre.replace('"', "") + (n if sep else n.replace(",", "")) + suf.replace('"', "")
+
+
 def chart_texts(ch) -> list[str]:
+    """What a native chart writes on the slide: title, names, values (plain, and as its labels format them) and the
+    numbers of its value axes."""
     out = []
     try:
         if ch.has_title and ch.chart_title.has_text_frame:
@@ -105,9 +118,22 @@ def chart_texts(ch) -> list[str]:
         for se in pl.series:
             out.append(str(se.name or ""))
             try:
-                out.extend(f"{v:g}" for v in se.values if v is not None)
+                vals = [v for v in se.values if v is not None]
+                out.extend(f"{v:g}" for v in vals)
+                for code in {e.get("formatCode") for e in se._element.iter(f"{C}numFmt")}:
+                    out.extend(t for t in (shown_as(v, code) for v in vals) if t)
             except Exception:  # noqa: BLE001
                 pass
+    for ax in ch._chartSpace.iter(f"{C}valAx"):
+        get = lambda tag: next((e.get("val") for e in ax.iter(C + tag)), None)  # noqa: E731
+        lo, hi, step = get("min"), get("max"), get("majorUnit")
+        if get("delete") == "1" or get("tickLblPos") == "none" or None in (lo, hi, step) or float(step) <= 0:
+            continue
+        code = next((e.get("formatCode") for e in ax.findall(f"{C}numFmt")), None)
+        v, n = float(lo), 0
+        while v <= float(hi) + 1e-9 * abs(float(step)) and n < 60:
+            out.append(shown_as(v, code) or f"{v:g}")
+            v, n = v + float(step), n + 1
     return [t for t in out if t]
 
 

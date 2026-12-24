@@ -180,7 +180,7 @@
    "bulleted_paragraphs": 0,
    "objects": 4
   },
-  "ssim": 0.9205,
+  "ssim": 0.9213,
   "gt_chars": 252,
   "text_editable": 1.0,
   "text_baked": 0.0,
@@ -919,7 +919,7 @@
    "bulleted_paragraphs": 0,
    "objects": 11
   },
-  "ssim": 0.8071,
+  "ssim": 0.8073,
   "gt_chars": 689,
   "text_editable": 1.0,
   "text_baked": 0.0,
@@ -1295,7 +1295,7 @@
    "bulleted_paragraphs": 0,
    "objects": 28
   },
-  "ssim": 0.838,
+  "ssim": 0.8391,
   "gt_chars": 198,
   "text_editable": 1.0,
   "text_baked": 0.0,
@@ -2068,7 +2068,7 @@
    "bulleted_paragraphs": 0,
    "objects": 20
   },
-  "ssim": 0.9103,
+  "ssim": 0.9189,
   "gt_chars": 388,
   "text_editable": 0.9613,
   "text_baked": 0.0,
@@ -3070,19 +3070,19 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 55,
+   "text_boxes": 48,
    "tables": 0,
    "table_cells": 0,
-   "charts": 0,
+   "charts": 1,
    "autoshapes": 0,
-   "pictures": 12,
-   "picture_area": 1.259,
+   "pictures": 14,
+   "picture_area": 1.305,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 11
+   "objects": 13
   },
-  "ssim": 0.8391,
+  "ssim": 0.8263,
   "gt_chars": 1314,
   "text_editable": 0.9985,
   "text_baked": 0.0,
@@ -3530,19 +3530,19 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 107,
+   "text_boxes": 101,
    "tables": 0,
    "table_cells": 0,
-   "charts": 0,
+   "charts": 1,
    "autoshapes": 7,
-   "pictures": 15,
-   "picture_area": 1.221,
+   "pictures": 13,
+   "picture_area": 1.191,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 21
+   "objects": 19
   },
-  "ssim": 0.7052,
+  "ssim": 0.6924,
   "gt_chars": 4207,
   "text_editable": 0.9988,
   "text_baked": 0.0,
@@ -5570,8 +5570,386 @@
  {
   "id": "eia-mer-ldv-miles-table",
   "category": "table",
-  "status": "failed",
-  "error": "<HTTPError 422: 'Unprocessable Entity'>"
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 45,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 0,
+   "pictures": 3,
+   "picture_area": 1.055,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 2
+  },
+  "ssim": 0.9038,
+  "gt_chars": 1556,
+  "text_editable": 0.9929,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "Table 1.9 Light-Duty Vehicle Average Miles Traveled by Technology Type",
+    1.0
+   ],
+   [
+    "(Miles per Vehiclea)",
+    1.0
+   ],
+   [
+    "Internal Combustion Engine Vehicles",
+    1.0
+   ],
+   [
+    "Motor Gasoline",
+    1.0
+   ],
+   [
+    "Vehiclesb",
+    1.0
+   ],
+   [
+    "I",
+    1.0
+   ],
+   [
+    "Diesel",
+    1.0
+   ],
+   [
+    "Vehicles",
+    1.0
+   ],
+   [
+    "I",
+    1.0
+   ],
+   [
+    "Electric Vehicles",
+    1.0
+   ],
+   [
+    "Hybrid Electric",
+    1.0
+   ],
+   [
+    "VehiclesC",
+    0.889
+   ],
+   [
+    "Battery Electric",
+    1.0
+   ],
+   [
+    "Vehiclesd",
+    1.0
+   ],
+   [
+    "I",
+    1.0
+   ],
+   [
+    "Plug-in Hybrid Electric",
+    1.0
+   ],
+   [
+    "Vehiclese",
+    0.889
+   ],
+   [
+    "2016",
+    1.0
+   ],
+   [
+    "9,946",
+    1.0
+   ],
+   [
+    "10,647",
+    1.0
+   ],
+   [
+    "12,161",
+    1.0
+   ],
+   [
+    "6,782",
+    1.0
+   ],
+   [
+    "9,555",
+    1.0
+   ],
+   [
+    "2017",
+    1.0
+   ],
+   [
+    "E10,070",
+    1.0
+   ],
+   [
+    "E10,220",
+    1.0
+   ],
+   [
+    "E12,031",
+    1.0
+   ],
+   [
+    "E6,055",
+    1.0
+   ],
+   [
+    "ES,188",
+    0.833
+   ],
+   [
+    "2018",
+    1.0
+   ],
+   [
+    "10,217",
+    1.0
+   ],
+   [
+    "10,494",
+    1.0
+   ],
+   [
+    "12,013",
+    1.0
+   ],
+   [
+    "5,594",
+    1.0
+   ],
+   [
+    "9,134",
+    1.0
+   ],
+   [
+    "2019",
+    1.0
+   ],
+   [
+    "9,883",
+    1.0
+   ],
+   [
+    "9,789",
+    1.0
+   ],
+   [
+    "11,486",
+    1.0
+   ],
+   [
+    "6,028",
+    1.0
+   ],
+   [
+    "8,842",
+    1.0
+   ],
+   [
+    "2020",
+    1.0
+   ],
+   [
+    "10,135",
+    1.0
+   ],
+   [
+    "10,136",
+    1.0
+   ],
+   [
+    "11,526",
+    1.0
+   ],
+   [
+    "6,682",
+    1.0
+   ],
+   [
+    "9,335",
+    1.0
+   ],
+   [
+    "2021",
+    1.0
+   ],
+   [
+    "9,892",
+    1.0
+   ],
+   [
+    "10,264",
+    1.0
+   ],
+   [
+    "10,753",
+    1.0
+   ],
+   [
+    "6,570",
+    1.0
+   ],
+   [
+    "8,673",
+    1.0
+   ],
+   [
+    "2022",
+    1.0
+   ],
+   [
+    "20231",
+    0.8
+   ],
+   [
+    "12,492",
+    1.0
+   ],
+   [
+    "13,909",
+    1.0
+   ],
+   [
+    "14,938",
+    1.0
+   ],
+   [
+    "13,070",
+    1.0
+   ],
+   [
+    "12,682",
+    1.0
+   ],
+   [
+    "2024",
+    1.0
+   ],
+   [
+    "12,451",
+    1.0
+   ],
+   [
+    "13,905",
+    1.0
+   ],
+   [
+    "14,469",
+    1.0
+   ],
+   [
+    "12,839",
+    1.0
+   ],
+   [
+    "11,368",
+    1.0
+   ],
+   [
+    "a See Note 2, \"Light-Duty Vehicle Average Annual Miles Traveled by",
+    0.982
+   ],
+   [
+    "Technology Type,\" at end of section.",
+    1.0
+   ],
+   [
+    "b Does not include hybrid electric vehicles.",
+    0.974
+   ],
+   [
+    "c See \"Hybrid Electric Vehicle (HEV)\" in Glossary.",
+    0.977
+   ],
+   [
+    "d See \"Battery Electric Vehicle (BEV)\" in Glossary.",
+    0.977
+   ],
+   [
+    "e See \"Plug-in Hybrid Electric Vehicle (PHEV)\" in Glossary.",
+    1.0
+   ],
+   [
+    "f Through 2022, data are EIA estimates based on S&P Global Mobility",
+    0.982
+   ],
+   [
+    "Odometer data and Vehicles in Operation data. Beginning in 2023, data are EIA",
+    0.985
+   ],
+   [
+    "estimates based on S&P Global Mobility Vehicle Miles Traveled data and Vehicles",
+    1.0
+   ],
+   [
+    "in Operation data.",
+    1.0
+   ],
+   [
+    "22",
+    1.0
+   ],
+   [
+    "E=Estimate.",
+    1.0
+   ],
+   [
+    "Note: • Data are for on-road vehicles less than or equal to 8,500 pounds",
+    1.0
+   ],
+   [
+    "(includes passenger cars and light trucks).",
+    1.0
+   ],
+   [
+    "• Data are derived from vehicle",
+    1.0
+   ],
+   [
+    "odometer reading data. • Geographic coverage is the 50 states and the District of",
+    1.0
+   ],
+   [
+    "Columbia.",
+    1.0
+   ],
+   [
+    "Web Page: See http://www.eia.gov/totalenergy/data/monthly/#summary (Excel",
+    1.0
+   ],
+   [
+    "and CSV files) for all available annual data beginning in 2016.",
+    1.0
+   ],
+   [
+    "Source: • 2016-2022: Calculated by EIA using S&P Global Mobility Odometer",
+    1.0
+   ],
+   [
+    "data and Vehicles in Operation data. • 2023 forward: Calculated by EIA using",
+    0.984
+   ],
+   [
+    "S&P Global Vehicle Miles Traveled data and Vehicles in Operations data.",
+    1.0
+   ],
+   [
+    "U. S. Energy Information Administration / Monthly Energy Review November 2026",
+    1.0
+   ]
+  ],
+  "residual_ocr": []
  },
  {
   "id": "nchs-db510-data-table",
@@ -6835,19 +7213,19 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 17,
+   "text_boxes": 7,
    "tables": 0,
    "table_cells": 0,
-   "charts": 0,
-   "autoshapes": 11,
-   "pictures": 4,
-   "picture_area": 1.081,
+   "charts": 1,
+   "autoshapes": 0,
+   "pictures": 1,
+   "picture_area": 1.0,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 14
+   "objects": 0
   },
-  "ssim": 0.8367,
+  "ssim": 0.8019,
   "gt_chars": 212,
   "text_editable": 1.0,
   "text_baked": 0.0,
@@ -7169,21 +7547,21 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 62,
+   "text_boxes": 33,
    "tables": 0,
    "table_cells": 0,
-   "charts": 0,
-   "autoshapes": 25,
-   "pictures": 9,
-   "picture_area": 1.054,
+   "charts": 4,
+   "autoshapes": 15,
+   "pictures": 6,
+   "picture_area": 1.046,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 33
+   "objects": 20
   },
-  "ssim": 0.8685,
+  "ssim": 0.8714,
   "gt_chars": 719,
-  "text_editable": 1.0,
+  "text_editable": 0.9444,
   "text_baked": 0.0,
   "ghost_text": 0.0,
   "lines": [
@@ -7217,11 +7595,11 @@
    ],
    [
     "172K",
-    1.0
+    0.0
    ],
    [
     "149K",
-    1.0
+    0.0
    ],
    [
     "2.5M",
@@ -7229,15 +7607,15 @@
    ],
    [
     "1.6M",
-    1.0
+    0.0
    ],
    [
     "4.5M",
-    1.0
+    0.0
    ],
    [
     "3.4M",
-    1.0
+    0.0
    ],
    [
     "5–17",
@@ -7257,23 +7635,23 @@
    ],
    [
     "297K",
-    1.0
+    0.0
    ],
    [
     "296K",
-    1.0
+    0.0
    ],
    [
     "2.1M",
-    1.0
+    0.0
    ],
    [
     "2.4M",
-    1.0
+    0.0
    ],
    [
     "1.5M",
-    1.0
+    0.0
    ],
    [
     "2.0M",
@@ -7485,21 +7863,21 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 26,
+   "text_boxes": 9,
    "tables": 0,
    "table_cells": 0,
-   "charts": 0,
-   "autoshapes": 6,
-   "pictures": 4,
-   "picture_area": 1.294,
+   "charts": 1,
+   "autoshapes": 1,
+   "pictures": 3,
+   "picture_area": 1.253,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 9
+   "objects": 3
   },
-  "ssim": 0.9036,
+  "ssim": 0.9003,
   "gt_chars": 1000,
-  "text_editable": 0.9975,
+  "text_editable": 0.9955,
   "text_baked": 0.0,
   "ghost_text": 0.0,
   "lines": [
@@ -7565,7 +7943,7 @@
    ],
    [
     "1 39.7",
-    1.0
+    0.8
    ],
    [
     "40",
@@ -7589,7 +7967,7 @@
    ],
    [
     "1 27.0",
-    1.0
+    0.8
    ],
    [
     "21.0",
@@ -8071,8 +8449,240 @@
  {
   "id": "ja-digital-budget-p4",
   "category": "non-english",
-  "status": "failed",
-  "error": "<HTTPError 422: 'Unprocessable Entity'>"
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 55,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 13,
+   "pictures": 12,
+   "picture_area": 1.172,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 24
+  },
+  "ssim": 0.712,
+  "gt_chars": 875,
+  "text_editable": 0.9577,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "AIの活用環境の整備と利活用の促進",
+    1.0
+   ],
+   [
+    " 人口減少による人手不足が深刻化する我が国では、公共サービスを維持するためには、行政機関のAI利活用が不可欠。",
+    0.982
+   ],
+   [
+    " このため、令和８年度概算要求をして、デジタル庁がガバメントAIを構築し、政府等のAI実装を促進する。デジタル庁が構築",
+    0.983
+   ],
+   [
+    "した生成AI利用環境（“源内”）について、引き続き、デジタル庁全職員を対象とした利用実証を行うことで、先進的かつ安",
+    1.0
+   ],
+   [
+    "全・安心なAI活用を推進する。",
+    1.0
+   ],
+   [
+    " 同時に、政府全体の生成AIの利活用とリスク管理を表裏一体で推進する。",
+    0.971
+   ],
+   [
+    "ガバメントAIのイメージ",
+    1.0
+   ],
+   [
+    "ユーザー",
+    1.0
+   ],
+   [
+    "生成AI利用に係る",
+    1.0
+   ],
+   [
+    "リスク管理体制の整備",
+    0.0
+   ],
+   [
+    "デジタル庁内の生成AI利用環境",
+    1.0
+   ],
+   [
+    "（“源内”）のイメージ",
+    1.0
+   ],
+   [
+    "国の行政機関",
+    1.0
+   ],
+   [
+    "地方公共団体",
+    1.0
+   ],
+   [
+    "他省庁へのAIツール提供",
+    1.0
+   ],
+   [
+    "システム開発サポート",
+    1.0
+   ],
+   [
+    "政府によるAI 調達・利用等調査事業費",
+    0.944
+   ],
+   [
+    "Ｒ７年度開始（※）",
+    0.889
+   ],
+   [
+    "（※）R6年度補正予算を全額R7年度に繰り越したもの",
+    0.962
+   ],
+   [
+    "一括計上外",
+    1.0
+   ],
+   [
+    "「行政の進化と革新のための生成AIの調達・",
+    1.0
+   ],
+   [
+    "利活用に係るガイドライン」 （2025年5月） の運用・改定",
+    1.0
+   ],
+   [
+    "生成AIの効果的・安全な導入推進のため、以下に取り組む",
+    1.0
+   ],
+   [
+    " 「先進的AI利活用アドバイザリーボード」を活用した各府",
+    0.964
+   ],
+   [
+    "省庁への助言・ガイドラインの改定に係る検討",
+    0.952
+   ],
+   [
+    " 各府省庁から高リスクの生成AI導入相談を受ける「窓口」",
+    0.964
+   ],
+   [
+    "の運営",
+    1.0
+   ],
+   [
+    " 各府省庁CAIO（AI統括責任者）の取組支援",
+    0.957
+   ],
+   [
+    "デジタル庁の",
+    1.0
+   ],
+   [
+    "生成AI利用環境の縦横展開",
+    0.0
+   ],
+   [
+    "生成AI利活用環境整備および利活用推進事業",
+    1.0
+   ],
+   [
+    "Ｒ８年度開始（R5年度からR7年度にかけて検証を実施）",
+    1.0
+   ],
+   [
+    "一括計上",
+    1.0
+   ],
+   [
+    "生成AI利用環境（“源内”）の運用（2025年5月～）",
+    1.0
+   ],
+   [
+    "→デジタル庁職員による実証利用",
+    1.0
+   ],
+   [
+    "他省庁へのAIツール提供、システム開発サポート",
+    0.957
+   ],
+   [
+    "",
+    0.0
+   ],
+   [
+    "",
+    0.0
+   ],
+   [
+    "",
+    0.0
+   ],
+   [
+    "数万件規模の大量のパブリックコメント提出意見の整理",
+    1.0
+   ],
+   [
+    "支援",
+    1.0
+   ],
+   [
+    "闇バイト事件への対策として、SNS投稿から収集した数万",
+    1.0
+   ],
+   [
+    "件の犯罪実行者募集情報の分析力向上（警察庁と連携）",
+    1.0
+   ],
+   [
+    "旅費等内部管理共通システム（SEABIS）のマニュアル理",
+    1.0
+   ],
+   [
+    "解力向上",
+    1.0
+   ],
+   [
+    "生成AI評価用データセット",
+    1.0
+   ],
+   [
+    "の作成及び公開",
+    1.0
+   ],
+   [
+    "Ｒ８年度開始",
+    1.0
+   ],
+   [
+    "一括計上外",
+    1.0
+   ],
+   [
+    "公平かつ透明にモデル性能を",
+    1.0
+   ],
+   [
+    "比較できる環境の提供",
+    1.0
+   ],
+   [
+    "4",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "i"
+  ]
  },
  {
   "id": "ja-soumu-wp-p13",
@@ -8081,19 +8691,19 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 48,
+   "text_boxes": 37,
    "tables": 0,
    "table_cells": 0,
-   "charts": 0,
+   "charts": 1,
    "autoshapes": 1,
-   "pictures": 8,
-   "picture_area": 1.403,
+   "pictures": 5,
+   "picture_area": 1.139,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 8
+   "objects": 5
   },
-  "ssim": 0.8857,
+  "ssim": 0.8423,
   "gt_chars": 521,
   "text_editable": 0.9866,
   "text_baked": 0.0077,
@@ -8437,12 +9047,7 @@
    ]
   ],
   "residual_ocr": [
-   "イ",
-   "Ly",
-   "61.7",
-   "ーーーーーー",
-   "に",
-   "ーー"
+   "61.7"
   ]
  },
  {
@@ -8944,7 +9549,7 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 64,
+   "text_boxes": 34,
    "tables": 0,
    "table_cells": 0,
    "charts": 0,
@@ -8956,9 +9561,9 @@
    "bulleted_paragraphs": 0,
    "objects": 18
   },
-  "ssim": 0.6416,
+  "ssim": 0.6241,
   "gt_chars": 902,
-  "text_editable": 0.8104,
+  "text_editable": 0.949,
   "text_baked": 0.0,
   "ghost_text": 0.0,
   "lines": [
@@ -8968,11 +9573,11 @@
    ],
    [
     "マクロ経済環境やAI等のテクノロジーの進展や国際経済秩序の変容といった外部環境変化を踏まえ、新たに検討すべきアジェンダも含めて本",
-    0.0
+    0.984
    ],
    [
     "質的な政策課題を洗い出し、迅速に対応すべき課題については政策的措置を具体化。今期は、以下の4つの重点アジェンダを中心に議論。",
-    0.0
+    1.0
    ],
    [
     "① 好循環の実現のための「マクロ経済のあり方」",
@@ -9119,20 +9724,490 @@
     1.0
    ]
   ],
-  "residual_ocr": [
-   "ーーー",
-   "2",
-   ".",
-   "が",
-   ")",
-   "="
-  ]
+  "residual_ocr": []
  },
  {
   "id": "ja-meti-shinkijiku-p8",
   "category": "non-english",
-  "status": "failed",
-  "error": "<HTTPError 422: 'Unprocessable Entity'>"
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 98,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 13,
+   "pictures": 13,
+   "picture_area": 1.047,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 25
+  },
+  "ssim": 0.7774,
+  "gt_chars": 1149,
+  "text_editable": 0.9769,
+  "text_baked": 0.0,
+  "ghost_text": 0.0,
+  "lines": [
+   [
+    "実質GDP成長率の要因分解（国内変遷、海外比較） ※支出アプローチ",
+    0.984
+   ],
+   [
+    "⚫ 日本の実質GDP成長は、かつては家計消費が牽引してきたが、家計消費の陰りとともにGDP成長も低迷。",
+    0.98
+   ],
+   [
+    "2025年は家計消費が増加し、実質GDP成長率が1%を超えたが今後もこの傾向が続くか引き続き注視が必要。",
+    1.0
+   ],
+   [
+    "⚫ 米国・欧州では、家計消費の伸びが実質GDP成長率を牽引する一方、日本は0.1％にとどまる。",
+    0.978
+   ],
+   [
+    "⇒消費・内需の活性化は、「国内投資→賃上げ→消費→市場活性化→次の国内投資」の完成からも重要。",
+    1.0
+   ],
+   [
+    "実質GDP成長率",
+    1.0
+   ],
+   [
+    "(年平均)",
+    1.0
+   ],
+   [
+    "日本の実質GDP成長率の要因分解の変遷",
+    1.0
+   ],
+   [
+    "10%",
+    1.0
+   ],
+   [
+    "2.5%",
+    1.0
+   ],
+   [
+    "1.6%",
+    1.0
+   ],
+   [
+    "2.0%",
+    1.0
+   ],
+   [
+    "1.5%",
+    1.0
+   ],
+   [
+    "民間設備投資",
+    1.0
+   ],
+   [
+    "家計消費",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "1.0%",
+    1.0
+   ],
+   [
+    "5.3%",
+    0.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "2.7%",
+    1.0
+   ],
+   [
+    "1.5%",
+    1.0
+   ],
+   [
+    "1.0%",
+    1.0
+   ],
+   [
+    "投資",
+    1.0
+   ],
+   [
+    "1.2%",
+    1.0
+   ],
+   [
+    "1.1%",
+    1.0
+   ],
+   [
+    "1.0%",
+    1.0
+   ],
+   [
+    "0.8%",
+    1.0
+   ],
+   [
+    "1.6%",
+    1.0
+   ],
+   [
+    "1.1%",
+    1.0
+   ],
+   [
+    "2.2%",
+    1.0
+   ],
+   [
+    "1.4%",
+    0.0
+   ],
+   [
+    "0.9%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "2%",
+    1.0
+   ],
+   [
+    "0%",
+    1.0
+   ],
+   [
+    "1.2%",
+    1.0
+   ],
+   [
+    "2.0%",
+    1.0
+   ],
+   [
+    "1.8%",
+    1.0
+   ],
+   [
+    "4%",
+    1.0
+   ],
+   [
+    "2.3%",
+    1.0
+   ],
+   [
+    "0.4%",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "政府消費・投資",
+    0.857
+   ],
+   [
+    "6%",
+    1.0
+   ],
+   [
+    "（2010-24年の平均成長率）",
+    1.0
+   ],
+   [
+    "2.7%",
+    1.0
+   ],
+   [
+    "1.0%",
+    1.0
+   ],
+   [
+    "8%",
+    1.0
+   ],
+   [
+    "実質GDP成長率の国際比較",
+    1.0
+   ],
+   [
+    "実質GDP成長率",
+    1.0
+   ],
+   [
+    "（年平均）",
+    1.0
+   ],
+   [
+    "3.0%",
+    1.0
+   ],
+   [
+    "0.5%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "0.6%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "0.9%",
+    1.0
+   ],
+   [
+    "0.6%",
+    1.0
+   ],
+   [
+    "1.2%",
+    1.0
+   ],
+   [
+    "0.9%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "0.5%",
+    1.0
+   ],
+   [
+    "0.2%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "-0.2%",
+    1.0
+   ],
+   [
+    "0.1%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "0.7%",
+    1.0
+   ],
+   [
+    "0.8%",
+    1.0
+   ],
+   [
+    "0.0%",
+    1.0
+   ],
+   [
+    "-0.2%",
+    1.0
+   ],
+   [
+    "-0.1%",
+    1.0
+   ],
+   [
+    "0.5%",
+    1.0
+   ],
+   [
+    "0.4%",
+    1.0
+   ],
+   [
+    "（注）",
+    1.0
+   ],
+   [
+    "その他",
+    1.0
+   ],
+   [
+    "韓国",
+    1.0
+   ],
+   [
+    "米国",
+    1.0
+   ],
+   [
+    "0.6%",
+    1.0
+   ],
+   [
+    "-0.2%",
+    1.0
+   ],
+   [
+    "-0.1%",
+    1.0
+   ],
+   [
+    "-0.5%",
+    1.0
+   ],
+   [
+    "1960-1970 1970-1980 1980-1990 1990-2000 2000-2010 2010-2019 2019-2024 2024-2025 （年）",
+    1.0
+   ],
+   [
+    "（注） 1980年以前は「平成10年度国民経済計算（1990年基準）」、1981年から1994年までは「支出側GDP系列簡易遡及",
+    0.952
+   ],
+   [
+    "（2015年基準）」、1995年以降は「2025年10－12月期四半期別GDP速報（1次速報値）（20202年基準）」の",
+    0.966
+   ],
+   [
+    "データ。2020年データはコロナによる影響が大きいため、2010年-2024年は2019年でデータを区切りの期間として採用。",
+    0.984
+   ],
+   [
+    "（出所）内閣府「国民経済計算」",
+    1.0
+   ],
+   [
+    "0.4%",
+    1.0
+   ],
+   [
+    "-0.5%",
+    1.0
+   ],
+   [
+    "-1.0%",
+    1.0
+   ],
+   [
+    "-2%",
+    1.0
+   ],
+   [
+    "0.7%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "0.5%",
+    1.0
+   ],
+   [
+    "0.3%",
+    1.0
+   ],
+   [
+    "0.5%",
+    1.0
+   ],
+   [
+    "-0.1%",
+    1.0
+   ],
+   [
+    "0.8%",
+    1.0
+   ],
+   [
+    "カナダ",
+    1.0
+   ],
+   [
+    "家計消費",
+    1.0
+   ],
+   [
+    "英国",
+    1.0
+   ],
+   [
+    "フランス",
+    1.0
+   ],
+   [
+    "ドイツ",
+    1.0
+   ],
+   [
+    "日本",
+    1.0
+   ],
+   [
+    "イタリア",
+    1.0
+   ],
+   [
+    "実質GDP：2020年を基準とした現地通貨ベースの実質GDP（支出アプローチ）",
+    0.923
+   ],
+   [
+    "家計消費：2020年を基準とした現地通貨ベースの家計最終消費支出（Final consumption expenditure of households）、総固定資",
+    0.974
+   ],
+   [
+    "本形成（Gross fixed capital formation）",
+    1.0
+   ],
+   [
+    "韓国、米国のみ2010-2023年の平均成長率を計算",
+    1.0
+   ],
+   [
+    "（出所）日本：内閣府「国民経済計算」（2025年10-12月期第1次速報2026年2月16日（2020年基準））、他国：OECD Statを基に作成。",
+    0.945
+   ],
+   [
+    "8",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "そ",
+   "Li"
+  ]
  },
  {
   "id": "zht-ey-2026jan-p12",
@@ -9141,21 +10216,21 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 38,
+   "text_boxes": 13,
    "tables": 0,
    "table_cells": 0,
    "charts": 0,
    "autoshapes": 5,
-   "pictures": 24,
-   "picture_area": 1.142,
+   "pictures": 25,
+   "picture_area": 1.147,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 28
+   "objects": 29
   },
-  "ssim": 0.8302,
+  "ssim": 0.8653,
   "gt_chars": 167,
-  "text_editable": 0.6735,
+  "text_editable": 0.982,
   "text_baked": 0.024,
   "ghost_text": 0.024,
   "lines": [
@@ -9181,19 +10256,19 @@
    ],
    [
     "開放旅宿業及商港碼頭業",
-    0.0
+    1.0
    ],
    [
     "引進外國技術人力",
-    0.0
+    1.0
    ],
    [
     "雇主得聘僱外國人技術",
-    0.0
+    1.0
    ],
    [
     "人力且直接從海外引進",
-    0.0
+    1.0
    ],
    [
     "放寬外國技術人力留用上限",
@@ -9213,11 +10288,11 @@
    ],
    [
     "設立「跨國勞動力延攬中",
-    0.0
+    1.0
    ],
    [
     "心」,強化直接招募流程",
-    0.909
+    1.0
    ],
    [
     "惟115年度預算未審議通過，",
@@ -9225,7 +10300,7 @@
    ],
    [
     "將影響設立延攬中心",
-    0.941
+    1.0
    ],
    [
     "12",
@@ -9237,15 +10312,226 @@
    "au",
    "1)",
    "1)",
-   "[1",
    "|NY"
   ]
  },
  {
   "id": "zht-ey-2026jan-p3",
   "category": "non-english",
-  "status": "failed",
-  "error": "<HTTPError 422: 'Unprocessable Entity'>"
+  "status": "ok",
+  "opens": true,
+  "native": {
+   "slides": 1,
+   "text_boxes": 44,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 0,
+   "autoshapes": 3,
+   "pictures": 10,
+   "picture_area": 1.631,
+   "full_slide_picture": true,
+   "groups": 0,
+   "bulleted_paragraphs": 0,
+   "objects": 12
+  },
+  "ssim": 0.8826,
+  "gt_chars": 192,
+  "text_editable": 0.9896,
+  "text_baked": 0.0208,
+  "ghost_text": 0.0208,
+  "lines": [
+   [
+    "最低(基本)工資連續10年調漲",
+    1.0
+   ],
+   [
+    "29,500",
+    1.0
+   ],
+   [
+    "28,590",
+    1.0
+   ],
+   [
+    "27,470",
+    1.0
+   ],
+   [
+    "月薪總調幅",
+    1.0
+   ],
+   [
+    "47.4%",
+    1.0
+   ],
+   [
+    "月",
+    1.0
+   ],
+   [
+    "23,100",
+    1.0
+   ],
+   [
+    "薪",
+    1.0
+   ],
+   [
+    "24,000",
+    0.833
+   ],
+   [
+    "25,250",
+    1.0
+   ],
+   [
+    "196",
+    1.0
+   ],
+   [
+    "23,800",
+    1.0
+   ],
+   [
+    "22,000",
+    1.0
+   ],
+   [
+    "190",
+    1.0
+   ],
+   [
+    "21,009",
+    1.0
+   ],
+   [
+    "183",
+    1.0
+   ],
+   [
+    "20,008",
+    0.833
+   ],
+   [
+    "168",
+    1.0
+   ],
+   [
+    "158",
+    1.0
+   ],
+   [
+    "時",
+    1.0
+   ],
+   [
+    "時薪總調幅",
+    1.0
+   ],
+   [
+    "63.3%",
+    1.0
+   ],
+   [
+    "140",
+    1.0
+   ],
+   [
+    "120",
+    1.0
+   ],
+   [
+    "126",
+    1.0
+   ],
+   [
+    "176",
+    1.0
+   ],
+   [
+    "160",
+    1.0
+   ],
+   [
+    "150",
+    1.0
+   ],
+   [
+    "薪",
+    1.0
+   ],
+   [
+    "247萬人",
+    1.0
+   ],
+   [
+    "受惠",
+    1.0
+   ],
+   [
+    "26,400",
+    1.0
+   ],
+   [
+    "133",
+    1.0
+   ],
+   [
+    "單位：新臺幣(元)",
+    1.0
+   ],
+   [
+    "105",
+    1.0
+   ],
+   [
+    "106",
+    1.0
+   ],
+   [
+    "107",
+    1.0
+   ],
+   [
+    "108",
+    1.0
+   ],
+   [
+    "109",
+    1.0
+   ],
+   [
+    "110",
+    1.0
+   ],
+   [
+    "111",
+    1.0
+   ],
+   [
+    "112",
+    1.0
+   ],
+   [
+    "113",
+    1.0
+   ],
+   [
+    "114",
+    1.0
+   ],
+   [
+    "115 年",
+    1.0
+   ],
+   [
+    "3",
+    1.0
+   ]
+  ],
+  "residual_ocr": [
+   "10年調"
+  ]
  },
  {
   "id": "zh-zenodo-geoint-p3",
@@ -9254,7 +10540,7 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 16,
+   "text_boxes": 14,
    "tables": 0,
    "table_cells": 0,
    "charts": 0,
@@ -9266,7 +10552,7 @@
    "bulleted_paragraphs": 0,
    "objects": 11
   },
-  "ssim": 0.9312,
+  "ssim": 0.9318,
   "gt_chars": 222,
   "text_editable": 1.0,
   "text_baked": 0.0,
@@ -9876,35 +11162,35 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 10,
+   "text_boxes": 13,
    "tables": 1,
-   "table_cells": 20,
+   "table_cells": 22,
    "charts": 0,
    "autoshapes": 4,
-   "pictures": 40,
-   "picture_area": 1.226,
+   "pictures": 6,
+   "picture_area": 1.162,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 44
+   "objects": 10
   },
-  "ssim": 0.8053,
+  "ssim": 0.7783,
   "gt_chars": 472,
-  "text_editable": 0.6314,
-  "text_baked": 0.1038,
-  "ghost_text": 0.0042,
+  "text_editable": 0.9958,
+  "text_baked": 0.0191,
+  "ghost_text": 0.0148,
   "lines": [
    [
     "Bibliometric 데이터 소스",
-    0.706
+    1.0
    ],
    [
     ">> 과학계량분석에 사용되는 주요 데이터 소스",
-    0.0
+    0.9
    ],
    [
     "<데이터 소스 주요 특성 비교>",
-    0.0
+    1.0
    ],
    [
     "Feature",
@@ -9924,7 +11210,7 @@
    ],
    [
     "제공자",
-    0.0
+    1.0
    ],
    [
     "Clarivate Analytics",
@@ -9940,47 +11226,47 @@
    ],
    [
     "색인",
-    0.0
+    1.0
    ],
    [
     "선택성",
-    0.0
+    1.0
    ],
    [
     "(Journal Impact Factor 기반)",
-    0.913
+    1.0
    ],
    [
     "선택성 + 포괄성",
-    0.0
+    1.0
    ],
    [
     "포괄성, 다양성, 투명성",
-    0.0
+    1.0
    ],
    [
     "데이터 범위",
-    0.0
+    1.0
    ],
    [
     "문헌 약 9천만 건",
-    0.0
+    1.0
    ],
    [
     "21,000여 종 핵심 저널(SCI)",
-    0.353
+    1.0
    ],
    [
     "문헌 약 9천 4백만 건",
-    0.0
+    1.0
    ],
    [
     "27,000여 종 핵심 저널",
-    0.5
+    1.0
    ],
    [
     "저자 및 기관 필드",
-    0.0
+    1.0
    ],
    [
     "✓ Researcher ID",
@@ -10008,7 +11294,7 @@
    ],
    [
     "분류 체계",
-    0.0
+    1.0
    ],
    [
     "WoS Subject Category",
@@ -10016,11 +11302,11 @@
    ],
    [
     "(저널 분류 기반),",
-    0.0
+    1.0
    ],
    [
     "Citation Topics(인용 기반)",
-    0.4
+    1.0
    ],
    [
     "All Science Journal Codes",
@@ -10028,7 +11314,7 @@
    ],
    [
     "(저널 분류 기반)",
-    0.0
+    1.0
    ],
    [
     "Topics",
@@ -10036,15 +11322,15 @@
    ],
    [
     "(인용 기반)",
-    0.0
+    1.0
    ],
    [
     "문헌(works) 약 2억 7천만 건",
-    0.0
+    1.0
    ],
    [
     "다양한 소스 취합",
-    0.0
+    1.0
    ],
    [
     "(Crossref, DOAJ, ROR, ORCID,",
@@ -10052,7 +11338,7 @@
    ],
    [
     "Unpaywell, PubMed, ISSN, arXiv 등)",
-    0.966
+    1.0
    ],
    [
     "5",
@@ -10060,37 +11346,8 @@
    ]
   ],
   "residual_ocr": [
-   ">)과학계",
-   "량",
-   "에사용되는주요데이터소스",
-   "e",
-   "부서",
-   "연구에서",
-   "저토저ㅇ",
-   "~",
-   "로사용되어",
-   "와더언요",
-   "AL",
-   "OHO",
-   "데이터AA",
-   "과학계",
-   "e",
-   "오픈",
-   "을구하는",
-   "v",
-   "데이터는및전체데이터베이스",
-   "무료다운로드",
-   "9EAN",
-   "<데이터AA주",
-   "=O",
-   "비교>",
-   "제공자",
-   "선택성",
-   "선택성+포괄성",
-   "9천만",
-   "4백만",
-   "다양한",
-   "필드"
+   ">>",
+   "선택성+포괄성"
   ]
  },
  {
@@ -10324,7 +11581,7 @@
    "bulleted_paragraphs": 0,
    "objects": 9
   },
-  "ssim": 0.7453,
+  "ssim": 0.7517,
   "gt_chars": 769,
   "text_editable": 1.0,
   "text_baked": 0.0,
@@ -10632,9 +11889,9 @@
    "bulleted_paragraphs": 0,
    "objects": 2
   },
-  "ssim": 0.8517,
+  "ssim": 0.8751,
   "gt_chars": 267,
-  "text_editable": 0.9326,
+  "text_editable": 1.0,
   "text_baked": 0.0,
   "ghost_text": 0.0,
   "lines": [
@@ -10668,7 +11925,7 @@
    ],
    [
     "0%",
-    0.0
+    1.0
    ],
    [
     "Very Dissatisfied",
@@ -10680,11 +11937,11 @@
    ],
    [
     "20%",
-    0.0
+    1.0
    ],
    [
     "40%",
-    0.0
+    1.0
    ],
    [
     "Neutral",
@@ -10696,11 +11953,11 @@
    ],
    [
     "60%",
-    0.0
+    1.0
    ],
    [
     "80%",
-    0.0
+    1.0
    ],
    [
     "Very Satisfied",
@@ -10708,7 +11965,7 @@
    ],
    [
     "100%",
-    0.0
+    1.0
    ]
   ],
   "residual_ocr": []
@@ -10720,22 +11977,22 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 35,
+   "text_boxes": 34,
    "tables": 0,
    "table_cells": 0,
-   "charts": 1,
-   "autoshapes": 3,
-   "pictures": 5,
-   "picture_area": 1.261,
+   "charts": 2,
+   "autoshapes": 0,
+   "pictures": 3,
+   "picture_area": 1.203,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 7
+   "objects": 2
   },
-  "ssim": 0.9109,
+  "ssim": 0.9187,
   "gt_chars": 663,
-  "text_editable": 0.9819,
-  "text_baked": 0.0,
+  "text_editable": 1.0,
+  "text_baked": 0.0121,
   "ghost_text": 0.0,
   "lines": [
    [
@@ -10864,19 +12121,19 @@
    ],
    [
     "300",
-    0.0
+    1.0
    ],
    [
     "400",
-    0.0
+    1.0
    ],
    [
     "500",
-    0.0
+    1.0
    ],
    [
     "600",
-    0.0
+    1.0
    ],
    [
     "700",
@@ -11095,7 +12352,9 @@
     1.0
    ]
   ],
-  "residual_ocr": []
+  "residual_ocr": [
+   "o12345 67"
+  ]
  },
  {
   "id": "ai-en-title-illus",
@@ -11355,19 +12614,19 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 8,
-   "tables": 1,
-   "table_cells": 10,
-   "charts": 0,
-   "autoshapes": 6,
-   "pictures": 4,
-   "picture_area": 1.027,
+   "text_boxes": 3,
+   "tables": 0,
+   "table_cells": 0,
+   "charts": 1,
+   "autoshapes": 1,
+   "pictures": 3,
+   "picture_area": 1.026,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 10
+   "objects": 3
   },
-  "ssim": 0.8651,
+  "ssim": 0.8256,
   "gt_chars": 134,
   "text_editable": 1.0,
   "text_baked": 0.0,
@@ -11463,19 +12722,19 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 35,
+   "text_boxes": 5,
    "tables": 0,
    "table_cells": 0,
-   "charts": 0,
-   "autoshapes": 2,
-   "pictures": 4,
-   "picture_area": 1.496,
+   "charts": 1,
+   "autoshapes": 0,
+   "pictures": 2,
+   "picture_area": 1.006,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 5
+   "objects": 1
   },
-  "ssim": 0.8896,
+  "ssim": 0.8122,
   "gt_chars": 218,
   "text_editable": 1.0,
   "text_baked": 0.0,
@@ -11683,23 +12942,23 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 11,
+   "text_boxes": 8,
    "tables": 0,
    "table_cells": 0,
-   "charts": 0,
-   "autoshapes": 0,
-   "pictures": 8,
-   "picture_area": 1.111,
+   "charts": 1,
+   "autoshapes": 1,
+   "pictures": 13,
+   "picture_area": 1.167,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 7
+   "objects": 13
   },
-  "ssim": 0.8843,
+  "ssim": 0.8505,
   "gt_chars": 260,
   "text_editable": 1.0,
-  "text_baked": 0.0,
-  "ghost_text": 0.0,
+  "text_baked": 0.0154,
+  "ghost_text": 0.0154,
   "lines": [
    [
     "Where Our Water Goes",
@@ -11770,7 +13029,15 @@
     1.0
    ]
   ],
-  "residual_ocr": []
+  "residual_ocr": [
+   "@",
+   ".",
+   "ve",
+   "3",
+   "it",
+   "or,",
+   "<3"
+  ]
  },
  {
   "id": "ai-en-sketch",
@@ -12051,19 +13318,19 @@
   "opens": true,
   "native": {
    "slides": 1,
-   "text_boxes": 15,
+   "text_boxes": 11,
    "tables": 0,
    "table_cells": 0,
-   "charts": 0,
+   "charts": 1,
    "autoshapes": 3,
-   "pictures": 13,
-   "picture_area": 1.233,
+   "pictures": 12,
+   "picture_area": 1.08,
    "full_slide_picture": true,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 15
+   "objects": 14
   },
-  "ssim": 0.9271,
+  "ssim": 0.9052,
   "gt_chars": 131,
   "text_editable": 1.0,
   "text_baked": 0.0,
@@ -12131,7 +13398,8 @@
    ]
   ],
   "residual_ocr": [
-   "ai]"
+   "ai]",
+   "4"
   ]
  }
 ]

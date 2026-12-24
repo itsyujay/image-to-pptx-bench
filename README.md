@@ -11,10 +11,19 @@ AI-generated slides, which we made and label as such), the scoring uses componen
 own output (Tesseract for reading text), LayerUndo's failures and weak categories are reported like everyone
 else's, and everything needed to rerun or check the numbers is in this repository.
 
-Tested on 2026-12-21. Results: [results/README.md](results/README.md).
+Other tools tested on 2026-12-21, LayerUndo again on 2026-12-24. Results: [results/README.md](results/README.md).
 
 **Correction, 2026-12-24:** *Objects / page* counted the text boxes of DeckEdit and CopySlides as shapes. Recounted
 from the same files: DeckEdit 0 (was 14.5), CopySlides 6 (was 17). No other number changed.
+
+**LayerUndo rerun, 2026-12-24.** LayerUndo's row is from engine 22e9bcd; the first run (c5a84f6) scored 57 of 61
+pages, 0.91 text editable, 2 of 14 charts. Read the change with two things in mind:
+
+- The new engine was developed with these 61 pages at hand, so they are no longer unseen for LayerUndo. The other
+  tools' files are those of 2026-12-21; they may have improved since.
+- The scorer now also counts what a native chart writes itself: the numbers on its axes, and values the way its labels
+  format them (205k, 28%). The rule is the same for every tool, and every tool was scored again with it, but only
+  LayerUndo builds native charts, so only its row moves: 0.99 instead of 0.98 with the old rule.
 
 ## Results
 
@@ -29,7 +38,7 @@ them in the per-subset tables in [results/README.md](results/README.md), not her
 | deckedit | 15 / 15 | 0.80 | 0.14 | 0.01 | 0.83 | 0 | 0/4 | 0/3 |
 | editableppt | 2 / 2 | 0.99 | 0.00 | 0.00 | 0.80 | 9 | 0/0 | 0/0 |
 | gptsci | 4 / 4 | 1.00 | 0.00 | 0.00 | 0.66 | 11.80 | 2/2 | 0/0 |
-| layerundo | 57 / 61 | 0.91 | 0.01 | 0.00 | 0.85 | 11.40 | 8/14 | 2/14 |
+| layerundo | 61 / 61 | 0.99 | 0.00 | 0.00 | 0.85 | 10.30 | 8/14 | 10/14 |
 | picture-only | 61 / 61 | 0.00 | 0.83 | 0.00 | 0.97 | 0 | 0/14 | 0/14 |
 
 **The 15 pages DeckEdit was run on** (same pages for every row):
@@ -40,7 +49,7 @@ Pages: `nasa-burstcube-title`, `cdc-vitalsigns-sepsis`, `epa-sensors-thresholds-
 |---|---|---|---|---|---|---|---|---|
 | 2pptx-oss | 15 / 15 | 0.97 | 0.00 | 0.00 | 0.83 | 0 | 0/4 | 0/3 |
 | deckedit | 15 / 15 | 0.80 | 0.14 | 0.01 | 0.83 | 0 | 0/4 | 0/3 |
-| layerundo | 15 / 15 | 0.94 | 0.01 | 0.00 | 0.86 | 11.40 | 4/4 | 0/3 |
+| layerundo | 15 / 15 | 0.99 | 0.01 | 0.01 | 0.85 | 8.80 | 4/4 | 3/3 |
 | picture-only | 15 / 15 | 0.00 | 0.81 | 0.00 | 0.96 | 0 | 0/4 | 0/3 |
 
 What the columns mean (details in [METRICS.md](METRICS.md)):
@@ -59,13 +68,13 @@ What the columns mean (details in [METRICS.md](METRICS.md)):
 These are our reading of the numbers and of the side-by-side images in `samples/compare/`. Small free tiers
 mean several tools were tried on 1–17 pages only; treat those rows as anecdotes.
 
-- **Text is mostly solved.** All tools except DeckEdit made 92–100 % of the page's text editable and left almost
-  none of it readable in pictures (DeckEdit: 80 % editable, 14 % left in pictures, on its 15 pages). On text alone the open-source 2pptx (0.99 over all 61
-  pages) does better than LayerUndo (0.91).
+- **Text is mostly solved.** All tools except DeckEdit made 97–100 % of the page's text editable and left almost
+  none of it readable in pictures (DeckEdit: 80 % editable, 14 % left in pictures, on its 15 pages). Over all 61 pages
+  LayerUndo and the open-source 2pptx are level (0.99).
 - **Where the tools differ is everything else.** The 2pptx tools and DeckEdit keep everything except text as one
   background picture (0 movable objects, no native tables). LayerUndo, EditablePPT, CopySlides and
   Edit in PPT split out pictures and shapes (6–12 objects per page). Native tables: LayerUndo 8 of 14 table
-  pages, Edit in PPT 2 of 2; the others 0. Native charts: LayerUndo 2 of 14 chart pages; nobody else.
+  pages, Edit in PPT 2 of 2; the others 0. Native charts: LayerUndo 10 of 14 chart pages; nobody else.
 - **SSIM is close for everyone (0.80–0.87)** except Edit in PPT (0.66 on 4 pages: it re-lays the page out on a
   template), and all are well below the picture-only baseline (0.97), which edits nothing.
 - **DeckEdit** runs in the browser on WebGPU; on our machine (no GPU) it took ~8 minutes a page and could not
@@ -73,26 +82,25 @@ mean several tools were tried on 1–17 pages only; treat those rows as anecdote
 
 ### Where LayerUndo is weak
 
-- **It crashed on 4 of 61 pages** (`eia-mer-ldv-miles-table`, `ja-digital-budget-p4`, `ja-meti-shinkijiku-p8`,
-  `zht-ey-2026jan-p3`): the engine computes a font size below 1 pt for tiny text and the .pptx writer rejects it.
-  No other tool failed a page because of its own engine.
-- **Non-English text: 0.70 editable** (2pptx open source: 0.96). The Korean table page is the worst (0.63: Hangul
-  read as wrong or mixed characters, highlight fills lost); dense Japanese government slides come out with
-  overlapping lines (`ja-meti-shinkijiku-p3`, SSIM 0.64).
-- **Tables: 0.85 editable** against 0.99 for the 2pptx tools, and it built tables where there are none (a 1969
-  bar chart and an AI bar chart became tables), while missing real ones (the NCHS and arXiv tables, the scanned
-  budget table).
-- **Charts are rarely rebuilt as charts** (2 of 14); most charts come out as shapes and text boxes.
-- **Styling**: bold/underline emphasis inside a line and serif title fonts are often lost (see
-  `samples/compare/ja-soumu-wp-p7.jpg`, `samples/layerundo/ai-en-title-illus.jpg`).
-- Faint ghosts of the original text remain under some text boxes (ghost text 1–10 % on 5 pages; the metric misses fainter ones that are still visible in `samples/`).
-
+- **Text in two colours or sizes on one line.** On `zht-ey-2026jan-p12` half of the title is repeated in small type and
+  "100%" is written twice; two panels that touch became one shape.
+- **Dense Japanese pages.** Nearly all the text is there, but one line runs across the page over others
+  (`ja-meti-shinkijiku-p3`, SSIM 0.62). The open-source 2pptx keeps slightly more of the text on five of the six
+  Japanese pages.
+- **Six of 14 table pages have no native table**: the scanned and typewritten ones, the EIA, NCHS and arXiv tables, and a
+  Japanese budget table. Their text is editable, in separate boxes. A 1969 bar chart became a table.
+- **Four of 14 chart pages have no native chart**: bars above and below zero, a 3-D pie, and two small charts on dense
+  government slides. On `eia-electricity-generation-change` the bars came back as loose shapes with pieces missing.
+  *Native charts* counts pages with at least one chart: on `census-disability-across-us` four of six were rebuilt.
+- **Values are not scored.** Where a chart has no printed numbers, its values are measured from the picture.
+- **Styling**: italics, underlines and bold inside a line are often lost. Highlighted words can show the old letters
+  underneath (`ko-zenodo-openalex-p5`). Ghost text is 1–10 % on 7 pages, and the metric misses fainter traces.
 
 ## Tools
 
 | Tool (as it names itself) | Row | How it was run on 2026-12-21 | Pages | Version |
 |---|---|---|---|---|
-| LayerUndo | `layerundo` | LayerUndo's engine container, the same image the site and its API use (`scripts/runners/layerundo.py --engine`) | 61 | engine c5a84f6 |
+| LayerUndo | `layerundo` | LayerUndo's engine container, the same image the site and its API use (`scripts/runners/layerundo.py --engine`), on 2026-12-24 | 61 | engine 22e9bcd |
 | editable-ppt-2pptx (2pptx, open source, MIT) | `2pptx-oss` | default mode, CPU, no API keys, in Docker (`docker/2pptx-oss/`) | 61 | e1b0edf |
 | 2pptx | `2pptx-web` | 2pptx.com, signed in, **Standard** mode (free; the site's default, Full-element, is paid after 2 trial pages). Free cap: 20 files a day; 3 of our 20 went to testing the flow, and one page (`zht-ey-2026jan-p12`) was re-cut after the run and not redone | 16 | web build 20261220 |
 | DeckEdit | `deckedit` | deckedit.com, no account, default .pptx conversion, headless Chromium with software WebGPU. 5 of 20 pages stalled (no GPU here) and are counted as not run | 15 | 3.75.0 |
@@ -158,7 +166,7 @@ Runners used here:
   read a saved Playwright session from `STATE`). Web interfaces change, so expect to adjust selectors.
 - `scripts/runners/picture_only.py` (the baseline).
 
-The converted .pptx files we scored are attached to the release as `outputs-2026-12-21.zip`; `samples/` has a
+The converted .pptx files we scored are attached to the releases (`outputs-2026-12-21.zip`; LayerUndo's of the rerun: `layerundo-2026-12-24.zip`); `samples/` has a
 side-by-side image per tool and page (page | rendered output | output with editable text removed).
 
 To add a tool, convert every file in `corpus/pages/` with its default settings, save the results under
