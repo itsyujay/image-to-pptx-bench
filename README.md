@@ -168,7 +168,7 @@ Runners used here:
   read a saved Playwright session from `STATE`). Web interfaces change, so expect to adjust selectors.
 - `scripts/runners/picture_only.py` (the baseline).
 
-The converted .pptx files we scored are attached to the releases (`outputs-2026-12-21.zip`; LayerUndo's of the rerun: `layerundo-2026-12-24.zip`); `samples/` has a
+The converted .pptx files we scored are attached to the releases (`outputs-2026-12-21.zip`; LayerUndo's of the latest rerun: `layerundo-2026-12-24b.zip`); `samples/` has a
 side-by-side image per tool and page (page | rendered output | output with editable text removed).
 
 To add a tool, convert every file in `corpus/pages/` with its default settings, save the results under
