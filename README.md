@@ -13,6 +13,9 @@ else's, and everything needed to rerun or check the numbers is in this repositor
 
 Tested on 2026-12-21. Results: [results/README.md](results/README.md).
 
+**Correction, 2026-12-24:** *Objects / page* counted the text boxes of DeckEdit and CopySlides as shapes. Recounted
+from the same files: DeckEdit 0 (was 14.5), CopySlides 6 (was 17). No other number changed.
+
 ## Results
 
 All 61 pages (tools with a small free tier ran only some of them; their "Pages" column says how many — compare
@@ -22,8 +25,8 @@ them in the per-subset tables in [results/README.md](results/README.md), not her
 |---|---|---|---|---|---|---|---|---|
 | 2pptx-oss | 61 / 61 | 0.99 | 0.00 | 0.00 | 0.82 | 0 | 0/14 | 0/14 |
 | 2pptx-web | 16 / 16 | 0.97 | 0.00 | 0.00 | 0.84 | 0 | 0/5 | 0/4 |
-| copyslides | 1 / 1 | 1.00 | 0.00 | 0.00 | 0.87 | 17 | 0/0 | 0/0 |
-| deckedit | 15 / 15 | 0.80 | 0.14 | 0.01 | 0.83 | 14.50 | 0/4 | 0/3 |
+| copyslides | 1 / 1 | 1.00 | 0.00 | 0.00 | 0.87 | 6 | 0/0 | 0/0 |
+| deckedit | 15 / 15 | 0.80 | 0.14 | 0.01 | 0.83 | 0 | 0/4 | 0/3 |
 | editableppt | 2 / 2 | 0.99 | 0.00 | 0.00 | 0.80 | 9 | 0/0 | 0/0 |
 | gptsci | 4 / 4 | 1.00 | 0.00 | 0.00 | 0.66 | 11.80 | 2/2 | 0/0 |
 | layerundo | 57 / 61 | 0.91 | 0.01 | 0.00 | 0.85 | 11.40 | 8/14 | 2/14 |
@@ -36,7 +39,7 @@ Pages: `nasa-burstcube-title`, `cdc-vitalsigns-sepsis`, `epa-sensors-thresholds-
 | Tool | Pages ok / run | Text editable ↑ | Text baked ↓ | Ghost text ↓ | SSIM ↑ | Objects / page | Native tables | Native charts |
 |---|---|---|---|---|---|---|---|---|
 | 2pptx-oss | 15 / 15 | 0.97 | 0.00 | 0.00 | 0.83 | 0 | 0/4 | 0/3 |
-| deckedit | 15 / 15 | 0.80 | 0.14 | 0.01 | 0.83 | 14.50 | 0/4 | 0/3 |
+| deckedit | 15 / 15 | 0.80 | 0.14 | 0.01 | 0.83 | 0 | 0/4 | 0/3 |
 | layerundo | 15 / 15 | 0.94 | 0.01 | 0.00 | 0.86 | 11.40 | 4/4 | 0/3 |
 | picture-only | 15 / 15 | 0.00 | 0.81 | 0.00 | 0.96 | 0 | 0/4 | 0/3 |
 
@@ -59,9 +62,9 @@ mean several tools were tried on 1–17 pages only; treat those rows as anecdote
 - **Text is mostly solved.** All tools except DeckEdit made 92–100 % of the page's text editable and left almost
   none of it readable in pictures (DeckEdit: 80 % editable, 14 % left in pictures, on its 15 pages). On text alone the open-source 2pptx (0.99 over all 61
   pages) does better than LayerUndo (0.91).
-- **Where the tools differ is everything else.** The 2pptx tools keep everything except text as one cleaned
-  background picture (0 movable objects, no native tables). LayerUndo, DeckEdit, EditablePPT, CopySlides and
-  Edit in PPT split out pictures and shapes (9–18 objects per page). Native tables: LayerUndo 8 of 14 table
+- **Where the tools differ is everything else.** The 2pptx tools and DeckEdit keep everything except text as one
+  background picture (0 movable objects, no native tables). LayerUndo, EditablePPT, CopySlides and
+  Edit in PPT split out pictures and shapes (6–12 objects per page). Native tables: LayerUndo 8 of 14 table
   pages, Edit in PPT 2 of 2; the others 0. Native charts: LayerUndo 2 of 14 chart pages; nobody else.
 - **SSIM is close for everyone (0.80–0.87)** except Edit in PPT (0.66 on 4 pages: it re-lays the page out on a
   template), and all are well below the picture-only baseline (0.97), which edits nothing.

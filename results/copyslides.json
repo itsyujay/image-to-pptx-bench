@@ -322,13 +322,13 @@
    "tables": 0,
    "table_cells": 0,
    "charts": 0,
-   "autoshapes": 11,
+   "autoshapes": 0,
    "pictures": 6,
    "picture_area": 0.633,
    "full_slide_picture": false,
    "groups": 0,
    "bulleted_paragraphs": 0,
-   "objects": 17
+   "objects": 6
   },
   "ssim": 0.8655,
   "gt_chars": 170,

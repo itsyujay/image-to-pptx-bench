@@ -111,6 +111,19 @@ def chart_texts(ch) -> list[str]:
     return [t for t in out if t]
 
 
+def plain_text_box(sh) -> bool:
+    """Text with no visible fill, outline or theme style: a text box, whether or not the file marks it txBox="1"
+    (PptxGenJS does not, and python-pptx then reports an AUTO_SHAPE)."""
+    if not (getattr(sh, "has_text_frame", False) and sh.has_text_frame and sh.text_frame.text.strip()):
+        return False
+    sp = sh._element.spPr
+    fills = ("solidFill", "gradFill", "blipFill", "pattFill", "grpFill")
+    ln = sp.find(f"{A}ln")
+    return (not any(sp.find(f"{A}{k}") is not None for k in fills)
+            and (ln is None or not any(ln.find(f"{A}{k}") is not None for k in fills))
+            and sh._element.find(f"{P}style") is None)
+
+
 def inventory(prs: Presentation, idx: int):
     slide = prs.slides[idx]
     area = float(prs.slide_width * prs.slide_height)
@@ -148,7 +161,10 @@ def inventory(prs: Presentation, idx: int):
                 pass
         elif st in (MSO_SHAPE_TYPE.AUTO_SHAPE, MSO_SHAPE_TYPE.FREEFORM, MSO_SHAPE_TYPE.LINE) or \
                 sh.__class__.__name__ == "Connector":
-            inv["autoshapes"] += 1
+            # a plain rectangle over the whole slide is its background, not an object
+            covers = (sh.width or 0) * (sh.height or 0) >= 0.9 * area
+            if not plain_text_box(sh) and not covers:
+                inv["autoshapes"] += 1
         if getattr(sh, "has_text_frame", False) and sh.has_text_frame and sh.text_frame.text.strip():
             inv["text_boxes"] += 1
             texts.append(sh.text_frame.text)
