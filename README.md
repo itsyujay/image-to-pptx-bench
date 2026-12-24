@@ -16,8 +16,8 @@ Other tools tested on 2026-12-21, LayerUndo again on 2026-12-24. Results: [resul
 **Correction, 2026-12-24:** *Objects / page* counted the text boxes of DeckEdit and CopySlides as shapes. Recounted
 from the same files: DeckEdit 0 (was 14.5), CopySlides 6 (was 17). No other number changed.
 
-**LayerUndo rerun, 2026-12-24.** LayerUndo's row is from engine 22e9bcd; the first run (c5a84f6) scored 57 of 61
-pages, 0.91 text editable, 2 of 14 charts. Read the change with two things in mind:
+**LayerUndo rerun, 2026-12-24.** LayerUndo's row is from engine 4295a53; the first run (c5a84f6) scored 57 of 61
+pages, 0.91 text editable, 2 of 14 charts; an earlier rerun the same day (22e9bcd) had 8 of 14 tables. Read the change with two things in mind:
 
 - The new engine was developed with these 61 pages at hand, so they are no longer unseen for LayerUndo. The other
   tools' files are those of 2026-12-21; they may have improved since.
@@ -38,7 +38,7 @@ them in the per-subset tables in [results/README.md](results/README.md), not her
 | deckedit | 15 / 15 | 0.80 | 0.14 | 0.01 | 0.83 | 0 | 0/4 | 0/3 |
 | editableppt | 2 / 2 | 0.99 | 0.00 | 0.00 | 0.80 | 9 | 0/0 | 0/0 |
 | gptsci | 4 / 4 | 1.00 | 0.00 | 0.00 | 0.66 | 11.80 | 2/2 | 0/0 |
-| layerundo | 61 / 61 | 0.99 | 0.00 | 0.00 | 0.85 | 10.30 | 8/14 | 10/14 |
+| layerundo | 61 / 61 | 0.99 | 0.00 | 0.00 | 0.85 | 9.70 | 14/14 | 10/14 |
 | picture-only | 61 / 61 | 0.00 | 0.83 | 0.00 | 0.97 | 0 | 0/14 | 0/14 |
 
 **The 15 pages DeckEdit was run on** (same pages for every row):
@@ -49,7 +49,7 @@ Pages: `nasa-burstcube-title`, `cdc-vitalsigns-sepsis`, `epa-sensors-thresholds-
 |---|---|---|---|---|---|---|---|---|
 | 2pptx-oss | 15 / 15 | 0.97 | 0.00 | 0.00 | 0.83 | 0 | 0/4 | 0/3 |
 | deckedit | 15 / 15 | 0.80 | 0.14 | 0.01 | 0.83 | 0 | 0/4 | 0/3 |
-| layerundo | 15 / 15 | 0.99 | 0.01 | 0.01 | 0.85 | 8.80 | 4/4 | 3/3 |
+| layerundo | 15 / 15 | 0.99 | 0.00 | 0.00 | 0.85 | 8 | 4/4 | 3/3 |
 | picture-only | 15 / 15 | 0.00 | 0.81 | 0.00 | 0.96 | 0 | 0/4 | 0/3 |
 
 What the columns mean (details in [METRICS.md](METRICS.md)):
@@ -73,7 +73,7 @@ mean several tools were tried on 1–17 pages only; treat those rows as anecdote
   LayerUndo and the open-source 2pptx are level (0.99).
 - **Where the tools differ is everything else.** The 2pptx tools and DeckEdit keep everything except text as one
   background picture (0 movable objects, no native tables). LayerUndo, EditablePPT, CopySlides and
-  Edit in PPT split out pictures and shapes (6–12 objects per page). Native tables: LayerUndo 8 of 14 table
+  Edit in PPT split out pictures and shapes (6–12 objects per page). Native tables: LayerUndo 14 of 14 table
   pages, Edit in PPT 2 of 2; the others 0. Native charts: LayerUndo 10 of 14 chart pages; nobody else.
 - **SSIM is close for everyone (0.80–0.87)** except Edit in PPT (0.66 on 4 pages: it re-lays the page out on a
   template), and all are well below the picture-only baseline (0.97), which edits nothing.
@@ -82,25 +82,27 @@ mean several tools were tried on 1–17 pages only; treat those rows as anecdote
 
 ### Where LayerUndo is weak
 
-- **Text in two colours or sizes on one line.** On `zht-ey-2026jan-p12` half of the title is repeated in small type and
-  "100%" is written twice; two panels that touch became one shape.
+- **Panels that touch.** On `zht-ey-2026jan-p12` two of them became one shape, and part of a dashed border is missing.
 - **Dense Japanese pages.** Nearly all the text is there, but one line runs across the page over others
   (`ja-meti-shinkijiku-p3`, SSIM 0.62). The open-source 2pptx keeps slightly more of the text on five of the six
   Japanese pages.
-- **Six of 14 table pages have no native table**: the scanned and typewritten ones, the EIA, NCHS and arXiv tables, and a
-  Japanese budget table. Their text is editable, in separate boxes. A 1969 bar chart became a table.
+- **Tables have small faults.** *Native tables* counts pages with a table, not whether every cell is right. On the scans a
+  few characters are misread (`scan-naca-x4-typed-table`: 0010-64 came back as 79-0100), the sideways page number became a "6"
+  (`scan-csti-1988-budget-table`), and in `ja-digital-budget-p2` three letters of the last row stayed in the picture.
+  The two long tables on `census-housing-costs-2025` (counted as a chart page) are still separate text boxes, and a 1969
+  bar chart became a table.
 - **Four of 14 chart pages have no native chart**: bars above and below zero, a 3-D pie, and two small charts on dense
   government slides. On `eia-electricity-generation-change` the bars came back as loose shapes with pieces missing.
   *Native charts* counts pages with at least one chart: on `census-disability-across-us` four of six were rebuilt.
 - **Values are not scored.** Where a chart has no printed numbers, its values are measured from the picture.
-- **Styling**: italics, underlines and bold inside a line are often lost. Highlighted words can show the old letters
-  underneath (`ko-zenodo-openalex-p5`). Ghost text is 1–10 % on 7 pages, and the metric misses fainter traces.
+- **Styling**: italics, underlines and bold inside a line are often lost. Ghost text is 1 % or more on
+  3 pages, and the metric misses fainter traces.
 
 ## Tools
 
 | Tool (as it names itself) | Row | How it was run on 2026-12-21 | Pages | Version |
 |---|---|---|---|---|
-| LayerUndo | `layerundo` | LayerUndo's engine container, the same image the site and its API use (`scripts/runners/layerundo.py --engine`), on 2026-12-24 | 61 | engine 22e9bcd |
+| LayerUndo | `layerundo` | LayerUndo's engine container, the same image the site and its API use (`scripts/runners/layerundo.py --engine`), on 2026-12-24 | 61 | engine 4295a53 |
 | editable-ppt-2pptx (2pptx, open source, MIT) | `2pptx-oss` | default mode, CPU, no API keys, in Docker (`docker/2pptx-oss/`) | 61 | e1b0edf |
 | 2pptx | `2pptx-web` | 2pptx.com, signed in, **Standard** mode (free; the site's default, Full-element, is paid after 2 trial pages). Free cap: 20 files a day; 3 of our 20 went to testing the flow, and one page (`zht-ey-2026jan-p12`) was re-cut after the run and not redone | 16 | web build 20261220 |
 | DeckEdit | `deckedit` | deckedit.com, no account, default .pptx conversion, headless Chromium with software WebGPU. 5 of 20 pages stalled (no GPU here) and are counted as not run | 15 | 3.75.0 |

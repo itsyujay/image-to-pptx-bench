@@ -1,734 +1,734 @@
 {
  "nasa-burstcube-title": {
   "ok": true,
-  "s": 14.3,
-  "engine": "22e9bcd202c0",
+  "s": 11.2,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 13.89
+   "t_total": 10.77
   },
-  "when": "2026-12-24T14:17:58Z"
+  "when": "2026-12-24T15:54:33Z"
  },
  "nasa-ames-artemis2-photo": {
   "ok": true,
-  "s": 8.5,
-  "engine": "22e9bcd202c0",
+  "s": 6.3,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 8.16
+   "t_total": 5.96
   },
-  "when": "2026-12-24T14:18:07Z"
+  "when": "2026-12-24T15:54:39Z"
  },
  "nasa-prognostics-process-diagram": {
   "ok": true,
-  "s": 9.2,
-  "engine": "22e9bcd202c0",
+  "s": 8.9,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 8.91
+   "t_total": 8.6
   },
-  "when": "2026-12-24T14:18:16Z"
+  "when": "2026-12-24T15:54:48Z"
  },
  "nasa-fortran-generics-code": {
   "ok": true,
-  "s": 7.3,
-  "engine": "22e9bcd202c0",
+  "s": 7.6,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 7.04
+   "t_total": 7.36
   },
-  "when": "2026-12-24T14:18:23Z"
+  "when": "2026-12-24T15:54:56Z"
  },
  "nasa-aist-venn-diagram": {
   "ok": true,
-  "s": 8.6,
-  "engine": "22e9bcd202c0",
+  "s": 8.9,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 8.33
+   "t_total": 8.64
   },
-  "when": "2026-12-24T14:18:32Z"
+  "when": "2026-12-24T15:55:05Z"
  },
  "nasa-artemis2-science-orgchart": {
   "ok": true,
-  "s": 18.1,
-  "engine": "22e9bcd202c0",
+  "s": 24.2,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 17.65
+   "t_total": 23.79
   },
-  "when": "2026-12-24T14:18:50Z"
+  "when": "2026-12-24T15:55:29Z"
  },
  "nasa-msr-ees-workflow": {
   "ok": true,
-  "s": 6.6,
-  "engine": "22e9bcd202c0",
+  "s": 8.4,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 6.23
+   "t_total": 8.0
   },
-  "when": "2026-12-24T14:18:57Z"
+  "when": "2026-12-24T15:55:37Z"
  },
  "epa-sensors-monitor-types": {
   "ok": true,
-  "s": 8.4,
-  "engine": "22e9bcd202c0",
+  "s": 9.1,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 8.08
+   "t_total": 8.77
   },
-  "when": "2026-12-24T14:19:05Z"
+  "when": "2026-12-24T15:55:46Z"
  },
  "nasa-asrs-principles": {
   "ok": true,
-  "s": 14.2,
-  "engine": "22e9bcd202c0",
+  "s": 11.9,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 13.84
+   "t_total": 11.59
   },
-  "when": "2026-12-24T14:19:19Z"
+  "when": "2026-12-24T15:55:58Z"
  },
  "nasa-msr-pac-science-bullets": {
   "ok": true,
-  "s": 12.9,
-  "engine": "22e9bcd202c0",
+  "s": 12.2,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 12.49
+   "t_total": 11.8
   },
-  "when": "2026-12-24T14:19:32Z"
+  "when": "2026-12-24T15:56:10Z"
  },
  "scan-vonbraun-1969-funding-chart": {
   "ok": true,
-  "s": 26.7,
-  "engine": "22e9bcd202c0",
+  "s": 60.8,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 1,
    "charts": 0,
-   "t_total": 26.23
+   "t_total": 59.99
   },
-  "when": "2026-12-24T14:20:24Z"
+  "when": "2026-12-24T15:57:53Z"
  },
  "scan-vonbraun-1969-milestones": {
   "ok": true,
-  "s": 14.9,
-  "engine": "22e9bcd202c0",
+  "s": 23.1,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 13.94
+   "t_total": 22.13
   },
-  "when": "2026-12-24T14:20:39Z"
+  "when": "2026-12-24T15:58:16Z"
  },
  "scan-csti-1988-budget-table": {
   "ok": true,
-  "s": 7.8,
-  "engine": "22e9bcd202c0",
+  "s": 11.1,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
-   "tables": 0,
+   "tables": 1,
    "charts": 0,
-   "t_total": 7.54
+   "t_total": 10.89
   },
-  "when": "2026-12-24T14:20:47Z"
+  "when": "2026-12-24T15:58:27Z"
  },
  "scan-ames-unstructured-viewgraph": {
   "ok": true,
-  "s": 42.0,
-  "engine": "22e9bcd202c0",
+  "s": 49.0,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 41.27
+   "t_total": 48.28
   },
-  "when": "2026-12-24T14:21:29Z"
+  "when": "2026-12-24T15:59:16Z"
  },
  "scan-ssotf-1987-rotated-diagram": {
   "ok": true,
-  "s": 14.6,
-  "engine": "22e9bcd202c0",
+  "s": 21.6,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 14.14
+   "t_total": 21.09
   },
-  "when": "2026-12-24T14:21:43Z"
+  "when": "2026-12-24T15:59:38Z"
  },
  "scan-naca-x4-typed-table": {
   "ok": true,
-  "s": 13.0,
-  "engine": "22e9bcd202c0",
+  "s": 16.0,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
-   "tables": 0,
+   "tables": 1,
    "charts": 0,
-   "t_total": 12.56
+   "t_total": 15.59
   },
-  "when": "2026-12-24T14:21:56Z"
+  "when": "2026-12-24T15:59:54Z"
  },
  "cdc-vitalsigns-sepsis": {
   "ok": true,
-  "s": 8.4,
-  "engine": "22e9bcd202c0",
+  "s": 10.4,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 8.08
+   "t_total": 10.1
   },
-  "when": "2026-12-24T14:22:05Z"
+  "when": "2026-12-24T16:00:04Z"
  },
  "cdc-vitalsigns-heart": {
   "ok": true,
-  "s": 13.0,
-  "engine": "22e9bcd202c0",
+  "s": 13.6,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 12.48
+   "t_total": 13.08
   },
-  "when": "2026-12-24T14:22:18Z"
+  "when": "2026-12-24T16:00:18Z"
  },
  "census-century-of-serving": {
   "ok": true,
-  "s": 17.6,
-  "engine": "22e9bcd202c0",
+  "s": 22.5,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 1,
-   "t_total": 17.19
+   "t_total": 22.05
   },
-  "when": "2026-12-24T14:22:35Z"
+  "when": "2026-12-24T16:00:40Z"
  },
  "census-housing-costs-2025": {
   "ok": true,
-  "s": 23.5,
-  "engine": "22e9bcd202c0",
+  "s": 31.5,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 1,
-   "t_total": 23.02
+   "t_total": 30.97
   },
-  "when": "2026-12-24T14:22:59Z"
+  "when": "2026-12-24T16:21:20Z"
  },
  "nws-extreme-heat-planning-timeline": {
   "ok": true,
-  "s": 8.9,
-  "engine": "22e9bcd202c0",
+  "s": 11.1,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 8.55
+   "t_total": 10.7
   },
-  "when": "2026-12-24T14:23:33Z"
+  "when": "2026-12-24T16:01:37Z"
  },
  "usgs-doi-infographic": {
   "ok": true,
-  "s": 11.8,
-  "engine": "22e9bcd202c0",
+  "s": 18.1,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 11.35
+   "t_total": 17.63
   },
-  "when": "2026-12-24T14:23:45Z"
+  "when": "2026-12-24T16:01:55Z"
  },
  "epa-sensors-thresholds-table": {
   "ok": true,
-  "s": 6.7,
-  "engine": "22e9bcd202c0",
+  "s": 8.8,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 1,
    "charts": 0,
-   "t_total": 6.44
+   "t_total": 8.58
   },
-  "when": "2026-12-24T14:23:52Z"
+  "when": "2026-12-24T16:02:04Z"
  },
  "nasa-ejdsi-feature-priority-table": {
   "ok": true,
-  "s": 11.3,
-  "engine": "22e9bcd202c0",
+  "s": 14.6,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 2,
    "charts": 0,
-   "t_total": 11.08
+   "t_total": 14.34
   },
-  "when": "2026-12-24T14:24:03Z"
+  "when": "2026-12-24T16:02:19Z"
  },
  "nasa-burstcube-lessons-table-dark": {
   "ok": true,
-  "s": 6.7,
-  "engine": "22e9bcd202c0",
+  "s": 9.7,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 1,
    "charts": 0,
-   "t_total": 6.52
+   "t_total": 9.51
   },
-  "when": "2026-12-24T14:24:10Z"
+  "when": "2026-12-24T16:02:28Z"
  },
  "eia-mer-ldv-miles-table": {
   "ok": true,
-  "s": 12.9,
-  "engine": "22e9bcd202c0",
+  "s": 20.0,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
-   "tables": 0,
+   "tables": 1,
    "charts": 0,
-   "t_total": 12.56
+   "t_total": 19.63
   },
-  "when": "2026-12-24T14:24:23Z"
+  "when": "2026-12-24T16:02:48Z"
  },
  "nchs-db510-data-table": {
   "ok": true,
-  "s": 16.0,
-  "engine": "22e9bcd202c0",
+  "s": 19.6,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
-   "tables": 0,
+   "tables": 2,
    "charts": 0,
-   "t_total": 15.55
+   "t_total": 19.14
   },
-  "when": "2026-12-24T14:24:39Z"
+  "when": "2026-12-24T16:03:08Z"
  },
  "arxiv-2612-28351-table": {
   "ok": true,
-  "s": 20.4,
-  "engine": "22e9bcd202c0",
+  "s": 23.9,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
-   "tables": 0,
+   "tables": 1,
    "charts": 0,
-   "t_total": 19.94
+   "t_total": 23.41
   },
-  "when": "2026-12-24T14:24:59Z"
+  "when": "2026-12-24T16:03:32Z"
  },
  "eia-fuel-share-by-region": {
   "ok": true,
-  "s": 1.7,
-  "engine": "22e9bcd202c0",
+  "s": 1.8,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 1,
-   "t_total": 1.6
+   "t_total": 1.72
   },
-  "when": "2026-12-24T14:25:01Z"
+  "when": "2026-12-24T16:03:34Z"
  },
  "eia-electricity-generation-change": {
   "ok": true,
-  "s": 2.5,
-  "engine": "22e9bcd202c0",
+  "s": 2.6,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 2.48
+   "t_total": 2.58
   },
-  "when": "2026-12-24T14:25:03Z"
+  "when": "2026-12-24T16:03:36Z"
  },
  "census-disability-across-us": {
   "ok": true,
-  "s": 8.9,
-  "engine": "22e9bcd202c0",
+  "s": 10.3,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 4,
-   "t_total": 8.66
+   "t_total": 10.11
   },
-  "when": "2026-12-24T14:25:37Z"
+  "when": "2026-12-24T16:04:13Z"
  },
  "nchs-db520-bar-chart": {
   "ok": true,
-  "s": 9.9,
-  "engine": "22e9bcd202c0",
+  "s": 11.8,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 1,
-   "t_total": 9.49
+   "t_total": 11.37
   },
-  "when": "2026-12-24T14:25:47Z"
+  "when": "2026-12-24T16:04:24Z"
  },
  "nasa-asrs-reporter-pie": {
   "ok": true,
-  "s": 10.8,
-  "engine": "22e9bcd202c0",
+  "s": 12.4,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 10.48
+   "t_total": 12.1
   },
-  "when": "2026-12-24T14:25:58Z"
+  "when": "2026-12-24T16:04:37Z"
  },
  "ja-digital-budget-p2": {
   "ok": true,
-  "s": 12.0,
-  "engine": "22e9bcd202c0",
+  "s": 14.3,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
-   "tables": 0,
+   "tables": 1,
    "charts": 0,
-   "t_total": 11.67
+   "t_total": 13.96
   },
-  "when": "2026-12-24T14:26:10Z"
+  "when": "2026-12-24T16:04:51Z"
  },
  "ja-digital-budget-p4": {
   "ok": true,
-  "s": 14.6,
-  "engine": "22e9bcd202c0",
+  "s": 25.4,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 14.27
+   "t_total": 25.05
   },
-  "when": "2026-12-24T14:26:24Z"
+  "when": "2026-12-24T16:05:16Z"
  },
  "ja-soumu-wp-p13": {
   "ok": true,
-  "s": 13.2,
-  "engine": "22e9bcd202c0",
+  "s": 17.2,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 1,
-   "t_total": 12.93
+   "t_total": 16.9
   },
-  "when": "2026-12-24T14:26:38Z"
+  "when": "2026-12-24T16:05:34Z"
  },
  "ja-soumu-wp-p7": {
   "ok": true,
-  "s": 10.8,
-  "engine": "22e9bcd202c0",
+  "s": 16.6,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 1,
    "charts": 0,
-   "t_total": 10.58
+   "t_total": 16.34
   },
-  "when": "2026-12-24T14:26:48Z"
+  "when": "2026-12-24T16:05:50Z"
  },
  "ja-meti-shinkijiku-p3": {
   "ok": true,
-  "s": 12.0,
-  "engine": "22e9bcd202c0",
+  "s": 16.0,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 11.73
+   "t_total": 15.66
   },
-  "when": "2026-12-24T14:27:01Z"
+  "when": "2026-12-24T16:06:06Z"
  },
  "ja-meti-shinkijiku-p8": {
   "ok": true,
-  "s": 14.0,
-  "engine": "22e9bcd202c0",
+  "s": 19.3,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 13.73
+   "t_total": 18.99
   },
-  "when": "2026-12-24T14:27:15Z"
+  "when": "2026-12-24T16:06:26Z"
  },
  "zht-ey-2026jan-p12": {
   "ok": true,
-  "s": 9.2,
-  "engine": "22e9bcd202c0",
+  "s": 10.2,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 8.92
+   "t_total": 9.91
   },
-  "when": "2026-12-24T14:27:24Z"
+  "when": "2026-12-24T16:06:36Z"
  },
  "zht-ey-2026jan-p3": {
   "ok": true,
-  "s": 10.5,
-  "engine": "22e9bcd202c0",
+  "s": 15.4,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 10.27
+   "t_total": 15.16
   },
-  "when": "2026-12-24T14:27:59Z"
+  "when": "2026-12-24T16:07:18Z"
  },
  "zh-zenodo-geoint-p3": {
   "ok": true,
-  "s": 5.5,
-  "engine": "22e9bcd202c0",
+  "s": 5.7,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 5.29
+   "t_total": 5.54
   },
-  "when": "2026-12-24T14:28:04Z"
+  "when": "2026-12-24T16:07:24Z"
  },
  "fr-zenodo-bso-p13": {
   "ok": true,
-  "s": 8.6,
-  "engine": "22e9bcd202c0",
+  "s": 10.0,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 8.29
+   "t_total": 9.72
   },
-  "when": "2026-12-24T14:28:13Z"
+  "when": "2026-12-24T16:07:34Z"
  },
  "de-zenodo-hefdi-opendata-p8": {
   "ok": true,
-  "s": 4.3,
-  "engine": "22e9bcd202c0",
+  "s": 5.1,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 4.09
+   "t_total": 4.91
   },
-  "when": "2026-12-24T14:28:17Z"
+  "when": "2026-12-24T16:07:39Z"
  },
  "es-zenodo-fundamentos-gdi-p22": {
   "ok": true,
-  "s": 9.3,
-  "engine": "22e9bcd202c0",
+  "s": 10.5,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 9.04
+   "t_total": 10.28
   },
-  "when": "2026-12-24T14:28:27Z"
+  "when": "2026-12-24T16:07:49Z"
  },
  "ko-zenodo-openalex-p5": {
   "ok": true,
-  "s": 15.7,
-  "engine": "22e9bcd202c0",
+  "s": 13.7,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 1,
    "charts": 0,
-   "t_total": 15.45
+   "t_total": 13.43
   },
-  "when": "2026-12-24T14:28:42Z"
+  "when": "2026-12-24T16:08:03Z"
  },
  "en-zenodo-repo-qm-p7": {
   "ok": true,
-  "s": 5.9,
-  "engine": "22e9bcd202c0",
+  "s": 5.5,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 5.7
+   "t_total": 5.23
   },
-  "when": "2026-12-24T14:28:48Z"
+  "when": "2026-12-24T16:08:09Z"
  },
  "en-zenodo-metadata-mess-p16": {
   "ok": true,
-  "s": 9.2,
-  "engine": "22e9bcd202c0",
+  "s": 9.1,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 0,
-   "t_total": 8.87
+   "t_total": 8.75
   },
-  "when": "2026-12-24T14:28:57Z"
+  "when": "2026-12-24T16:08:18Z"
  },
  "en-zenodo-wind-risk-p9": {
   "ok": true,
-  "s": 13.1,
-  "engine": "22e9bcd202c0",
+  "s": 12.5,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 1,
    "charts": 0,
-   "t_total": 12.76
+   "t_total": 12.28
   },
-  "when": "2026-12-24T14:29:11Z"
+  "when": "2026-12-24T16:08:30Z"
  },
  "en-zenodo-cmip6-survey-p15": {
   "ok": true,
-  "s": 5.7,
-  "engine": "22e9bcd202c0",
+  "s": 6.4,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 1,
-   "t_total": 5.53
+   "t_total": 6.22
   },
-  "when": "2026-12-24T14:29:16Z"
+  "when": "2026-12-24T16:08:37Z"
  },
  "en-zenodo-srdsn-rdm-p6": {
   "ok": true,
-  "s": 8.1,
-  "engine": "22e9bcd202c0",
+  "s": 19.7,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 2,
-   "t_total": 7.86
+   "t_total": 19.38
   },
-  "when": "2026-12-24T14:29:49Z"
+  "when": "2026-12-24T16:09:21Z"
  },
  "ai-en-title-illus": {
   "ok": true,
-  "s": 9.7,
-  "engine": "22e9bcd202c0",
+  "s": 10.9,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 9.45
+   "t_total": 10.6
   },
-  "when": "2026-12-24T14:29:59Z"
+  "when": "2026-12-24T16:09:32Z"
  },
  "ai-en-cards-icons": {
   "ok": true,
-  "s": 2.7,
-  "engine": "22e9bcd202c0",
+  "s": 3.5,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 2.47
+   "t_total": 3.24
   },
-  "when": "2026-12-24T14:30:02Z"
+  "when": "2026-12-24T16:09:36Z"
  },
  "ai-en-table": {
   "ok": true,
-  "s": 3.2,
-  "engine": "22e9bcd202c0",
+  "s": 4.5,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 1,
    "charts": 0,
-   "t_total": 3.04
+   "t_total": 4.42
   },
-  "when": "2026-12-24T14:30:05Z"
+  "when": "2026-12-24T16:09:40Z"
  },
  "ai-en-bar-chart": {
   "ok": true,
-  "s": 3.0,
-  "engine": "22e9bcd202c0",
+  "s": 4.2,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 1,
-   "t_total": 2.86
+   "t_total": 4.04
   },
-  "when": "2026-12-24T14:30:08Z"
+  "when": "2026-12-24T16:09:44Z"
  },
  "ai-en-line-chart": {
   "ok": true,
-  "s": 6.6,
-  "engine": "22e9bcd202c0",
+  "s": 9.7,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 1,
-   "t_total": 6.46
+   "t_total": 9.55
   },
-  "when": "2026-12-24T14:30:14Z"
+  "when": "2026-12-24T16:09:54Z"
  },
  "ai-en-infographic": {
   "ok": true,
-  "s": 4.9,
-  "engine": "22e9bcd202c0",
+  "s": 7.0,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "split-lama",
    "tables": 0,
    "charts": 1,
-   "t_total": 4.56
+   "t_total": 6.68
   },
-  "when": "2026-12-24T14:30:19Z"
+  "when": "2026-12-24T16:10:01Z"
  },
  "ai-en-sketch": {
   "ok": true,
-  "s": 3.9,
-  "engine": "22e9bcd202c0",
+  "s": 5.6,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 3.53
+   "t_total": 5.26
   },
-  "when": "2026-12-24T14:30:23Z"
+  "when": "2026-12-24T16:10:07Z"
  },
  "ai-zh-cards": {
   "ok": true,
-  "s": 2.9,
-  "engine": "22e9bcd202c0",
+  "s": 3.8,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 0,
-   "t_total": 2.65
+   "t_total": 3.51
   },
-  "when": "2026-12-24T14:30:26Z"
+  "when": "2026-12-24T16:10:10Z"
  },
  "ai-zh-table": {
   "ok": true,
-  "s": 3.6,
-  "engine": "22e9bcd202c0",
+  "s": 4.1,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 1,
    "charts": 0,
-   "t_total": 3.47
+   "t_total": 4.01
   },
-  "when": "2026-12-24T14:30:30Z"
+  "when": "2026-12-24T16:10:15Z"
  },
  "ai-zh-chart": {
   "ok": true,
-  "s": 3.5,
-  "engine": "22e9bcd202c0",
+  "s": 3.7,
+  "engine": "4295a537d34f",
   "stats": {
    "mode": "flat-split",
    "tables": 0,
    "charts": 1,
-   "t_total": 3.34
+   "t_total": 3.48
   },
-  "when": "2026-12-24T14:30:58Z"
+  "when": "2026-12-24T16:10:50Z"
  }
 }
